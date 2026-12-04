@@ -16,7 +16,7 @@ window.PROCAD_CONFIG = {
   surum: "0.99.8",
 
   indirme: {
-    kurulum: "#", // ProCAD-0.99.8-kurulum.exe adresi
+    kurulum: "https://github.com/ixayldz/PROCAD/releases/download/v0.99.8/ProCAD-0.99.8-kurulum.exe",
     zip: "#"      // ProCAD-0.99.8.zip (taşınabilir) adresi
   },
 
