@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Başlarken — ProCAD Belgeler</title>
+<meta name="description" content="Ekran düzeni, fare, klavye, nesne yakalama, komut satırı, proje dosyası ve lisans.">
+<!-- ORTAK:BASLA -->
+<link rel="canonical" href="https://ixayldz.github.io/PROCAD/belgeler/baslarken.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ProCAD">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Başlarken — ProCAD Belgeler">
+<meta property="og:description" content="Ekran düzeni, fare, klavye, nesne yakalama, komut satırı, proje dosyası ve lisans.">
+<meta property="og:url" content="https://ixayldz.github.io/PROCAD/belgeler/baslarken.html">
+<meta property="og:image" content="https://ixayldz.github.io/PROCAD/assets/img/og-procad.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ProCAD ana penceresi: plan ve enkesit görünümü">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f1215">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/img/icon-32.png">
+<link rel="apple-touch-icon" href="../assets/img/icon-180.png">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="../assets/js/config.js" defer></script>
+<script src="../assets/js/site.js" defer></script>
+<!-- ORTAK:BITIR -->
+</head>
+<body>
+<!-- UST:BASLA -->
+<a class="skip-link" href="#icerik">İçeriğe geç</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
+      <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
+      <span>ProCAD</span>
+      <span class="ver" data-surum>0.99.8</span>
+    </a>
+    <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav id="site-nav" class="nav" aria-label="Ana menü">
+      <a href="../index.html#ozellikler">Özellikler</a>
+      <a href="../kullanim.html">Kullanım</a>
+      <a href="../belgeler/index.html" aria-current="page">Belgeler</a>
+      <a href="../lisans.html">Lisans</a>
+      <a href="../iletisim.html">İletişim</a>
+      <a class="btn btn-primary btn-sm" href="../indir.html">İndir</a>
+    </nav>
+    <button class="icon-btn theme-toggle" type="button" aria-label="Temayı değiştir">
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+  </div>
+</header>
+<!-- UST:BITIR -->
+
+<!-- Bu sayfa tools/belgeler-uret.cs ile docs/ klasöründen üretilmiştir; elle düzenlemeyin. -->
+<div class="container docs-layout">
+  <aside class="docs-side" aria-label="Belgeler gezinme">
+    <div class="search" role="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <label class="sr-only" for="doc-search">Belgelerde ara</label>
+      <input id="doc-search" type="search" placeholder="Belgelerde ara…" autocomplete="off" spellcheck="false" data-kok="../" aria-describedby="doc-search-ipucu">
+      <span id="doc-search-ipucu" class="sr-only">Yazmaya başlayın; sonuçlar arasında ok tuşlarıyla gezinip Enter ile açın. Kısayol: eğik çizgi.</span>
+      <div id="doc-search-results" class="search-results" aria-live="polite"></div>
+    </div>
+    <details class="toc" open>
+      <summary>İçindekiler</summary>
+      <nav aria-label="İçindekiler">
+<div class="side-title">Kullanım rehberi</div>
+<ul>
+<li><a href="index.html">Giriş</a></li>
+<li><a href="baslarken.html" aria-current="page">Başlarken</a>
+<ul><li><a href="#ekran-duzeni">Ekran düzeni</a></li><li><a href="#fare">Fare</a></li><li><a href="#klavye">Klavye</a></li><li><a href="#nesne-yakalama-yakala">Nesne yakalama (YAKALA)</a></li><li><a href="#komut-satiri-ve-nokta-yazma">Komut satırı ve nokta yazma</a></li><li><a href="#proje-dosyasi-kaydetme-geri-alma">Proje dosyası, kaydetme, geri alma</a></li><li><a href="#altliklar-ve-plan-gorunumu">Altlıklar ve plan görünümü</a></li><li><a href="#projeksiyon-uydu-altligi-ve-goruntu-oturtma">Projeksiyon, uydu altlığı ve görüntü oturtma</a></li><li><a href="#yapay-zeka-asistani-istege-bagli">Yapay zekâ asistanı (isteğe bağlı)</a></li><li><a href="#lisans">Lisans</a></li></ul></li>
+<li><a href="senaryolar.html">Senaryolar</a></li>
+<li><a href="komut-listesi.html">Komut listesi</a></li>
+<li><a href="kisayollar.html">Kısayollar</a></li>
+<li><a href="sorun-giderme.html">Sorun giderme ve sık sorulanlar</a></li>
+<li><a href="sinirlar.html">Sınırlar</a></li>
+</ul>
+<div class="side-title">Başvuru</div>
+<ul>
+<li><a href="basvuru.html">Başvuru kılavuzu</a></li>
+<li><a href="ucuncu-taraf.html">Üçüncü taraf bildirimleri</a></li>
+</ul>
+      </nav>
+    </details>
+  </aside>
+  <main id="icerik" class="doc">
+<div class="crumbs"><a href="index.html">Belgeler</a> / Başlarken</div>
+<h1>Başlarken</h1>
+<h2 id="ekran-duzeni">Ekran düzeni<a class="anchor" href="#ekran-duzeni" aria-label="Bu başlığa bağlantı">#</a></h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Yer</th>
+<th>Ne işe yarar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Başlık çubuğu</td>
+<td>Solda kaydet, geri al, yinele düğmeleri; ortada proje adı ve etkin eksen adı; sağda asistan ve pencere düğmeleri. Kaydedilmemiş değişiklik varsa proje adının yanında <code>*</code> görünür</td>
+</tr>
+<tr>
+<td>Şerit menü</td>
+<td>Sekmeler Netcad 8.5 sırasıyla: <strong>Giriş, Düzenle, Araçlar, Detaylar, Görünüm</strong>, ardından ProCAD modülleri <strong>Arazi Modeli, Güzergâh / Kesit, Kübaj / Çıktı, Hidrolik, Kadastro, Yardım, Kullanım</strong>. Grup ve düğme adları Netcad'deki gibidir (Çizim Araçları, Sorgu Araçları, Limit Bul, Alan Sor, Cetvel, Tabaka Değiştir, Uzat/Kes …). En sağdaki <strong>Kullanım</strong> sekmesi bu rehberi ayrı pencerede açar: <strong>Kullanım rehberi</strong> düğmesi, <strong>F1</strong> tuşu ya da <code>KULLANIM</code> (<code>REHBER</code>) komutu; <strong>Başlarken, Senaryolar, Komut listesi, Kısayollar, Sorun giderme, Sınırlar</strong> düğmeleri doğrudan o bölüme gider (<code>KULLANIM KISAYOLLAR</code> gibi komutla da). Rehber penceresinde solda içindekiler, üstte arama kutusu vardır (Enter / F3 sonraki eşleşme, Shift+Enter önceki). Her sekmede adı altta yazan gruplar vardır. Sekmeye çift tıklayınca şerit daralır, yine çift tıklayınca açılır</td>
+</tr>
+<tr>
+<td><strong>ProCAD menüsü</strong></td>
+<td>Şeridin solundaki mavi <strong>ProCAD</strong> düğmesi (Alt+D; Netcad'in uygulama menüsü gibi): Yeni, Aç, Ekle (içe aktar), Kaydet, Gönder (dışa aktar), Özellikler, Proje Düzenle, Çizdir, Kapat; sağda Son Dosyalar, altta Genel Ayarlar ve Çık. Başlık çubuğunun solunda hızlı erişim: Yeni, Aç, Kaydet, Geri al, Yinele</td>
+</tr>
+<tr>
+<td>Sol panel</td>
+<td><strong>Katmanlar</strong> sekmesinde üstte Katman Yöneticisi, altta Referanslar bulunur. Aradaki çizgiyi sürükleyerek iki bölümü boyutlandırın. <strong>Proje</strong> sekmesi yüzeyleri, eksenleri ve hesapları gösterir. Etkin olmayan eksene çift tıklamak onu etkin yapar</td>
+</tr>
+<tr>
+<td><strong>Ekran şeridi</strong></td>
+<td>Çizim alanının hemen üstünde: <strong>Plan, Boy profil, Enkesit, Kübaj tablosu</strong> sekmeleri (Ctrl+1 … Ctrl+4) ve sağda <strong>Ekran düzeni</strong> düğmeleri (Tek ekran, Plan + Enkesit, Bölünmüş) ile <strong>Ayrı pencerede aç</strong> düğmesi. Tablonun altındaki &quot;Ekranı büyütmek&quot; paragrafına bakın</td>
+</tr>
+<tr>
+<td>Plan</td>
+<td>Arazi modeli, güzergâh (sarı), kırık noktaları (sarı kare), kesit çizgileri (yeşil; uyarılı olanlar kırmızı, seçili olan mavi)</td>
+</tr>
+<tr>
+<td>Enkesit</td>
+<td>Seçili kesit: siyah arazi, kazı tip kesiti, kazı alanı, kırmızı kot. Kazı sonrası ölçü varsa yeşil çizgi, hakediş kesiti mavi kesik çizgi</td>
+</tr>
+<tr>
+<td>Boy profil</td>
+<td>Eksen boyunca siyah arazi ve kırmızı kot; düşey noktalar kırmızı nokta. Düşey 10 kat abartılıdır. Tip kesitte kanal ve debi tanımlıysa mavi su yüzü çizgisi çıkar</td>
+</tr>
+<tr>
+<td>Kübaj tablosu</td>
+<td>Her kesit için km, kırmızı kot, kazı alanı, ara mesafe, kazı m³, kümülatif m³ ve <strong>Uyarı</strong> sütunu. Kazı sonrası ölçü varsa <strong>Yapılan m³, Kalan m³, Aşırı m³, Hakedişe m³</strong>; dolgu bölgesi tanımlıysa onların alan ve hacmi de eklenir</td>
+</tr>
+<tr>
+<td>Komut satırı</td>
+<td>Durum çubuğunun hemen üstünde. Komut adını yazıp Enter'a basın. Ölçme sonuçları ve program mesajları buraya yazılır</td>
+</tr>
+<tr>
+<td>Durum çubuğu</td>
+<td>Solda varsa nokta istemi, ardından geçerli katman, çizim kipi, ölçek ve Y / X koordinatı yer alır. Ortada eksen, projeksiyon, toplam kazı / dolgu ve son işlem, sağda <strong>YAKALA</strong> grubu görünür</td>
+</tr>
+<tr>
+<td>Açılış</td>
+<td>Program Netcad gibi <strong>boş çizim sayfasıyla</strong> (Adsız) açılır: hemen çizebilirsiniz (Çizgi, Çoklu doğru, Nokta, Yazı, ölçü, blok, altlık…). Ölçüyü <strong>Arazi Modeli → Siyah arazi</strong> ile ekleyince model aynı projede kurulur, çizimler kalır. İlk kayıtta dosya adı sorulur</td>
+</tr>
+<tr>
+<td>Başlangıç ekranı</td>
+<td><strong>ProCAD menüsü → Kapat → Başlangıç ekranı</strong>: <strong>Yeni proje, Proje aç, Dosyalardan, Proje tanıt</strong> ve son projeler. Bir iş seçince, <strong>Esc</strong> ile ya da <strong>Çizime dön</strong> ile kapanır. Açılışta görünsün isterseniz: Genel Ayarlar → Açılış</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Ekranı büyütmek (ekran düzeni).</strong> Program Netcad gibi <strong>Tek ekran</strong> düzeninde açılır: seçili görünüm bütün çizim alanını kaplar. Görünümü çizim alanının üstündeki şeritten ya da <strong>Ctrl+1 Plan, Ctrl+2 Boy profil, Ctrl+3 Enkesit, Ctrl+4 Kübaj tablosu</strong> ile değiştirin (komutlar <code>PLANG</code>, <code>PROFILG</code>, <code>KESITG</code>, <code>TABLOG</code>). Şeridin sağındaki düğmeler ya da <strong>Görünüm → Ekran düzeni</strong> ile başka düzene geçilir: <strong>Plan + Enkesit</strong> (solda seçili görünüm — Plan, Boy profil ya da tablo —, sağda enkesit; kesit denetiminde kullanışlı, komut <code>PLANKESIT</code>) ve eski dört bölmeli <strong>Bölünmüş</strong> (komut <code>BOLUNMUS</code>; <code>TEKEKRAN</code> tek ekrana döner). Seçilen düzen ve görünüm bir sonraki açılışta hatırlanır. <strong>Boy profil ayrı pencerede / Enkesit ayrı pencerede</strong> (şeritteki pencere simgesi ya da <code>AYRIPENCERE PROFIL</code>, <code>AYRIPENCERE KESIT</code>) görünümü boyutlanabilen ayrı bir pencereye taşır (ikinci ekran için); pencereyi kapatınca ya da bölmedeki &quot;buraya geri getir&quot; düğmesiyle ana pencereye döner.</p>
+<p>Tek ekranda enkesit arkadayken kesit seçmek görünümü değiştirmez (enkesit arkada güncellenir). Planda bir <strong>kesit çizgisine çift tıklamak</strong> ya da sağ tık → <strong>Enkesiti aç</strong> o kesiti seçip Enkesit görünümüne geçer. Proje gezgininde <strong>Düşey profil, Kesitler, Kübaj</strong> satırına tıklamak Boy profil, Enkesit ve Kübaj tablosunu öne getirir; plan arkadayken bir çizim aracı ya da çizim komutu başlarsa Plan kendiliğinden öne gelir.</p>
+<p>Dört görünüm (plan, enkesit, profil, tablo) birbirine bağlıdır: tabloda bir satıra, plandaki bir kesit çizgisine ya da profilde bir km'ye tıklayınca o kesit her yerde seçilir. <strong>PgUp / PgDn</strong> önceki / sonraki kesit, <strong>Ctrl+Home / Ctrl+End</strong> ilk / son kesittir.</p>
+<p><strong>Görsel Enkesit (Enkesit bölmesi, Netcad Görsel Enkesit İzleyici gibi).</strong> Bölmenin solunda üç sekme vardır (sağ üstteki düğme bölmeyi açar / kapatır; dar bölmede kendiliğinden kapanır):</p>
+<ul>
+<li><strong>Kesitler:</strong> bütün kesit km'leri (&quot;0 + 120.00&quot;; uyarılı kesitte ⚠). Altındaki kutuya km yazıp Enter (<code>120</code>, <code>0+120</code>, <code>0+120,5</code>): o kesite gider; 1 cm içinde kesit yoksa <strong>eklemeyi</strong> sorar (Hayır: en yakın kesit). Listeye ya da kesit ekranına <strong>sağ tık</strong>: <strong>Bu kesitin km'sini değiştir…</strong> (eski km'den silinir, yeni km'ye eklenir), <strong>Kesit ekle…</strong> (öneri: bu km + yarım aralık), <strong>Kesiti sil</strong>, <strong>Aktif km'yi planda göster</strong>. Her biri tek adımdır, <strong>Ctrl+Z</strong> geri alır. Aralık / kurp / düşey kırık kuralının ürettiği bir kesit silinince proje dosyasında &quot;çıkarılan km&quot; olarak saklanır (aralık değişse de geri gelmez); elle eklenen km sabit km listesine &quot;elle eklendi&quot; kaynağıyla girer. Yere bağlı (yapı, menfez) kesit silinirken / taşınırken uyarı çıkar; yer kaydı silinmez, yalnız o kesit alınmaz.</li>
+<li><strong>Süzgeç:</strong> <strong>Kilometre süzgeci</strong> — <code>*</code> hepsi; <code>0+100-0+500</code> ya da <code>100-500</code> aralık; <code>;</code> ile birden çok aralık; <code>…</code> düğmesi başlangıç / bitiş sorar. <strong>Yalnız uyarılı kesitler</strong> seçilebilir. Süzgeç listeyi, kaydırıcıyı ve PgUp / PgDn gezinmesini daraltır; kübajı değiştirmez.</li>
+<li><strong>Dosyalar:</strong> kesitte çizilen yüzeyler: SİYAH, KAZI SONRASI, HAKEDİŞ KESİTİ, ek ölçü yüzeyleri, GENİŞ ALAN, PROJE — renk kutusu, rolü ve kaynak dosyası. Onay kutusu yalnız bu ekranda gösterir / gizler. Sağ tık: <strong>Renk…</strong>, <strong>Kalınlığı arttır / azalt</strong> (<strong>Alt+W / Alt+Q</strong>), <strong>Dosya ekle</strong> (kazı sonrası, ek ölçü yüzeyi), <strong>Özellikler</strong>, <strong>Listeden sil (projeden kaldır)</strong> — kazı sonrası, ek yüzey ve geniş alan onay sorulup tek adımda kaldırılır (Ctrl+Z geri getirir); siyah ve proje kaldırılmaz. Kazı sonrası yüzeyi proje gezgininde <strong>Yüzeyler → Kazı sonrası</strong> satırına sağ tıklayarak da kaldırılır.</li>
+</ul>
+<p>Üstteki araç çubuğu: <strong>pencere büyüt, yakınlaş, uzaklaş, tümü</strong>; <strong>Rehber</strong> (kot / ofset ızgarası), <strong>Kotlar</strong> (kırık noktalarının kotu, dikey, çizginin renginde, noktanın üstünde), <strong>Mesafeler</strong> (eksenden uzaklık, noktanın altında), <strong>Noktalar</strong>, <strong>Eğim</strong> (proje çizgisinde %, şevde 1:n); kesit ekle / km değiştir / sil düğmeleri; sağda <strong>Kesitlere kilitli</strong> (açıkken kesit değişince yakınlık ve yer korunur). Alttaki <strong>kaydırıcı</strong> sürüklenerek kesitler arasında gezilir; ortada geçerli km, sağda <strong>ilk / önceki / oynat-durdur / sonraki / son</strong>, solda imlecin <strong>Kot | Mesafe</strong> değeri. Görünüm ayarları ve süzgeç projeyle kaydedilir.</p>
+<p><strong>Siyaha uzat ▾</strong> (araç çubuğunda; aynı seçenekler Kesitler listesine ve kesit ekranına sağ tık → <strong>Siyaha uzat</strong>'ta), Netcad kesit işlemlerindeki &quot;siyaha uzat&quot; gibi. Her seçenek <strong>Bu kesit</strong> ya da <strong>Tüm kesitler</strong> için açılır, <strong>Kapat (bu kesit)</strong> / <strong>Kapat (tümü)</strong> ile kapanır; her seçim tek adımdır (<strong>Ctrl+Z</strong>) ve projeyle kaydedilir. Başlıkta o anki durum yazar (tümü / bu kesit).</p>
+<ul>
+<li><strong>Proje çizgisi → siyaha uzat</strong> (varsayılan kapalı): araziye ulaşmayan proje ucu son parçasının eğimiyle siyahı kesene kadar uzatılır (sol ve sağ ayrı). Kesişmiyorsa (ör. siyah kısa) olduğu gibi kalır, &quot;şev araziye ulaşmadı&quot; uyarısı durur.</li>
+<li><strong>Kazı sonrası → siyaha uzat</strong> (varsayılan <strong>açık</strong>, DSİ hakediş kesiti): araziye bağlanmayan kazı sonrası alımı son eğimiyle siyaha uzatılır, kesişmezse proje çizgisiyle tamamlanır. Kapatılırsa ölçülmeyen kısım yapılmamış sayılır (yapılan ve hakediş yalnız ölçülen kısımdan).</li>
+<li><strong>Siyahı uzat (sol / sağ)</strong> (varsayılan kapalı): <strong>Sol</strong>, <strong>Sağ</strong> ya da <strong>İkisi</strong>; <strong>son eğimle</strong> (siyahın son parçasının eğimi) ya da <strong>yatay</strong>. Siyah kesit genişliğine (Kesit genişliği…) kadar uzatılır, proje şevi uzatılan siyaha bağlanır, siyah şevin bağlandığı yerde (ya da kazı sonrası alımının ucunda) kesilir.</li>
+</ul>
+<p>Uzatılan parçalar enkesitte <strong>kesik çizgiyle</strong> çizilir; kesitte bilgi satırı yazar (ör. &quot;siyah sağa 2.35 m uzatıldı (son eğimle)&quot;, &quot;proje sol şevi siyaha uzatıldı&quot;) — kübaj tablosunun uyarı sütununda da görünür. Seçenek uygulanınca durum çubuğu kaç kesitin değiştiğini ve kazı / dolgu / hakediş kazısı farkını (m³) yazar. Varsayılanlar eski projelerin kübajını değiştirmez.</p>
+<p>Sol paneli açıp kapatmak için <strong>Görünüm → Görünüm Ayarları → Sol Panel</strong> (komut <code>KATMANLAR</code>). Çizim alanlarının zemini (Siyah, Beyaz — Netcad gibi —, Koyu gri ya da Özel…) <strong>Görünüm → Çizim Yöntemi → Arka Plan Rengini Seç</strong> ile seçilir.</p>
+<p><strong>Görünüm → Etiket Ayarları</strong> altında nokta adı, kotu ve kodu ayrı ayrı açılır. Kot ve kod etiketleri, bu bilgiler nokta verisinde varsa görünür. Aynı gruptan alan adlarını ve çizgi kotlarını da yönetebilirsiniz.</p>
+<p>Çizgi veya başka bir komut nokta istediğinde imleç artı olur ve şeritte <strong>Nokta Seçim Araçları</strong> açılır. Yakalamayı değiştirebilir, koordinatı komut satırına yazabilir veya koordinat hesap makinesini kullanabilirsiniz. Nokta isteği bitince önceki sekmeye dönülür.</p>
+<h2 id="fare">Fare<a class="anchor" href="#fare" aria-label="Bu başlığa bağlantı">#</a></h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Hareket</th>
+<th>Ne yapar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sol tık</td>
+<td>Seç aracında çizim nesnesini seçer; seçili nesneye yeniden tıklamak seçimden çıkarır. Boş yere tıklamak seçimi bırakır. Komut sürerken nokta ya da nesne gösterir</td>
+</tr>
+<tr>
+<td>Sol sürükleme (boş yerden)</td>
+<td><strong>Soldan sağa:</strong> pencere, yalnız tamamen içinde kalanlar seçilir. <strong>Sağdan sola:</strong> kesişen, yani içinde olan ya da kenarı kesenler seçilir. Shift basılıysa bulunanlar seçimden çıkar</td>
+</tr>
+<tr>
+<td>Sağ tık</td>
+<td>Komut sürerken işlemi bitirir (çoklu doğru, nesne seçimi, tekrarlı komut). <strong>Seç</strong> aracında menü açar. <strong>Yardım → Genel Ayarlar → Fare</strong> bölümünden &quot;popup menü açsın&quot; yapılabilir</td>
+</tr>
+<tr>
+<td>Sağ ya da orta tuşla sürükleme</td>
+<td>Ekranı kaydırır</td>
+</tr>
+<tr>
+<td>Tekerlek</td>
+<td>Yakınlaştırır / uzaklaştırır (adım Genel Ayarlar → Fare'den)</td>
+</tr>
+<tr>
+<td>Boşta çift tık</td>
+<td><strong>Limit Bul</strong> (Tümü): bütün görünümleri sığdırır. Planda bir kesit çizgisinin tam üstüne çift tık ise o kesiti Enkesit görünümünde açar</td>
+</tr>
+<tr>
+<td>Planda sarı kareyi sürükleme</td>
+<td>Güzergâhın kırık noktasını (PI) taşır; kesitler ve kübaj canlı yenilenir</td>
+</tr>
+<tr>
+<td>Profilde kırmızı noktayı sürükleme</td>
+<td>Kırmızı kotu değiştirir</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sağ tuşla sürüklemek görünümü kaydırır, sağ tuşla kısa tıklayıp bırakmak sağ tık sayılır.</p>
+<h2 id="klavye">Klavye<a class="anchor" href="#klavye" aria-label="Bu başlığa bağlantı">#</a></h2>
+<p>Çizim alanında Ctrl+C seçili nesneleri panoya kopyalar. Ctrl+V nesneleri kendi koordinatlarına yapıştırır. <strong>Yeni</strong> ile boş bir çizim açarken kaynak çizime sekmesinden geri dönebilirsiniz. F3–F11 komut satırı odaktayken de çalışır.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Tuş</th>
+<th>İş</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>F1</td>
+<td>Kullanım rehberini açar (komut: <code>KULLANIM</code> / <code>REHBER</code>; ör. <code>KULLANIM KISAYOLLAR</code>)</td>
+</tr>
+<tr>
+<td>Ctrl+L</td>
+<td>Çizgi</td>
+</tr>
+<tr>
+<td>Ctrl+C / Ctrl+V</td>
+<td>Çizim nesnelerini panoya kopyala / kendi koordinatlarına yapıştır</td>
+</tr>
+<tr>
+<td>Ctrl+Shift+C</td>
+<td>Çoklu doğru</td>
+</tr>
+<tr>
+<td>Ctrl+N</td>
+<td>Nokta (Yeni proje değildir)</td>
+</tr>
+<tr>
+<td>Ctrl+O</td>
+<td>Obje özellikleri (Aç değildir)</td>
+</tr>
+<tr>
+<td>Ctrl+A</td>
+<td>Tümünü seç</td>
+</tr>
+<tr>
+<td>Alt+Z / Alt+C / Alt+X</td>
+<td>Pencere Büyüt / Önceki Pencere / Ekran Kaydır</td>
+</tr>
+<tr>
+<td>Ctrl+1 / Ctrl+2 / Ctrl+3 / Ctrl+4</td>
+<td>Plan / Boy profil / Enkesit / Kübaj tablosu öne gelir (her yerde çalışır)</td>
+</tr>
+<tr>
+<td>F3</td>
+<td>Nesne yakalama ana anahtarı</td>
+</tr>
+<tr>
+<td>F4 F5 F7 F9 F10 F11</td>
+<td>Yakalama modları: Uç, Orta, Nokta, Kesişim, Yakın, Dik</td>
+</tr>
+<tr>
+<td>F8</td>
+<td>Orto (dik çizim)</td>
+</tr>
+<tr>
+<td>Delete</td>
+<td>Seçili nesneleri sil</td>
+</tr>
+<tr>
+<td>Esc</td>
+<td>Bir adım geri (istek, taslak, araç, seçim)</td>
+</tr>
+<tr>
+<td>Enter / Boşluk</td>
+<td>Komut sürerken bitirir; boştayken son komutu yineler</td>
+</tr>
+<tr>
+<td>Ctrl+Z / Ctrl+Y</td>
+<td>Geri al / yinele</td>
+</tr>
+<tr>
+<td>Ctrl+S / Ctrl+Shift+S / Ctrl+W</td>
+<td>Kaydet / Farklı kaydet / Kapat</td>
+</tr>
+<tr>
+<td>Ctrl+Boşluk</td>
+<td>Yapay zekâ asistanı</td>
+</tr>
+</tbody>
+</table></div>
+<p>Tüm kısayollar 4. bölümde tek tabloda verilmiştir.</p>
+<h2 id="nesne-yakalama-yakala">Nesne yakalama (YAKALA)<a class="anchor" href="#nesne-yakalama-yakala" aria-label="Bu başlığa bağlantı">#</a></h2>
+<p>Durum çubuğunun sağındaki <strong>YAKALA</strong> grubu imleci çizgilerin ve noktaların belirli yerlerine oturtur:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Düğme</th>
+<th>Tuş</th>
+<th>Yakaladığı yer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Uç</strong></td>
+<td>F4</td>
+<td>Çizgi köşeleri ve uçları, güzergâh kırık noktaları</td>
+</tr>
+<tr>
+<td><strong>Orta</strong></td>
+<td>F5</td>
+<td>Doğru parçasının orta noktası</td>
+</tr>
+<tr>
+<td><strong>Nokta</strong></td>
+<td>F7</td>
+<td>Çizim ve ölçü noktaları</td>
+</tr>
+<tr>
+<td><strong>Kesişim</strong></td>
+<td>F9</td>
+<td>İki çizginin kesiştiği yer</td>
+</tr>
+<tr>
+<td><strong>Yakın</strong></td>
+<td>F10</td>
+<td>Çizginin imlece en yakın noktası</td>
+</tr>
+<tr>
+<td><strong>Dik</strong></td>
+<td>F11</td>
+<td>Önceki noktadan çizgiye dikme ayağı</td>
+</tr>
+<tr>
+<td><strong>Merkez</strong></td>
+<td>—</td>
+<td>Yay ve dairenin merkezi (varsayılan açık)</td>
+</tr>
+<tr>
+<td><strong>Çeyrek</strong></td>
+<td>—</td>
+<td>Yay ve dairenin kuzey, doğu, güney, batı noktaları (varsayılan kapalı)</td>
+</tr>
+<tr>
+<td><strong>Orto</strong></td>
+<td>F8</td>
+<td>Lastik bandı önceki noktadan yatay ya da düşey tutar</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Önemli kural (Netcad gibi):</strong> YAKALA açık ve en az bir mod seçiliyken, imlecin yakınında yakalanacak nesne yoksa tıklama <strong>reddedilir</strong>. Komut satırında &quot;Yakalanacak nesne yok …&quot; yazar, kısa ses çıkar, imleçte soluk bir kare görünür. Boş yere nokta koymak için <strong>F3</strong> ile <strong>Serbest</strong>'e geçin (ya da bütün modları kapatın). Yazarak girilen nokta (aşağıda) hiçbir zaman reddedilmez.</p>
+<p>Yakalama kutusunun boyu, sesi, &quot;Kotu modelden oku&quot; ve &quot;Çokludoğru penceresi gösterilsin&quot; ayarları <strong>Yardım → Genel Ayarlar → Yakalama</strong> bölümündedir.</p>
+<h2 id="komut-satiri-ve-nokta-yazma">Komut satırı ve nokta yazma<a class="anchor" href="#komut-satiri-ve-nokta-yazma" aria-label="Bu başlığa bağlantı">#</a></h2>
+<p>Komut adını yazıp Enter'a basın. Büyük / küçük harf ve Türkçe harf fark etmez (<code>ölçü</code> = <code>OLCU</code>). Çizim alanındayken yazmaya başlamak harfleri doğrudan komut satırına götürür. <strong>Tab</strong> komutu tamamlar, <strong>↑ ↓</strong> önceki komutları getirir, <strong>F2</strong> komut geçmişini açar, <strong>boş Enter</strong> çizimi bitirir ya da son komutu yineler. Tanınmayan komutta en yakın adlar önerilir. <strong>YARDIM</strong> bütün komutları şerit sırasıyla listeler.</p>
+<p>Bir nokta beklenirken komut satırına şunlar yazılabilir:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Yazılan</th>
+<th>Anlamı</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>3500.25,4500.10</code></td>
+<td>Mutlak koordinat. <strong>Önce Y</strong> (sağa/doğu), sonra X (yukarı/kuzey)</td>
+</tr>
+<tr>
+<td><code>25</code></td>
+<td>Önceki noktadan imlecin doğrultusunda 25 m</td>
+</tr>
+<tr>
+<td><code>@50,12.5</code></td>
+<td>Önceki noktadan semt 50 grad, mesafe 12.5 m (göreli Y,X değildir)</td>
+</tr>
+<tr>
+<td><code>c</code></td>
+<td>Çoklu doğruyu ilk noktaya bağlayıp bitirir</td>
+</tr>
+<tr>
+<td><code>u</code></td>
+<td>Son noktayı geri alır</td>
+</tr>
+</tbody>
+</table></div>
+<p>Ondalık ayırıcı nokta ya da virgül olabilir; <code>3500,25 4500,10</code> biçiminde boşlukla ayrılır.</p>
+<h2 id="proje-dosyasi-kaydetme-geri-alma">Proje dosyası, kaydetme, geri alma<a class="anchor" href="#proje-dosyasi-kaydetme-geri-alma" aria-label="Bu başlığa bağlantı">#</a></h2>
+<ul>
+<li>Proje <strong><code>.procad</code></strong> dosyasıdır. İçinde ölçü, güzergâh, düşey, tip kesitler, çizimler, onaylı kübajlar ve ayarlar durur. Kesitler ve kübaj dosyada saklanmaz; proje açılırken yeniden hesaplanır.</li>
+<li><strong>Ctrl+S</strong> kaydeder; <strong>ProCAD menüsü → Kaydet → Farklı kaydet…</strong> (Ctrl+Shift+S) kopya açar. <strong>ProCAD menüsü → Yeni</strong> ve <strong>ProCAD menüsü → Aç</strong> için kısayol yoktur (başlık çubuğundaki hızlı erişim düğmeleri de açar); komut satırında <code>YENI</code> ve <code>AC</code> yazabilirsiniz. <code>.procad</code> dosyasına çift tıklamak da projeyi açar.</li>
+<li><strong>ProCAD menüsü</strong>nün sağındaki <strong>Son Dosyalar</strong> son projeleri listeler; başlangıç ekranında da görünürler.</li>
+<li><strong>ProCAD menüsü → Aç</strong> ProCAD projesinin yanında <strong>Netcad çizimi (NCZ)</strong>, <strong>nokta dosyası (NCN / TXT)</strong> ve <strong>AutoCAD çizimi (DWG / DXF)</strong> de açar (Netcad / AutoCAD gibi). Açık pencerede proje ya da çizim varsa dosya <strong>yeni proje penceresinde</strong> açılır, açık proje yerinde kalır; pencere boş çizim sayfasıysa dosya orada açılır. NCZ'nin üçgen modeli (yoksa noktaları) siyah arazi, çizgi / yay / yazı / sembolleri çizim olur (Netcad katman adlarıyla); DWG / DXF çizim olarak gelir. Açılan dosya kaydedilmemiş proje sayılır: saklamak için <strong>Farklı kaydet</strong> (.procad). Bir dosyayı açık projeye <strong>eklemek</strong> için <strong>ProCAD menüsü → Ekle</strong> ya da <strong>Arazi Modeli → Siyah arazi</strong> kullanılır.</li>
+<li><strong>Birden fazla proje:</strong> <strong>ProCAD menüsü → Kapat → Yeni pencerede aç…</strong> dosyayı her zaman ayrı bir proje penceresinde açar, <strong>ProCAD menüsü → Kapat → Yeni proje penceresi</strong> ayrı pencerede boş çizim başlatır; açık proje yerinde kalır. İki ya da daha çok proje açıkken şeridin altında proje şeridi çıkar: her proje bir sekme, kaydedilmemişse adının yanında *; sekmeye tıklayınca o projeye, <strong>Ctrl+Tab</strong> / <strong>Ctrl+Shift+Tab</strong> (ya da <strong>Ctrl+F6</strong>) ile sıradakine geçilir, sekmedeki <strong>×</strong> o projeyi kapatır. Açık bir dosyayı yeniden açmak isterseniz onun penceresi öne gelir. Her pencere yalnız kendi projesinin kaydedilsin mi sorusunu sorar; son pencere kapanınca program kapanır. Ayarlar bütün pencerelerde ortaktır; otomatik yedek her proje için ayrı dosyaya yazılır.</li>
+<li><strong>Otomatik yedek:</strong> kaydedilmemiş değişiklik varsa program 2 dakikada bir <code>%LOCALAPPDATA%\ProCAD\otomatik-kayit</code> klasörüne yedek yazar. Çökme ya da elektrik kesintisinden sonra açılışta &quot;kurtarılsın mı?&quot; diye sorar.</li>
+<li><strong>Hata kaydı:</strong> beklenmeyen bir hatada ayrıntı <code>%LOCALAPPDATA%\ProCAD\hata-kayitlari</code> klasörüne yazılır; program açık kalır, hiçbir yere gönderilmez.</li>
+<li><strong>Geri al / yinele:</strong> Ctrl+Z / Ctrl+Y (ya da başlık çubuğundaki oklar, komut <code>GERI</code> / <code>YINELE</code>). Bir sürükleme tek adımdır. Yeni, güzergâh, düşey, tip kesit, eksen ve yapı değişiklikleri geri alınır. Onaylı kübaj silinmez.</li>
+</ul>
+<h2 id="altliklar-ve-plan-gorunumu">Altlıklar ve plan görünümü<a class="anchor" href="#altliklar-ve-plan-gorunumu" aria-label="Bu başlığa bağlantı">#</a></h2>
+<p>Planda neyin görüneceğini sol panelin <strong>Katmanlar</strong> sekmesi belirler (güzergâh, kesit çizgileri, üçgen model, eş yükselti eğrileri, ölçü noktaları, koridor, çizimler, altlık çizgileri, altlık görüntü; ayrıca <strong>Su yüzü (boy profilde)</strong>, <strong>Sanat yapıları</strong>, <strong>Taşkın sınırı</strong>, <strong>Fark haritası</strong>). Buradaki onay kutuları yalnız ekranı etkiler; kübajı ve çıktıları değiştirmez. Plan yavaşlarsa eş yükselti, ölçü noktaları ya da altlık görüntüyü kapatın.</p>
+<p>Sol panelde &quot;Katman yöneticisi…&quot; düğmesi çizim katmanlarının renk, kilit ve dondurma ayarlarını açar (Senaryo I'da anlatılır).</p>
+<h2 id="projeksiyon-uydu-altligi-ve-goruntu-oturtma">Projeksiyon, uydu altlığı ve görüntü oturtma<a class="anchor" href="#projeksiyon-uydu-altligi-ve-goruntu-oturtma" aria-label="Bu başlığa bağlantı">#</a></h2>
+<p><strong>Projeksiyon tanımla</strong> (Araçlar → Yardımcı Araçlar → Projeksiyon Tanımla, Görünüm → Altlık → Projeksiyon…, komut <code>PROJEKSIYON</code> / <code>PRJ</code>, durum çubuğundaki &quot;Projeksiyon&quot; yazısına tıklamak): projenin datumu (ITRF96 / TUREF, ED50, WGS84), projeksiyonu (TM 3° ya da UTM 6°), dilim orta meridyeni (DOM 27 … 45; UTM dilim 35–38) ve doğuya sabit (500 000; eski UTM paftalarında dilim numarası önde, ör. 36 500 000). Proje dosyasına yazılır; eski projeler &quot;tanımsız&quot; açılır. Koordinattan dilim anlaşılmaz (her dilimde Y ≈ 500 000): pencere projenin ortasının her dilimde düştüğü enlem / boylamı listeler, işin yerine uyanı seçersiniz (ör. &quot;DOM 33 → 40.73 K, 31.56 D&quot;). Yerin enlem / boylamını biliyorsanız yazıp <strong>Dilimi bul</strong> deyin. Koordinatlar değişmez; dönüşüm için <strong>Koordinat dönüşümü</strong> kullanılır.</p>
+<p><strong>Uydu altlığı</strong> (Görünüm → Altlık → Uydu Altlığı, komut <code>UYDU</code>) çizimin altına çevrimiçi uydu ya da harita görüntüsü getirir. Karolar projenin projeksiyonuna çevrilir (dilim kenarında ≈ 1° dönük görünmesi doğrudur: meridyen yakınsaması); kaydırıp yakınlaştırdıkça ekran çözünürlüğüne uygun karolar indirilir. Projeksiyon tanımsızsa önce o sorulur. <strong>Sağlayıcı ▾</strong> ile seçilir:</p>
+<ul>
+<li><strong>Google</strong> (uydu, uydu + yollar, yol haritası, arazi) Google Maps Platform <strong>Map Tiles API</strong> anahtarınızla çalışır. Kullanım kotası ve faturalandırma Google hesabınızdadır. Görüntünün kullanımı Google Map Tiles API politikalarına tabidir.</li>
+<li><strong>Sentinel-2 uydu (ücretsiz)</strong> Terrascope üzerinden ESA WorldCover 2021 doğal renk mozaiğini gösterir. Yaklaşık 10 m kaynak çözünürlüğüyle bölgeyi incelemek için uygundur. Hesap ve API anahtarı gerektirmez. <a href="https://esa-worldcover.org/en/data-access">ESA WorldCover veri kaynağı</a></li>
+<li><strong>Esri World Imagery</strong>: ArcGIS API anahtarıyla; telif yazısı servisten alınır (&quot;Powered by Esri&quot;).</li>
+<li><strong>OpenStreetMap</strong>: yalnız yol haritası, anahtar gerekmez (&quot;© OpenStreetMap katkıda bulunanlar&quot;).</li>
+<li><strong>Özel sunucu</strong>: kurumunuzun / belediyenin ortofoto sunucusu; XYZ (<code>…/{z}/{x}/{y}.png</code>, TMS için <code>{-y}</code>), WMTS (<code>{TileMatrix}/{TileRow}/{TileCol}</code>, GoogleMapsCompatible) ya da WMS (<code>…&amp;CRS=EPSG:3857&amp;BBOX={bbox}&amp;WIDTH={width}&amp;HEIGHT={height}</code>) adresi ve telif yazısı. Yalnız kullanma izniniz olan sunucuları ekleyin; TKGM servisleri kabul edilmez.</li>
+</ul>
+<p><strong>Google uyduyu aç</strong> planın konumunu ve ölçeğini kullanır. İlk seferde Map Tiles API anahtarınızı girip <strong>Kaydet ve aç</strong> düğmesine basın. Yüklenen Google karoları dosyadan eklenen ortofotoların üzerinde, çizimin altında görünür. ProCAD yüksek çözünürlüklü karoları ister ve yakınlığı Google'ın bildirdiği bölgesel kapsama göre sınırlar. Sağ altta yakınlık düzeyi, m/piksel ve yüklenen karo sayısı görünür.</p>
+<p><strong>Ücretsiz uyduyu aç</strong> (komut <code>UYDU SENTINEL</code>) Sentinel-2 görüntüsünü planın konumuna oturtur. Yüklenen görüntü dosya altlıklarının üzerinde, çizimin altında görünür. Sağ altta veri kaynağı belirtilir.</p>
+<p><strong>ProCADMap</strong> (Görünüm → Altlık → ProCADMap, komut <code>PROCADMAP</code>) görünür plan çizimini, güzergâhı ve kesit çizgilerini proje projeksiyonundan WGS84'e çevirip Google Earth Pro'da açar. Görünüm çizimin konumuna tepeden bakar. Google Earth Pro bulunamayan bilgisayarlarda aynı çizim KML olarak kaydedilebilir. Google Earth uydu görüntüsünü kendi penceresinde gösterir ve ProCADMap API anahtarı gerektirmez.</p>
+<p>Kayıtlı bir proje komut satırından da gönderilebilir: <code>ProCAD.App.exe --open &quot;proje.procad&quot; --procadmap</code> Google Earth Pro'da açar, <code>--procadmap-kml &quot;proje.kml&quot;</code> yalnızca KML kaydeder. Kaynak kod klasöründeki <code>tools/ProCADMap.ps1 -Project &quot;proje.procad&quot;</code> (<code>-Kml &quot;proje.kml&quot;</code>) aynı işi yapar; varsayılan olarak geliştirme derlemesini çalıştırır, kurulu program için <code>-ProCADExe &quot;C:\Program Files\ProCAD\ProCAD.App.exe&quot;</code> verin.</p>
+<p><strong>Altlık ayarları…</strong> (komut <code>UYDU AYAR</code>): sağlayıcı, görünürlük (%), Google ve ArcGIS anahtarları (bu bilgisayarda Windows şifrelemesiyle saklanır, dosyada açık yazılmaz), özel sunucu, disk önbelleği sınırı (varsayılan 500 MB; en uzun süredir kullanılmayan karolar silinir) ve <strong>Önbelleği temizle</strong>. Sağlayıcının önbellek kurallarına uyulur: Sentinel-2, OpenStreetMap ve özel sunucu karoları daha önce bakılan yerlerde internetsiz de görünür; Google ve Esri karoları yalnızca sunucunun izin verdiği süre saklanır. Önceden toplu indirme yapılmaz; çok uzak ölçekte (ör. Sentinel-2 için z8 altında) altlık gösterilmez, yakınlaştırın. Sağlayıcının adı ve telif yazısı planın sağ altında her zaman görünür. Hata (internet yok, anahtar yanlış, kota) durum çubuğunda bir kez yazılır. Uydu altlığı pafta / PDF / DWG çıktılarına girmez (yalnız ekranda).</p>
+<p><strong>Yerine oturt…</strong> (komut <code>OTURT</code>, ProCAD menüsü → Ekle → Koordinatsız görüntüyü yerine oturt): koordinatı olmayan görüntüyü (Google Earth Pro'dan kaydedilmiş JPG, taranmış pafta) kontrol noktalarıyla yerleştirir. Görüntüde belirgin bir noktaya tıklayın (bina köşesi, yol kesişimi, pafta karelaj köşesi), sonra yerini verin: <strong>Plandan seç</strong> (pencere gizlenir, planda tıklarsınız; yakalama ve yazılan Y,X geçerli), <strong>Y,X</strong> yazın ya da <strong>enlem, boylam</strong> yazın (projeksiyonla çevrilir). İki nokta: benzerlik (öteleme, dönme, tek ölçek); üç ve daha çok nokta: afin (en küçük kareler). Dört ve daha çok noktada her noktanın artık hatası ve karesel ortalama (RMS) gösterilir; büyük artıklı noktayı silip yeniden verin. <strong>Kaydet ve altlığa ekle</strong> görüntünün yanına dünya dosyası (<code>.jgw</code>, <code>.pgw</code>, <code>.tfw</code>) yazar ve görüntüyü altlığa ekler; dönük oturtma da desteklenir.</p>
+<p><em>Google Earth Pro'dan görüntü:</em> Google Earth Pro → Dosya → Kaydet → Resmi kaydet ile ekran görüntüsü JPG olarak alınabilir; kuzey yukarı ve tam tepeden bakışla (eğim 0, &quot;R&quot; tuşu) kaydedin, sonra <code>OTURT</code> ile en az dört belirgin noktadan oturtun. <strong>Bu görüntünün kullanım izni ve telif atfı (Google ve görüntü sağlayıcıları) sizin sorumluluğunuzdadır</strong>: Google Earth görüntüleri ticari işlerde ve basılı çıktılarda Google'ın koşullarına (atıf, izin) tabidir.</p>
+<h2 id="yapay-zeka-asistani-istege-bagli">Yapay zekâ asistanı (isteğe bağlı)<a class="anchor" href="#yapay-zeka-asistani-istege-bagli" aria-label="Bu başlığa bağlantı">#</a></h2>
+<p><strong>Asistan</strong> sekmesi şeridin sonundadır. <strong>Ctrl+Boşluk</strong> veya <code>ASISTAN</code> komutu da sohbeti açar. Çizimde konuşarak çalışmak için önce istediğiniz nesneleri seçin ve örneğin “Seçtiğim çizgileri 2 metre doğuya taşı” deyin. Koordinat vererek çizgi, nokta, yazı, dikdörtgen, daire ve yay ekleyebilirsiniz. Asistan katman değiştirir, kopyalar, döndürür, ölçekler ve sınır gösterildiğinde Kes, Uzat ve Paralel işlemlerini yapar.</p>
+<ul>
+<li><strong>Taslak.</strong> Yeni ve düzenlenen nesneler pembe, eski konum ve silinen nesneler turuncu gösterilir. <strong>Taslağa git</strong> ile önizlemeye yakınlaşın. <strong>Uygula</strong> ile projeye alıp Ctrl+Z ile geri alabilirsiniz. <strong>Vazgeç</strong> taslağı bırakır.</li>
+<li><strong>Dosya ekle.</strong> NCZ, NCN, DWG, DXF ve Netcad proje takımını, DOCX, XLSX/XLS, PDF ve metin belgeleriyle birlikte seçin. <strong>Dosyaları incele</strong> ile belgelere dayanan yanıt isteyin. PDF sayfası, Excel sayfası veya Word madde başlığı mevcutsa kaynak olarak kullanılır. DOCX metni Word sayfalamasına bağlı değildir.</li>
+<li><strong>Proje taslağı kur.</strong> Ekli CAD ve ölçü dosyaları yerelde tanınır. Tanıma raporunda arazi, güzergâh, profil ve tip kesit kaynaklarını ve eksikleri kontrol edin. Elverişli veriyle tam taslak, eksik veriyle arazi veya çizim taslağı çıkar. <strong>Uygula</strong> ayrı proje penceresi açar. Eklenen belgeler yeni proje ilk kez kaydedilirken <code>.procad</code> dosyasına yazılır.</li>
+<li><strong>Model ayarları.</strong> Varsayılan bağlantı Anthropic'tir. Anthropic Messages uyumlu bir model sunucusu için servis adresi, model adı ve gerekiyorsa ayrı servis anahtarı girin. Sohbet, istenen belge içeriği ve araç sonuçları panelde gösterilen hizmete gider. Yerel taslak kurma için model bağlantısı gerekmez.</li>
+<li><strong>Nokta işaretle.</strong> Planda seçilen konumlar N1, N2 gibi adlarla görünür. Nesne yakalama ayarları ve komut satırından <code>Y,X</code> girişi geçerlidir. “N1–N2 arasına çizgi çiz” veya “N1, N2 ve N3'ten yeni eksen kur” diyebilirsiniz. Seçili çizgiyi “N3 tarafına 2 metre paralelle” komutuyla da kullanabilirsiniz.</li>
+<li><strong>Saha paketi.</strong> Varsayılan paket etkin eksenin kübaj cetvelini, aplikasyon noktalarını, enkesit ve boy profil paftalarını ve imalat metrajını içerir. Sohbetten tüm eksenleri veya belirli çıktıları isteyebilirsiniz. Pencerede hedef klasör, biçimler ve dosya adları görülür. <strong>Yaz</strong> ile üretilir. Bekleyen taslağı önce uygulayın. Kaynak geometrisinde kalıp tanımı eksikse eksik aralıklar cetvelde belirtilir. Brüt menfez gövde kazısı ayrı satırdır.</li>
+<li><strong>Proje kararları.</strong> Debi, beton sınıfı ve ölçüm kuralı gibi kararları belge ve kaynak konumuyla onaylayın. <strong>Kaydet</strong> ile kararlar ve referans verilen ekli belge proje dosyasına yazılır. Yeni belgelerle karşılaştırırken eski kaynağa bağlı kararlar inceleme için listelenir.</li>
+<li><strong>Teslim denetimi ve Revizyon farkı.</strong> Denetim, eksik kot ve kesitleri, güzergâh ve menfez uyarılarını, temsilî yapı çakışmalarını ve aynı aralıktaki kazı kalemlerini listeler. Konumlu bulguyu seçip <strong>Planda göster</strong> deyin. Aynı koordinat sistemindeki NCZ, DWG veya DXF sürümlerini karşılaştırın. Metin farkı için iki belgede de çıkarılabilir metin gerekir.</li>
+<li><strong>İş akışları.</strong> Bir iş talimatını isimle kaydedip diğer projelerde tekrar sohbete alabilirsiniz. <strong>Teslim denetle ve paket seç</strong> hazır akışı yerelde çalışır. Kritik bulgular listelendikten sonra paketi ayrıca açabilirsiniz.</li>
+</ul>
+<h3 id="asistanla-bir-isi-yurutme">Asistanla bir işi yürütme<a class="anchor" href="#asistanla-bir-isi-yurutme" aria-label="Bu başlığa bağlantı">#</a></h3>
+<ol>
+<li><strong>Görevler</strong> ile adım listesini kaydedin veya sohbette iş için önce bir plan isteyin. Adımları sırayla çalıştırın, taslağı inceleyip uygulayın ve adımı tamamlandı olarak işaretleyin. Görev, sonuçlar ve işlem geçmişi proje dosyasında kalır. Asistan’dan yazılan saha dosyaları proje düzenlenince veya geri alınınca yenileme için işaretlenir.</li>
+<li><strong>Parametrik bağlar</strong> ile planda seçtiğiniz çizgiyi başka çizgiye, kapalı parsel sınırına veya projedeki menfezi tek kotu olan yol çizgisine bağlayın. Kaynak değişince bağı denetleyin. Paralel çizgi ve menfez profili güncellemeleri taslağa gelir. Parsel bağı taşmayı bildirir.</li>
+<li><strong>Şartname kuralları</strong> ile ekli belgeden hava payı, azami hız, asgari eğim veya asgari kurp yarıçapı sınırı tanımlayın. Uygulayıp denetleyince kaynak, eşik ve hesaplanan değer bulguda birlikte görünür. Hidrolik denetimde yerel Manning ön hesabı kullanılır.</li>
+<li><strong>Tasarım seçenekleri</strong> ile etkin eksen taslağını ayrı adla saklayın. <strong>Alternatifi sakla</strong> asıl projeyi değiştirmeden bekleyen tasarımı kaydeder. Kıyas, iki tasarımı ortak arazi üzerinde yeniden hesaplar. <strong>3B karşılaştır</strong> ortak km’den iki pencere açar. Sol pencerede kamera veya <strong>Oynat</strong> sağ pencereyi de yönetir. Harita altlığı, projeksiyon ve sağlayıcı ayarlarıyla açılır.</li>
+<li><strong>Saha ölçüsü</strong> ile kazı sonrası ölçüyü taslağa alın. <strong>İmalatı denetle</strong> yapılan, kalan ve aşırı kazı ile ölçü boşluklarını gösterir. Uygulanmış modelde konumlu bulgudan ilgili enkesite gidin.</li>
+<li><strong>Proje referansları</strong> ile aynı koordinat sistemindeki .procad dosyasından ortak arazi, yatay güzergâh veya boy profil bağlayın. Yenileme kaynak dosya sürümünü kontrol eder. Boy profil aktarımında yatay geometri ve başlangıç km’si eşleşmelidir.</li>
+<li><strong>Sohbet</strong> üzerinden kayıtlı blok yerleştirme, üç işaretle ölçülendirme, arazi noktasını dışlama, tip kesit atama, menfez ölçüsü ve pafta anteti düzenleme isteyin. Sonucu <strong>Uygula</strong> ile projeye alın.</li>
+</ol>
+<h2 id="lisans">Lisans<a class="anchor" href="#lisans" aria-label="Bu başlığa bağlantı">#</a></h2>
+<p><strong>Deneme.</strong> Program ilk açıldığı gün 30 günlük deneme başlar; internet gerekmez. Kalan gün başlık çubuğunda (&quot;Deneme: 23 gün kaldı&quot;) ve <strong>Yardım → Lisans…</strong> penceresinde (komut <code>LISANS</code>) görünür. Deneme bitince program açılmaz: açılışta yalnızca lisans penceresi gelir, kapatılırsa program kapanır. Kaydetme ve dışa aktarma sırasında da lisans denetlenir. Bilgisayarın tarihi ileri-geri oynatılırsa (son açılıştan 48 saatten fazla geri) program &quot;saat hatalı&quot; der; tarihi düzeltip yeniden açın.</p>
+<p><strong>Etkinleştirme (internetsiz):</strong></p>
+<ol>
+<li><strong>Yardım → Lisans…</strong> penceresini açın (deneme bittiyse açılışta kendisi gelir).</li>
+<li>Satın alırken verilen <strong>ürün anahtarını</strong> yazın: <code>PRCD-XXXXX-XXXXX-XXXXX-XXXXX</code>. Yanlış yazılırsa pencere hemen söyler (O yerine 0, I/L yerine 1 yazmak sorun değildir).</li>
+<li>Altta oluşan <strong>İstek kodunu</strong> <strong>Kopyala</strong> ile alın ve e-posta ya da WhatsApp ile gönderin. Kodda ürün anahtarı, bilgisayar adı ve donanım özetleri vardır; başka kişisel bilgi yoktur.</li>
+<li>Gelen <strong>Etkinleştirme kodunu</strong> (<code>-----BEGIN PROCAD LISANS-----</code> ile başlayan bloğun tamamı) kutuya yapıştırın ya da gelen <code>.lic</code> dosyasını <strong>Dosyadan yükle (.lic)…</strong> ile seçin, <strong>Etkinleştir</strong>'e basın.</li>
+</ol>
+<p><strong>Lisans türleri.</strong> İki tür lisans vardır; ikisi de aynı yolla (istek kodu → etkinleştirme kodu) etkinleştirilir ve lisans penceresinde türü, müşteri adı ve (yıllıkta) bitiş tarihi görünür:</p>
+<ul>
+<li><strong>Süresiz:</strong> bir kez etkinleştirilir, süresi dolmaz.</li>
+<li><strong>Yıllık:</strong> etkinleştirme kodunda bir bitiş tarihi vardır (genellikle bir yıl sonrası). Bitişe <strong>30 gün ya da daha az</strong> kalınca başlık çubuğunda &quot;Lisans: 12 gün kaldı&quot; yazar ve program açılırken (günde en çok bir kez) bir hatırlatma çıkar. Süre dolunca program, deneme bitmiş gibi <strong>açılmaz</strong>: açılışta yalnızca lisans penceresi gelir, pencerede bitiş tarihi ve yenileme yolu yazar. Bilgisayarın saatini geri almak süreyi uzatmaz (program en son açıldığı zamanı korumalı olarak saklar).</li>
+</ul>
+<p><strong>Yenileme ve süresize geçiş:</strong> lisans penceresinde aynı ürün anahtarıyla oluşan istek kodunu gönderin; yeni bitiş tarihli (ya da süresiz) yeni bir etkinleştirme kodu gelir. Kodu 3. adımdaki kutuya yapıştırıp <strong>Etkinleştir</strong>'e basın: yeni kod eskisinin yerine geçer. Süre dolduktan sonra da aynı şekilde yenilenir. Bitiş tarihi geçmiş bir kod kabul edilmez.</p>
+<p>Lisans <code>%ProgramData%\ProCAD\license.lic</code> dosyasına (yazılamazsa <code>%LOCALAPPDATA%\ProCAD\license.lic</code>) kaydedilir. Bir ürün anahtarı <strong>en çok 2 bilgisayarda</strong> (örneğin masaüstü + dizüstü) etkinleştirilebilir; her bilgisayar kendi istek kodunu gönderir.</p>
+<p><strong>Bilgisayar değişince:</strong> lisans bilgisayarın üç parçasına bağlıdır (Windows kimliği, anakart, sistem diski); ikisi aynı kaldıkça lisans çalışır. Yalnızca diski değiştirmek ya da anakartı değiştirmek lisansı bozmaz. Yeni bilgisayar, Windows'un yeniden kurulması ya da anakart + disk birlikte değişirse program yeniden denemeye/kilitli duruma düşer: <strong>Yardım → Lisans…</strong> penceresinden yeni istek kodunu gönderin ve eski bilgisayarın artık kullanılmayacağını yazın; eski bilgisayarın hakkı iptal edilip yeni etkinleştirme kodu verilir.</p>
+
+<nav class="pager" aria-label="Önceki ve sonraki sayfa"><a class="prev" href="index.html"><small>← Önceki</small>Belgeler</a><a class="next" href="senaryolar.html"><small>Sonraki →</small>Senaryolar</a></nav>
+  </main>
+</div>
+
+<!-- ALT:BASLA -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="../index.html"><img src="../assets/img/icon-192.png" width="32" height="32" alt=""><span>ProCAD</span></a>
+        <p class="muted" style="margin-top:10px">Dere ıslahı ve taşkın koruma projeleri için arazi modeli, güzergâh, enkesit, kübaj ve hakediş kesiti. Windows masaüstü programı.</p>
+      </div>
+      <div>
+        <h2>Ürün</h2>
+        <ul>
+          <li><a href="../index.html#ozellikler">Özellikler</a></li>
+          <li><a href="../index.html#bicimler">Dosya biçimleri</a></li>
+          <li><a href="../indir.html">İndir</a></li>
+          <li><a href="../indir.html#surum-notlari">Sürüm notları</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Belgeler</h2>
+        <ul>
+          <li><a href="../kullanim.html">Kullanım videoları</a></li>
+          <li><a href="../belgeler/index.html">Kullanım rehberi</a></li>
+          <li><a href="../belgeler/basvuru.html">Başvuru kılavuzu</a></li>
+          <li><a href="../belgeler/sinirlar.html">Sınırlar</a></li>
+          <li><a href="../belgeler/ucuncu-taraf.html">Üçüncü taraf bildirimleri</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Kurumsal</h2>
+        <ul>
+          <li><a href="../lisans.html">Lisans</a></li>
+          <li><a href="../iletisim.html">İletişim</a></li>
+          <li><a href="../gizlilik.html">Gizlilik</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <p>© 2026 ProCAD. Bu site çerez ve izleme kodu kullanmaz.</p>
+      <p>Netcad, ilgili sahibinin ticari markasıdır; AutoCAD ve DWG, Autodesk, Inc.'in ticari markalarıdır. HEC-RAS, ABD Ordu Mühendisleri Birliği'nin (USACE) yazılımıdır. ProCAD bağımsız bir yazılımdır; bu kuruluşlarla bağlantısı yoktur ve onlar tarafından onaylanmamıştır. Dosya biçimleriyle uyumluluk, birlikte çalışabilirlik amacıyla belirtilir.</p>
+    </div>
+  </div>
+</footer>
+<!-- ALT:BITIR -->
+<script src="../assets/js/arama.js" defer></script>
+</body>
+</html>

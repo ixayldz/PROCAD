@@ -1,0 +1,157 @@
+[
+  {
+    "no": 1,
+    "baslik": "Arazi ölçüsünden üçgen model",
+    "aciklama": "Arazide alınan ölçü noktalarından siyah arazi modelini (üçgen model) kurmak, düzeltmek, eş yükselti eğrilerini geçirmek ve modeli denetlemek.",
+    "dosya": "01-arazi-modeli.mp4",
+    "kapak": "01-arazi-modeli.jpg",
+    "saniye": 115,
+    "boyut": 3475084,
+    "adimlar": [
+      "ProCAD boş bir çizim sayfasıyla açılır. Arazide alınan ölçüyü yüklemek için Arazi Modeli sekmesindeki Siyah arazi düğmesine basın.",
+      "Ölçü hangi biçimdeyse onu seçin: Netcad NCZ (hazır üçgenleriyle ya da yalnız noktalarından), NCN / TXT nokta dosyası, AutoCAD halihazır DWG / DXF ya da hazır KSE kesitleri.",
+      "Örnekte NCZ'nin ölçü noktalarından ProCAD modeli kuruldu: noktalar ve kırık hatlar okunur, üçgen model saniyeler içinde hazır olur. Pencere başlığında dosyanın adı görünür.",
+      "Yakından bakış: beyaz çizgiler kırık hatlar (şev üstü, şev dibi, dere akarı), mavi yazılar nokta kotları. Kırmızı × ile işaretli noktalar modele alınmadı; Nokta sil (dışla) aracıyla tek tek alınıp çıkarılabilir.",
+      "Üçgen oluştur: en uzun ve en kısa üçgen kenarı, kot aralığı, kota duyarlı üçgenleme ve dış sınır temizliği. Tamam'a basınca model yeniden kurulur; Ctrl+Z geri alır.",
+      "Model Düzelt araçları: nokta ekle, nokta dışla, üçgen sil ya da döndür, kırık hat çiz / sil, model sınırı ve delik. Her düzeltme anında modele ve kesitlere yansır.",
+      "Örnek: Kırık hat çiz seçilince planda şev üstü ya da dere akarı boyunca noktalar tıklanır; üçgenler bu çizgiyi kesmeyecek biçimde yeniden kurulur.",
+      "Eğri geçir: eş yükselti aralığı ve ana eğri sıklığı. Aralık 0 verilirse modelin kot farkına göre seçilir.",
+      "Eş yükselti eğrileri (örnekte 0,5 m aralık) planda kendi katmanında çizilir; ana eğriler kalındır, yakınlaşınca kotları yazılır. Arazi modeli DXF'ine de yazılır.",
+      "Model karnesi: üst üste binen üçgen, kırık hat çelişkisi, sivri / çukur nokta, dik ve sivri üçgen sayıları; altta yapılacaklar listesi.",
+      "Araçlar → 3B görünüm: model üç boyutlu döndürülüp incelenir; renkler kota göre."
+    ]
+  },
+  {
+    "no": 2,
+    "baslik": "Altlık: projeksiyon, harita ve görüntü",
+    "aciklama": "Projeksiyonu tanımlamak, çevrimiçi uydu / harita altlığını seçmek, koordinatlı ortofoto ya da görüntü eklemek ve koordinatsız görüntüyü yerine oturtmak.",
+    "dosya": "02-altlik.mp4",
+    "kapak": "02-altlik.jpg",
+    "saniye": 79,
+    "boyut": 2297913,
+    "adimlar": [
+      "Harita ve görüntü altlıkları Görünüm sekmesinin Altlık grubundadır: uydu altlığı, ortofoto, HBB canlı altlık, görüntü ekleme ve altlık ayarları.",
+      "Önce projeksiyon tanımlanır: datum (ITRF96 / ED50), TM 3° ya da UTM 6° ve dilim orta meridyeni. ProCAD projenin koordinatlarından dilimi önerir; bilgi proje dosyasına yazılır.",
+      "Çevrimiçi altlık sağlayıcısı seçilir: ücretsiz Sentinel-2 uydu, Google (kendi anahtarınızla), Esri, OpenStreetMap ya da kurumunuzun XYZ / WMTS / WMS sunucusu. Uydu Altlığı düğmesi altlığı açar, kapatır.",
+      "Görüntü Ekle: koordinatlı ortofoto ya da harita (GeoTIFF, JPG + JGW, ECW, JP2 …) çizimin altına oturur; sol paneldeki Referanslar'da açılıp kapatılır. Örnekte arazi modelinden üretilmiş gölgeli bir görüntü kullanıldı.",
+      "Altlığın üstünde güzergâh, kurplar ve kesit çizgileri birlikte görünür; ölçü ve çizim katmanları ayrıca açılıp kapatılabilir.",
+      "Koordinatsız görüntü (taranmış pafta, fotoğraf): Yerine Oturt ile görüntüde ve planda kontrol noktaları işaretlenir; dünya dosyası yazılır, görüntü altlığa eklenir.",
+      "Netcad ya da AutoCAD çizimleri (halihazır, kadastro, proje paftası) Araçlar → Altlık çizgileri al ile çizime, Görünüm → Referanslar ile dış referans olarak eklenir."
+    ]
+  },
+  {
+    "no": 3,
+    "baslik": "Güzergâh: eksen çizmek ya da okumak",
+    "aciklama": "Dere eksenini planda çizmek ya da Netcad KTB / LandXML'den okumak; şöme tablosu, güzergâh tablosu, güzergâh uzmanı ve denetim.",
+    "dosya": "03-guzergah.mp4",
+    "kapak": "03-guzergah.jpg",
+    "saniye": 81,
+    "boyut": 2471345,
+    "adimlar": [
+      "Arazi modeli ve altlık hazır. Güzergâh iki yoldan girilir: planda Eksen çiz ile kırık noktaları tıklanır ya da Netcad KTB / LandXML / proje DWG'si okunur.",
+      "Eksen çiz: ilk kırık noktası (km 0 ucu) tıklanır ya da Y,X yazılır; sonra sıradaki noktalar. Nokta yakalama ve koordinat araçları şeritte açılır, sağ tık bitirir.",
+      "Güzergâh okunduğunda eksen, kurplar, km etiketleri ve kesit çizgileri planda çizilir.",
+      "Yakından: kırık noktaları (S5, S6 …) ve her kurpun yarıçapı R, sapma açısı Δ, teğet boyu T ve kurp boyu L planda yazılıdır.",
+      "Şöme tablosu: kırık noktalarının koordinatları, yarıçap, teğet, kurp boyu, TO / TF km'leri ve aliymanlar. Excel'e de yazılır.",
+      "Güzergâh tablosu: kırık noktaları ve düşey noktalar sayısal olarak düzenlenir; değişiklik kesitlere ve kübaja anında yansır.",
+      "Güzergâh uzmanı mevcut ekseni yatağa uyum ve tahmini kazı ölçütleriyle seçeneklerle karşılaştırır; seçilen seçenek planda önizlenir, Uygula ile projeye alınır.",
+      "Güzergâh denetimi: en küçük kurp yarıçapı ve eğim sınırları km km denetlenir; sınırlar Genel Ayarlar'dan değiştirilir."
+    ]
+  },
+  {
+    "no": 4,
+    "baslik": "Siyah enkesitler",
+    "aciklama": "Güzergâh boyunca siyah arazi kesitlerini almak: kesit aralığı ve genişliği, Görsel Enkesit ekranı, kesitler arasında gezinme, km listesi.",
+    "dosya": "04-siyah-kesitler.mp4",
+    "kapak": "04-siyah-kesitler.jpg",
+    "saniye": 93,
+    "boyut": 2724684,
+    "adimlar": [
+      "Kesitler güzergâh boyunca kendiliğinden alınır. Aralık, genişlik ve kurp başı / sonu kesitleri Güzergâh / Kesit sekmesinden ayarlanır.",
+      "Kesit aralığı: düzenli aralık, ör. 10 m. 0 verilirse yalnız km listesindeki ve sabit km'lerde kesit alınır.",
+      "Kesit genişliği: eksenden sola ve sağa siyah kesitin genişliği (bütün kesitler).",
+      "Planda kesit çizgileri; seçili kesit mavi çizilir. Kesit plana, boy profile ya da kübaj tablosuna tıklanarak seçilir.",
+      "Görsel Enkesit: seçili kesitte siyah arazi çizgisi. Tip kesit henüz atanmadığı için kesit uyarılı (⚠). Soldaki Kesitler listesinden, kaydırıcıdan ya da PgUp / PgDn ile gezilir.",
+      "Görünüm seçenekleri: Rehber çizgileri, Kotlar, Mesafeler, Noktalar ve Eğim kesitte açılıp kapatılır.",
+      "Dosyalar sekmesi: kesitte gösterilen yüzeyler (siyah arazi, kazı sonrası, ek ölçüler) ve hangisinin hesaba girdiği.",
+      "Süzgeç sekmesi: km aralığı verilir (ör. 0+500 – 0+900); gezinme ve liste yalnız süzülen kesitlerde yapılır.",
+      "Km listesi: menfez, köprü, tip kesit değişimi gibi özel km'ler yere bağlı tutulur; güzergâh değişince arazideki yerinde kalır. Netcad LIS dosyası da okunur.",
+      "Seçili kesitin noktaları: ofset ve kot listesi. Bütün siyah kesitler Netcad KSE olarak da yazılır."
+    ]
+  },
+  {
+    "no": 5,
+    "baslik": "Boy profil ve düşey",
+    "aciklama": "Kesitlerden boy profili çizmek, düşey noktaları (kırmızı kot) tanımlamak, düşey profil uzmanı ve boy profil paftası.",
+    "dosya": "05-boy-profil.mp4",
+    "kapak": "05-boy-profil.jpg",
+    "saniye": 81,
+    "boyut": 2466316,
+    "adimlar": [
+      "Boy profil, kesitlerin eksendeki siyah kotlarından kendiliğinden çizilir: beyaz çizgi siyah arazi, kırmızı çizgi proje kotu (düşey); eğimler yüzde olarak yazılı.",
+      "Plan, boy profil, enkesit ve kübaj tablosu birbirine bağlıdır: profilde tıklanan km planda ve kesitte de seçilir.",
+      "Düşey noktalar: km, kot ve düşey kurp. Düşey KTB'den okunur ya da boy profilde sağ tıkla nokta eklenip sürüklenir.",
+      "Tip kesitler de girilmiş projede durum çubuğu toplam kazıyı gösterir. Şimdi km 0+396'daki düşey noktası 2 m yukarı alınacak…",
+      "… düşey noktası taşınınca kırmızı kot, bütün kesitler ve kübaj anında yeniden hesaplanır (toplam kazı azaldı); Ctrl+Z geri alır.",
+      "Düşey Güzergâh / Kesit sekmesinden düzenlenir; Düşey kırıklarında kesit seçeneği eğimin değiştiği km'lere ayrıca kesit koyar.",
+      "Düşey profil uzmanı: debi, kanal ölçüleri ve ölçütler (hız, eğim, düşü, hava payı) girilir; önerilen düşey boy profilde önizlenir, Uygula ile projeye alınır.",
+      "Boy profil paftası: Kübaj / Çıktı → Boy profil paftaları ile A3, yatay 1/1000, düşey 1/100 PDF ya da DXF / DWG olarak yazılır."
+    ]
+  },
+  {
+    "no": 6,
+    "baslik": "Proje kazı kesiti (tip kesit)",
+    "aciklama": "Tip kesiti editörde tanımlamak ya da Netcad PLX'ten okumak, km aralıklarına atamak, bütün dosyalarla tek seferde proje kurmak.",
+    "dosya": "06-tip-kesit.mp4",
+    "kapak": "06-tip-kesit.jpg",
+    "saniye": 75,
+    "boyut": 2229785,
+    "adimlar": [
+      "Proje kazı kesiti (tip kesit) iki yoldan girilir: Tip kesit editöründe tanımlanır ya da Netcad PLX / proje DWG'sinden okunur.",
+      "Tip kesit editörü: sol ve sağ yan için eksenden başlangıç, kırmızı kota göre derinlik ve dışa doğru adımlar (yatay, düşey). Son adım araziye uzatılır; sağda önizleme.",
+      "Alttaki tabloda km aralıkları: her aralığa bir tip kesit atanır. Aralık dışında kalan kesitler varsayılan tip kesiti kullanır ve uyarı verir.",
+      "Dosyalar ProCAD menüsü → Ekle'den de okunur: güzergâh, tip kesitler (PLX), km listesi (LIS), altlık çizgileri ve görüntüler.",
+      "Hepsi bir arada: ProCAD menüsü → Proje Düzenle → Dosyalardan yeni proje. Güzergâh, siyah arazi, tip kesit ve km listesi seçilir, Projeyi kur'a basılır.",
+      "Tip kesit okununca her kesitte proje çizgisi (kırmızı) siyah arazinin üstüne oturur; kazı alanı taranır, alanlar kesitin üstünde yazılı.",
+      "Betonarme kanal gerekiyorsa Hidrolik → Kanal boyutlandır: debi, eğim ve pürüzlülükten aday kesitler, duvar ölçüleri ve stabilite; seçilen kesit Uygula ile tip kesit olur."
+    ]
+  },
+  {
+    "no": 7,
+    "baslik": "Siyah ve proje kesiti üst üste",
+    "aciklama": "Siyah arazi ile tip kesitin her kesitte birlikte görülmesi: alanlar, kotlar, siyaha uzatma, uyarılı kesitler, kazı sonrası ve 3B koridor.",
+    "dosya": "07-kesit-ust-uste.mp4",
+    "kapak": "07-kesit-ust-uste.jpg",
+    "saniye": 70,
+    "boyut": 2115278,
+    "adimlar": [
+      "Plan + Enkesit düzeni: planda seçilen kesit sağda açılır; siyah arazi (beyaz) ile proje çizgisi (kırmızı) üst üste.",
+      "Kesitte kırmızı kot, tip kesit adı, kazı ve dolgu alanları yazılıdır; kırık noktalarının kotları ve taban genişliği çizim üstünde.",
+      "Başka bir km: proje çizgisi her kesitte siyahı keser; taralı kazı alanı ortalama alanlar yöntemiyle hacme girer.",
+      "Siyaha uzat: proje çizgisi siyahı kesmeyen kesitlerde son eğimiyle siyaha uzatılır; seçili kesite ya da bütün kesitlere uygulanır. Bu projede bütün kesitler siyahı zaten kesiyor (alt satır: 0 kesit değişti).",
+      "Durum çubuğunda toplam kazı / dolgu ve uyarılı kesit sayısı; uyarılı kesitler Kesitler listesinde ⚠ ile işaretlidir.",
+      "Kazı sonrası ölçüsü eklenince aynı kesitte yapılan iş ve hakedişe giren kesit de görünür (örnekte siyahın 0,8 m altında yapay bir yüzey kullanıldı).",
+      "Araçlar → Koridor modeli: arazi, proje yüzeyi, kazı hacmi ve yapı öğeleri 3B; kamera, uçuş, OBJ ve DXF çıktısı."
+    ]
+  },
+  {
+    "no": 8,
+    "baslik": "Kübaj ve çıktılar",
+    "aciklama": "Kübaj tablosu, kübaj cetveli, enkesit ve boy profil paftaları, çıktı şablonları, Netcad takımı, toplu çıktı ve Brükner diyagramı.",
+    "dosya": "08-kubaj-cikti.mp4",
+    "kapak": "08-kubaj-cikti.jpg",
+    "saniye": 90,
+    "boyut": 2785832,
+    "adimlar": [
+      "Kübaj tablosu: her kesitin kırmızı kotu, kazı / dolgu alanı, ara mesafe, hacim ve kümülatif hacim (ortalama alanlar yöntemi).",
+      "Kübaj / Çıktı sekmesi: kübaj cetveli (Excel / PDF / CSV), enkesit ve boy profil paftaları, Netcad takımı ve toplu çıktı.",
+      "Kübaj cetveli (PDF, A3): km, alanlar, ara mesafe ve hacimler; antette proje adı ve hazırlayan. Aynı cetvel Excel ve CSV olarak da yazılır.",
+      "Enkesit paftası: her kesitte siyah arazi, proje çizgisi, alanlar ve kot / mesafe bantları. PDF, DXF ya da DWG.",
+      "Şablonlar: pafta kağıdı, ölçekler, satır × sütun düzeni, antet ve kübaj cetveli sütunları kaydedilir; önizleme gerçek projeden.",
+      "Netcad'e geri dönüş: ProCAD menüsü → Gönder → Netcad takımı aynı adla KTB, LIS, KSE (siyah), KSP (proje) ve PLX yazar.",
+      "Toplu çıktı: bütün eksenlerin kübaj cetveli, enkesit ve boy profil paftaları, aplikasyon dosyası, şöme tablosu ve HEC-RAS geometrisi tek seferde bir klasöre yazılır.",
+      "Brükner (kütle) diyagramı: kümülatif kazı – dolgu km boyunca; denge noktaları ve taşıma mesafeleri. Dere ıslahında kazının çoğu depoya gider.",
+      "Güzergâh, düşey ya da tip kesit değişince kesitler ve kübaj anında yenilenir. Proje bütün dosyalarıyla tek .procad dosyasına kaydedilir."
+    ]
+  }
+]

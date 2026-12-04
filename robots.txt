@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ixayldz.github.io/PROCAD/sitemap.xml

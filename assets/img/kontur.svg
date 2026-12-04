@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 700" fill="none" stroke="#3b9ae8" stroke-linecap="round">
+  <g stroke-opacity=".16" stroke-width="1.2">
+    <path d="M-40 520 C 140 470 260 560 420 515 S 700 400 860 455 S 1150 560 1440 470"/>
+    <path d="M-40 480 C 150 430 270 515 430 470 S 700 360 870 410 S 1160 515 1440 430"/>
+    <path d="M-40 440 C 160 390 280 470 440 425 S 705 320 880 365 S 1170 470 1440 390"/>
+    <path d="M-40 400 C 170 350 290 425 450 380 S 710 280 890 320 S 1180 425 1440 350"/>
+    <path d="M-40 360 C 180 310 300 380 460 335 S 715 240 900 275 S 1190 380 1440 310"/>
+    <path d="M-40 320 C 190 270 310 335 470 290 S 720 200 910 230 S 1200 335 1440 270"/>
+    <path d="M-40 280 C 200 230 320 290 480 245 S 725 160 920 185 S 1210 290 1440 230"/>
+    <path d="M-40 240 C 210 190 330 245 490 200 S 730 120 930 140 S 1220 245 1440 190"/>
+  </g>
+  <g stroke-opacity=".22" stroke-width="1.2">
+    <ellipse cx="1080" cy="150" rx="150" ry="62"/>
+    <ellipse cx="1080" cy="150" rx="108" ry="42"/>
+    <ellipse cx="1080" cy="150" rx="64" ry="24"/>
+    <ellipse cx="250" cy="150" rx="130" ry="50" transform="rotate(-8 250 150)"/>
+    <ellipse cx="250" cy="150" rx="84" ry="30" transform="rotate(-8 250 150)"/>
+    <ellipse cx="250" cy="150" rx="40" ry="14" transform="rotate(-8 250 150)"/>
+  </g>
+  <path d="M-40 610 C 200 560 360 640 560 590 S 900 520 1100 570 S 1300 620 1440 580" stroke="#e8b23b" stroke-opacity=".25" stroke-width="2" stroke-dasharray="10 8"/>
+</svg>

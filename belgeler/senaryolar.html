@@ -1,0 +1,1619 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Senaryolar — ProCAD Belgeler</title>
+<meta name="description" content="Netcad dosyalarından proje, siyah alımdan model, hakediş kübajı, dolgu bölgeleri, çoklu eksen, hidrolik, aplikasyon, nokta bulutu, CAD, pafta, 3B.">
+<!-- ORTAK:BASLA -->
+<link rel="canonical" href="https://ixayldz.github.io/PROCAD/belgeler/senaryolar.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ProCAD">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Senaryolar — ProCAD Belgeler">
+<meta property="og:description" content="Netcad dosyalarından proje, siyah alımdan model, hakediş kübajı, dolgu bölgeleri, çoklu eksen, hidrolik, aplikasyon, nokta bulutu, CAD, pafta, 3B.">
+<meta property="og:url" content="https://ixayldz.github.io/PROCAD/belgeler/senaryolar.html">
+<meta property="og:image" content="https://ixayldz.github.io/PROCAD/assets/img/og-procad.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ProCAD ana penceresi: plan ve enkesit görünümü">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f1215">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/img/icon-32.png">
+<link rel="apple-touch-icon" href="../assets/img/icon-180.png">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="../assets/js/config.js" defer></script>
+<script src="../assets/js/site.js" defer></script>
+<!-- ORTAK:BITIR -->
+</head>
+<body>
+<!-- UST:BASLA -->
+<a class="skip-link" href="#icerik">İçeriğe geç</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
+      <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
+      <span>ProCAD</span>
+      <span class="ver" data-surum>0.99.8</span>
+    </a>
+    <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav id="site-nav" class="nav" aria-label="Ana menü">
+      <a href="../index.html#ozellikler">Özellikler</a>
+      <a href="../kullanim.html">Kullanım</a>
+      <a href="../belgeler/index.html" aria-current="page">Belgeler</a>
+      <a href="../lisans.html">Lisans</a>
+      <a href="../iletisim.html">İletişim</a>
+      <a class="btn btn-primary btn-sm" href="../indir.html">İndir</a>
+    </nav>
+    <button class="icon-btn theme-toggle" type="button" aria-label="Temayı değiştir">
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+  </div>
+</header>
+<!-- UST:BITIR -->
+
+<!-- Bu sayfa tools/belgeler-uret.cs ile docs/ klasöründen üretilmiştir; elle düzenlemeyin. -->
+<div class="container docs-layout">
+  <aside class="docs-side" aria-label="Belgeler gezinme">
+    <div class="search" role="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <label class="sr-only" for="doc-search">Belgelerde ara</label>
+      <input id="doc-search" type="search" placeholder="Belgelerde ara…" autocomplete="off" spellcheck="false" data-kok="../" aria-describedby="doc-search-ipucu">
+      <span id="doc-search-ipucu" class="sr-only">Yazmaya başlayın; sonuçlar arasında ok tuşlarıyla gezinip Enter ile açın. Kısayol: eğik çizgi.</span>
+      <div id="doc-search-results" class="search-results" aria-live="polite"></div>
+    </div>
+    <details class="toc" open>
+      <summary>İçindekiler</summary>
+      <nav aria-label="İçindekiler">
+<div class="side-title">Kullanım rehberi</div>
+<ul>
+<li><a href="index.html">Giriş</a></li>
+<li><a href="baslarken.html">Başlarken</a></li>
+<li><a href="senaryolar.html" aria-current="page">Senaryolar</a>
+<ul><li><a href="#senaryo-a-netcad-dosyalarindan-yeni-dere-islahi-projesi">Senaryo A: Netcad dosyalarından yeni dere ıslahı projesi</a></li><li><a href="#senaryo-b-siyah-alimdan-kendi-modelinizi-kurmak">Senaryo B: Siyah alımdan kendi modelinizi kurmak</a></li><li><a href="#senaryo-c-hakedis-kubaji-kazi-sonrasi-olcu">Senaryo C: Hakediş kübajı (kazı sonrası ölçü)</a></li><li><a href="#senaryo-d-duvar-arkasi-tas-dolgu-gibi-ozel-kalemler">Senaryo D: Duvar arkası taş dolgu gibi özel kalemler</a></li><li><a href="#senaryo-e-coklu-eksen-yan-dere-kol">Senaryo E: Çoklu eksen (yan dere, kol)</a></li><li><a href="#senaryo-f-sanat-yapilari-zemin-siniflari-bruckner-kamulastir">Senaryo F: Sanat yapıları, zemin sınıfları, Brückner, kamulaştırma, hidrolik</a></li><li><a href="#senaryo-g-aplikasyon-araziye-cakilacak-noktalar">Senaryo G: Aplikasyon (araziye çakılacak noktalar)</a></li><li><a href="#senaryo-h-drone-nokta-bulutu-las-laz">Senaryo H: Drone / nokta bulutu (LAS, LAZ)</a></li><li><a href="#senaryo-i-cad-cizim-ve-duzenleme">Senaryo I: CAD çizim ve düzenleme</a></li><li><a href="#senaryo-j-pafta-duzeni-ve-cikti">Senaryo J: Pafta düzeni ve çıktı</a></li><li><a href="#senaryo-k-3b-koridor-gorunumu">Senaryo K: 3B koridor görünümü</a></li></ul></li>
+<li><a href="komut-listesi.html">Komut listesi</a></li>
+<li><a href="kisayollar.html">Kısayollar</a></li>
+<li><a href="sorun-giderme.html">Sorun giderme ve sık sorulanlar</a></li>
+<li><a href="sinirlar.html">Sınırlar</a></li>
+</ul>
+<div class="side-title">Başvuru</div>
+<ul>
+<li><a href="basvuru.html">Başvuru kılavuzu</a></li>
+<li><a href="ucuncu-taraf.html">Üçüncü taraf bildirimleri</a></li>
+</ul>
+      </nav>
+    </details>
+  </aside>
+  <main id="icerik" class="doc">
+<div class="crumbs"><a href="index.html">Belgeler</a> / Senaryolar</div>
+<h1>Senaryolar</h1>
+<p>Aşağıdaki senaryolar bağımsızdır; işinize uyanı seçin. Senaryo A ana iş akışıdır, diğerleri onu tamamlar.</p>
+<h2 id="senaryo-a-netcad-dosyalarindan-yeni-dere-islahi-projesi">Senaryo A: Netcad dosyalarından yeni dere ıslahı projesi<a class="anchor" href="#senaryo-a-netcad-dosyalarindan-yeni-dere-islahi-projesi" aria-label="Bu başlığa bağlantı">#</a></h2>
+<p><strong>Elinizde:</strong> Netcad'de hazırlanmış ölçü (siyah alım, NCZ ya da NCN), isterseniz güzergâh (KTB), tip kesit (PLX) ve km listesi (LIS). Amaç: kübajı ProCAD'de hesaplamak ve Netcad'e geri vermek.</p>
+<h3 id="a1-projeyi-kurmak">A1. Projeyi kurmak<a class="anchor" href="#a1-projeyi-kurmak" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>İki yol var.</p>
+<p><strong>Yol 1 – Dosyalardan yeni proje (Netcad'de hazır dosyalarınız varsa):</strong></p>
+<ol>
+<li><p><strong>ProCAD menüsü → Proje Düzenle → Dosyalardan yeni proje…</strong> (başlangıç ekranında <strong>Dosyalardan</strong>).</p>
+</li>
+<li><p>Alanları doldurun:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Alan</th>
+<th>Dosya</th>
+<th>Not</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Güzergâh (zorunlu)</td>
+<td>KTB ya da LandXML</td>
+<td>Düşey yoksa siyah kotundan geçici bir düşey kurulur</td>
+</tr>
+<tr>
+<td>Siyah arazi (zorunlu)</td>
+<td><strong>NCZ</strong> (Netcad'in üçgen modeli olduğu gibi), <strong>NCN / TXT</strong> (ProCAD kendi modelini kurar), <strong>DWG / DXF</strong> (halihazır) ya da KSE (hazır kesitler)</td>
+<td>KSE'de güzergâh değişince kesitler yeniden alınamaz; mümkünse model kullanın</td>
+</tr>
+<tr>
+<td>Tip kesitler</td>
+<td>PLX</td>
+<td>PLX yoksa kübaj çıkmaz</td>
+</tr>
+<tr>
+<td>Km listesi</td>
+<td>LIS</td>
+<td>Aralığın katı olan km'ler &quot;her N m&quot; kuralı olur; menfez, köprü, tip kesit değişimi gibi diğer km'ler yere bağlanır. Yoksa bütün güzergâh seçilen aralıkla kesilir</td>
+</tr>
+</tbody>
+</table></div>
+</li>
+<li><p>Güzergâh seçince aynı klasördeki tek PLX, tek LIS ya da tek NCZ boş alanlara önerilir. <strong>Projeyi kur</strong>'a basın.</p>
+</li>
+<li><p>Okuma sırasında görülenler (KTB yazım hataları, üst üste binen üçgenler, yapılan düzeltmeler, öneriler) pencerenin üstündeki sarı <strong>okuma notları</strong> şeridinde listelenir. Mutlaka okuyun. Kapattıysanız <strong>Görünüm → Görünüm Ayarları → Okuma Notları</strong> ile yeniden açılır.</p>
+</li>
+</ol>
+<p><strong>Yol 2 – Boş projeden başlamak (güzergâhı kendiniz çizeceksiniz):</strong></p>
+<ol>
+<li><p><strong>ProCAD menüsü → Yeni</strong>.</p>
+</li>
+<li><p><strong>Arazi Modeli → Veri → Siyah arazi ▾</strong> menüsünden ölçünüzün türünü seçin:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Elinizdeki dosya</th>
+<th>Menüdeki seçenek</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Netcad'de hazır üçgen model</td>
+<td><strong>Netcad üçgen modeli (NCZ)…</strong></td>
+</tr>
+<tr>
+<td>NCZ var ama üçgenler eksik ya da kendi modelinizi düzenlemek istiyorsunuz</td>
+<td><strong>NCZ noktalarından ProCAD modeli (eksik üçgenler dolar, düzenlenebilir)…</strong></td>
+</tr>
+<tr>
+<td>Kodlu nokta dosyası</td>
+<td><strong>Nokta dosyası — ProCAD modeli kurar (NCN / TXT)…</strong></td>
+</tr>
+<tr>
+<td>AutoCAD halihazır</td>
+<td><strong>AutoCAD halihazır — ProCAD modeli kurar (DWG / DXF)…</strong></td>
+</tr>
+<tr>
+<td>Yalnız hazır siyah kesitler</td>
+<td><strong>Hazır siyah kesitler (KSE)…</strong></td>
+</tr>
+</tbody>
+</table></div>
+</li>
+<li><p>Ölçü okununca yalnız üçgen model kurulur; güzergâh ve kesit henüz yoktur (dere akarı çizimde yol gösterir). Kesitler, güzergâhı verince başlar.</p>
+</li>
+</ol>
+<blockquote>
+<p><strong>Proje tanıt:</strong> Projecinin Civil 3D / DWG paftaları, LandXML, KTB, PLX, KSP, KSE, LIS, KUB, ölçü ve kübaj tablosu elinizdeyse <strong>ProCAD menüsü → Proje Düzenle → Proje tanıt…</strong> hepsini birlikte okur, projeyi kurar, kübajı kendisi hesaplar ve projecinin kesitleri ve tablosuyla km km karşılaştırır. Önce rapor gösterilir, onaylayınca proje açılır. Raporda &quot;DİKKAT&quot; notlarını okuyun: eski düşey, farklı revizyon, elle düzeltilmiş kesit gibi farklar burada çıkar.</p>
+</blockquote>
+<h3 id="a2-arazi-modelini-kurun-ve-denetleyin">A2. Arazi modelini kurun ve denetleyin<a class="anchor" href="#a2-arazi-modelini-kurun-ve-denetleyin" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>Kübajın doğruluğu modelin doğruluğudur; bu adımı atlamayın.</p>
+<ol>
+<li>NCZ'yi olduğu gibi aldıysanız model Netcad'in modelidir, üçgenleri değişmez. ProCAD'de modeli kendiniz kuracaksanız <strong>Arazi Modeli → Üçgen Oluştur → Üçgen oluştur…</strong> penceresi önce modeli özetler (nokta sayısı, kot aralığı, kenar boyları). Çoğu işte şunlara bakmak yeter:
+<ul>
+<li><strong>En uzun üçgen kenarı:</strong> ölçü aralığınızın 2–3 katı. Bundan uzun kenarlı üçgenler atılır.</li>
+<li><strong>Dış sınır temizliği (en büyük açı):</strong> varsayılan 120°; ölçü alanının dışına taşan yassı üçgenleri soyar.</li>
+<li><strong>Binaları delik yap:</strong> bina içinde üçgen istemiyorsanız.</li>
+<li><strong>Kota duyarlı üçgenleme:</strong> idare Netcad modeliyle karşılaştıracaksa <strong>kapalı</strong> bırakın (kapalıyken model Netcad'inkiyle aynı yöntemdir).</li>
+</ul>
+</li>
+<li><strong>Arazi Modeli → Analiz → Model karnesi:</strong> her ölçüt İYİ / DİKKAT / KÖTÜ gösterilir. KÖTÜ satır kalmamalıdır. Altındaki &quot;yapılacaklar&quot; ve yerler listesini izleyin.</li>
+<li><strong>Arazi Modeli → Analiz → Model denetimi:</strong> üst üste binen, sivri, dik üçgenler; çukur noktalar; dere tabanında ters eğim sorunları Y, X yerleriyle listelenir.</li>
+<li><strong>Arazi Modeli → Analiz → Model önerileri</strong> (ya da <strong>Araçlar → Yapay zekâ → Model önerileri</strong>): zemin olmayan noktalar ve eksik kırık hat adayları sağ panelde çıkar. Satıra tıklayınca plan oraya gider; doğru olanları işaretleyip <strong>İşaretlileri uygula</strong>.</li>
+<li><strong>Arazi Modeli → Eğri → Eğri geçir…</strong> ile eş yükselti aralığını verip eğrilere bakın: bozuk üçgen eğride hemen kırılma, sivri uç ya da küçük halka olarak görünür.</li>
+<li>Hazır Netcad NCZ'sinde &quot;N nokta hiçbir üçgende yok&quot; notu çıktıysa Netcad modelinde eksik üçgen var demektir; Senaryo B'deki &quot;NCZ noktalarından ProCAD modeli&quot; yolunu kullanın.</li>
+</ol>
+<p>Elle düzeltme araçları Senaryo B'dedir.</p>
+<h3 id="a3-altliklar-istege-bagli">A3. Altlıklar (isteğe bağlı)<a class="anchor" href="#a3-altliklar-istege-bagli" aria-label="Bu başlığa bağlantı">#</a></h3>
+<ul>
+<li><p><strong>HBB canlı altlık:</strong> Projeksiyonu tanımladıktan sonra <strong>Görünüm → Altlık → HBB Canlı Altlık</strong> veya <strong>HBBALTLIK</strong> ile açın. Harita Bilgi Bankası'nda görünen HGM ortofotosu çizimlerin altında doğrudan gösterilir. Görünüm değişince gerekli karolar yüklenir. Sağ altta kaynak ve yer çözünürlüğü görünür. <strong>UYDU SAYDAM</strong> ile çizgileri okumak için görüntüyü soldurabilirsiniz. Görüntü üzerinden alınan noktalar proje koordinatlarında oluşur. Menfez ve yol konumu için fotoğrafın çekim tarihini, detay görünürlüğünü ve saha ölçüsünü dikkate alın.</p>
+</li>
+<li><p><strong>HBB Ortofoto:</strong> <strong>Görünüm → Altlık → Ortofoto</strong> ile Harita Bilgi Bankası açılır. Projeksiyon tanımlıysa ilk açılış çizimin bulunduğu alana gider. Pafta ölçeğini seçip <strong>Haritada pafta seç</strong> ile haritaya tıklayın. HBB arşiv sorgusunda 1/1.000 ve 1/5.000 paftaları kullanır. 1/25.000 seçiminde tıklanan konumdaki 1/5.000 alt pafta sorgulanır. <strong>Önizlemeyi kaydet</strong> HBB'de açık olan filigranlı görüntüyü PNG olarak kaydeder. Asıl ortofoto, HBB indirme yetkisiyle alınabilir veya <strong>GeoTIFF talebi</strong> ile hazırlanacak metin kullanılarak üretici kurumdan istenebilir.</p>
+</li>
+<li><p><strong>Ortofoto / taranmış pafta:</strong> <strong>Görünüm → Altlık → Görüntü Ekle</strong>. GeoTIFF kendi koordinatını taşır; JPG / PNG / TIF için yanındaki dünya dosyası (TFW, JGW, PGW) gerekir. <strong>Görüntüleri kaldır</strong> hepsini siler. JPEG 2000 (.jp2, .j2k), ERDAS IMG, VRT ve yükseklik biçimleri (ASCII Grid .asc, DTED, HGT, BIL, ArcInfo grid .adf) ProCAD'in kendi GDAL'iyle açılır, QGIS gerekmez. Yalnız ECW / MrSID için şimdilik bilgisayarda QGIS kurulu olmalıdır (ProCAD onun GDAL'ini kullanır). Böyle bir dosya ilk açılışta bir kez GeoTIFF'e çevrilir: ilerleme penceresi yüzdeyi gösterir, <strong>İptal</strong> ile durdurulabilir (yarım dosya kalmaz). Örnek: 171 MB'lık bir ECW (40.000 × 35.000 piksel) yaklaşık 2 dakikada 420 MB'a çevrilir; sonraki açılışlar beklemeden olur. Çevrilmiş kopyalar <code>%LOCALAPPDATA%\ProCAD\donusum</code> klasöründedir ve toplamı varsayılan olarak 20 GB ile sınırlıdır: sınır aşılınca en uzun süredir kullanılmayanlar silinir (gerektiğinde yeniden çevrilir; açık görüntülerinki silinmez). Kaynak dosyası silinmiş ya da değişmiş kopyalar her açılışta kendiliğinden temizlenir. Çevirmeden önce boş yer denetlenir: yetmezse önce eski kopyalar silinir, yine yetmezse ProCAD ne kadar yer gerektiğini söyler. Sınır (GB, 0 = sınırsız), klasör (<strong>Klasörü değiştir…</strong>; eski klasördeki çeviriler taşınmaz, silinmez) ve <strong>Temizle</strong> <strong>Altlık ayarları → Çevrilmiş görüntüler (ECW / JP2 …)</strong> bölümündedir. Aynı dosyayı aynı anda açan iki ProCAD onu bir kez çevirir (ikincisi bekler).</p>
+</li>
+<li><p><strong>Halihazır, imar, kadastro çizgileri:</strong> <strong>Araçlar → Yardımcı İşlemler → Altlık çizgileri al</strong> (DWG / DXF / NCZ). Ardından açılan <strong>Katman sihirbazı</strong>nda her katmanın ne olduğunu söyleyin (bina, parsel, yol, menfez, eş yükselti …). Güzergâh uzmanı binalardan kaçar, parsel sınırını az keser; düşey profil uzmanı yol geçişlerini bulur. Sihirbazı sonra <strong>Araçlar → Yardımcı İşlemler → Katman sihirbazı</strong> ile yeniden açarsınız. <strong>Çizimleri sil</strong> altlık çizgilerini kaldırır.</p>
+</li>
+<li><p><strong>İmar / kadastro koridoru:</strong> <strong>Kadastro → İmar / kadastro koridoru → Koridor al</strong> (DWG / DXF'teki kapalı çoklu çizgiler) ya da <strong>Koridor çiz</strong> (elle). Güzergâh uzmanı koridordan çıkmaz; güzergâh denetimi taşan km aralıklarını bildirir. <strong>Koridoru kaldır</strong> siler.</p>
+</li>
+<li><p><strong>Geniş alan yüzeyi:</strong> <strong>Arazi Modeli → Veri → Geniş alan ▾</strong> (eş yükselti eğrilerinden ya da DEM GeoTIFF'ten). Ölçü alanının dışını kaba yüzeyle kaplar; yalnız uzmanlar için, kübaja girmez. Kesit ve kübaj her zaman yalnız ölçüden alınır.</p>
+</li>
+</ul>
+<h3 id="a4-guzergah-yatay">A4. Güzergâh (yatay)<a class="anchor" href="#a4-guzergah-yatay" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>Üç yoldan biri:</p>
+<p><strong>a) Dosyadan almak:</strong> <strong>Güzergâh / Kesit → Güzergâh Tanımla → Güzergâh oku (KTB / LandXML)…</strong> KTB, LandXML ya da proje paftası DWG'si (plan-profil paftasındaki şöme tablosu ve kot yazılarından) seçilebilir. NCZ'ye çizilmiş çoklu çizgi de eksen olarak okunabilir (en uzun çoklu çizgi eksen sayılır, köşeler sadeleştirilip kurplar yuvarlanır; Netcad'de güzergâh nesnesi kurup KTB vermek yarıçaplar için daha doğrudur).</p>
+<p><strong>b) Elle çizmek:</strong> <strong>Güzergâh / Kesit → Güzergâh Tanımla → Eksen çiz</strong>. Planda km 0 olacak uçtan başlayarak kırık noktalarına tıklayın; <strong>sağ tık, çift tık ya da Enter</strong> bitirir. Kurplar varsayılan yarıçapla gelir. (YAKALA açıkken boş yere tıklamak reddedilir: F3 ile <strong>Serbest</strong>'e geçin ya da bir modele yakalayın.)</p>
+<p><strong>c) Programa önerdirmek:</strong> Eksen çiz ile yalnız <strong>iki nokta</strong> (başlangıç ve bitiş) verin, sonra <strong>Güzergâh / Kesit → Güzergâh Tanımla → Güzergâh uzmanı</strong>. Pencerede solda ölçütler, sağda seçenekler tablosu çıkar (en az m³ / en az kamulaştırma / yatağa sadık). Satıra tıklayınca seçenek planda pembe kesik çizgiyle görünür. <strong>Hesapla</strong>, <strong>Uygula</strong> (Ctrl+Z geri alır), <strong>Kapat</strong>. Bu sonuç bir önerisidir; PI sürükleyerek düzeltin.</p>
+<p>Güzergâhı düzenleme:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>İş</th>
+<th>Nasıl</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kırık noktasını taşımak</td>
+<td>Planda sarı kareyi sol tuşla sürükleyin; kesitler ve kübaj canlı yenilenir</td>
+</tr>
+<tr>
+<td>Yarıçap, geçiş eğrisi (klotoid) boyu</td>
+<td>Kırık noktasında sağ tık → <strong>Yarıçap…</strong></td>
+</tr>
+<tr>
+<td>Koordinatı elle girmek</td>
+<td>Kırık noktasında sağ tık → <strong>Koordinat gir…</strong></td>
+</tr>
+<tr>
+<td>Kırık noktası eklemek</td>
+<td>Boş yerde sağ tık → <strong>En yakın teğete kırık noktası ekle</strong> (sonra sürükleyin)</td>
+</tr>
+<tr>
+<td>Kırık noktası silmek</td>
+<td>Noktada sağ tık → <strong>Kırık noktasını sil</strong></td>
+</tr>
+<tr>
+<td>Hepsini tabloda görmek</td>
+<td><strong>Güzergâh / Kesit → Güzergâh Tanımla → Güzergâh tablosu</strong> (sayıyla düzeltilir; &quot;Giriş L / Çıkış L&quot; geçiş eğrisi sütunları var)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Kontrol: <strong>Şöme tablosu…</strong> (∆, R, T, L, TO, TF ve aliymanlar; Excel olarak <strong>ProCAD menüsü → Gönder → Şöme tablosu ve aliymanlar (Excel)…</strong>) ve <strong>Güzergâh denetimi</strong> (kurpsuz kırık, küçük yarıçap, çakışan teğet; sınırlar <strong>Yardım → Genel Ayarlar</strong>'da).</p>
+<h3 id="a5-kesitler-km-listesi">A5. Kesitler (km listesi)<a class="anchor" href="#a5-kesitler-km-listesi" aria-label="Bu başlığa bağlantı">#</a></h3>
+<ol>
+<li><strong>Güzergâh / Kesit → Enkesit → Kesit aralığı…</strong> düzenli aralığı verin (ör. 10 ya da 20 m). Komut satırından: <code>ARALIK 10</code>.</li>
+<li><strong>Kesit genişliği…</strong> eksenin soluna ve sağına siyah kesit genişliği. Komut: <code>GENISLIK 20 20</code>. Şevler araziye ulaşmıyorsa (&quot;sol şev araziye ulaşmadı&quot; uyarısı) genişliği artırın.</li>
+<li><strong>Kurp başı ve sonunda kesit</strong> işaretlenirse TO / TF km'lerinde de kesit alınır.
+<strong>Düşey kırıklarında kesit</strong> işaretlenirse düşey profilin her kırık noktasında (düşey kurplu noktada kurp başı ve sonunda) da kesit alınır. Taban düşüsü gibi kısa mesafede ani kot değişimi (ör. 0,10 m'de 1,00 m) ancak iki ucunda kesit varsa doğru hesaplanır ve 3B'de dikey görünür; kesit yoksa düşü komşu kesitler arasına rampa gibi yayılır. Kesit listesi ve kübaj buna göre değişir; Netcad km listeniz (LIS) bu km'leri zaten içeriyorsa gerekmez.</li>
+<li><strong>Km listesi:</strong> menfez, köprü, düşü, tip kesit değişimi gibi özel km'leri ekleyin. &quot;Yere bağlı&quot; km güzergâh değişince yapıyla birlikte kayar; &quot;sabit&quot; km değişmez.</li>
+<li>Netcad km listeniz varsa <strong>Km listesi oku (LIS)…</strong>.</li>
+<li>Sonra: <code>KM 120</code> (ya da <code>KM 0+120</code>) komutu o kesite gider.</li>
+</ol>
+<h3 id="a6-tip-kesit">A6. Tip kesit<a class="anchor" href="#a6-tip-kesit" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>Üç yoldan biri:</p>
+<p><strong>a) Dosyadan:</strong> <strong>Güzergâh / Kesit → Enkesit → Tip kesit oku (PLX / DWG)…</strong> (Netcad PLX ya da proje paftasındaki tip kesit çizimi; paftada hidrolik tablodan kanal ölçüleri, çizimden kazı çizgisi ve taramalardan beton / taş öğeleri okunur).</p>
+<p><strong>b) Elle:</strong> <strong>Güzergâh / Kesit → Enkesit → Tip kesit editörü</strong>:</p>
+<ol>
+<li><strong>Yeni</strong> ile tip kesit açın, ad verin.</li>
+<li>Sol ve sağ yan için <strong>Eksenden başlangıç</strong> (yarım taban genişliği) ve <strong>Kırmızı kota göre</strong> değerini girin.</li>
+<li><strong>Adımlar</strong> tablosuna dışa doğru yatay / düşey adımları yazın (ör. şev için 1.5 / 1). Simetrikse <strong>Sağ = sol</strong>.</li>
+<li><strong>Yarma / Dolgu şev tablosu</strong>: ör. <code>3:1:2; 1.5</code> yazarsanız 3 m'ye kadar 1/1, 2 m seki, üstü 1.5/1 demektir.</li>
+<li>Altta <strong>Km aralıkları</strong> tablosunda her tip kesitin başlangıç ve bitiş km'sini verin. Aralık dışında kalan kesit uyarı verir.</li>
+<li><strong>Uygula</strong>.</li>
+</ol>
+<p><strong>c) Debiden boyutlandırmak:</strong> <strong>Hidrolik → Proje tasarımı → Kanal boyutlandır</strong> (debi ve eğimden DSİ standart b × H ölçüsüyle kanal, beton ağırlık duvarı ya da betonarme U kesit; hava payı, hız, Froude kontrolüyle). Sonucu <strong>Uygula</strong> ile tip kesit olarak projeye yazarsınız.</p>
+<p><strong>Kısa yol – Projeci:</strong> Elinizde yalnız arazi modeli ve debi varsa <strong>Hidrolik → Proje tasarımı → Projeci</strong> güzergâh, kanal kesiti, düşey profil, tip kesitler ve kübajı tek seferde kurar (adımları ve gerekçeleri yazar). Sonuç bir öneridir; aşağıdaki araçlarla düzeltirsiniz.</p>
+<h3 id="a7-dusey-profil-kirmizi-kot">A7. Düşey profil (kırmızı kot)<a class="anchor" href="#a7-dusey-profil-kirmizi-kot" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p><strong>Programa tasarlatmak:</strong> <strong>Hidrolik → Proje tasarımı → Düşey profil uzmanı</strong> (aynı araç <strong>Güzergâh / Kesit → Boykesit / Düşey</strong> grubunda da vardır). Q100 / Q500, kanal ölçüleri (b, H, şev, Manning n), hız ve hava payı sınırlarını girin. Uzman izinli eğim aralığını bulur, eğimleri ve düşüleri talvegi en az kazıyla izleyecek biçimde yerleştirir; menfez ve yol geçişlerinde kot verir. Sekmelerde <strong>Uyarılar ve notlar</strong>, <strong>Hidrolik tablo</strong>, <strong>Düşü havuzları</strong>, <strong>Kurplar</strong> görünür. <strong>Hesapla</strong> ile önizlenir, <strong>Uygula</strong> ile projeye geçer.</p>
+<p><strong>Elle düzenlemek</strong> (boy profil görünümünde):</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>İş</th>
+<th>Nasıl</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kotu değiştirmek</td>
+<td>Kırmızı noktayı yukarı / aşağı sürükleyin (sürüklenen nokta &quot;kotu sabit&quot; olur)</td>
+</tr>
+<tr>
+<td>Km, kot, düşey kurp boyunu sayıyla girmek</td>
+<td>Noktada sağ tık → <strong>Km, kot, düşey kurp gir…</strong></td>
+</tr>
+<tr>
+<td>Nokta eklemek</td>
+<td>Boş yerde sağ tık → <strong>Buraya düşey nokta ekle</strong></td>
+</tr>
+<tr>
+<td>Nokta silmek</td>
+<td>Noktada sağ tık → <strong>Düşey noktayı sil</strong></td>
+</tr>
+<tr>
+<td>Kot kuralı</td>
+<td>Noktada sağ tık → <strong>Kot kuralı</strong>: &quot;kotu sabit&quot; (ör. menfez akar kotu) ya da &quot;eğimi koru&quot;</td>
+</tr>
+<tr>
+<td>Hepsini tabloda görmek</td>
+<td><strong>Güzergâh / Kesit → Boykesit / Düşey → Düşey noktalar…</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Onaylı proje kesitleriniz (KSP) varsa <strong>Boykesit / Düşey → KSP ile karşılaştır</strong> düşeyin onlarla tutup tutmadığını gösterir.</p>
+<h3 id="a8-kubaji-kontrol-edin">A8. Kübajı kontrol edin<a class="anchor" href="#a8-kubaji-kontrol-edin" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>Kübaj ayrıca &quot;hesaplat&quot; demeden her değişiklikte yenilenir.</p>
+<ol>
+<li><p><strong>Kübaj tablosu</strong>nda bir satıra tıklayın: kesit enkesitte açılır, planda ve profilde işaretlenir.</p>
+</li>
+<li><p><strong>Uyarı</strong> sütunu dolu kesitlere tek tek bakın:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Uyarı</th>
+<th>Çözüm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>şev araziye ulaşmadı / siyah kesit proje genişliğinden kısa</td>
+<td><strong>Kesit genişliği…</strong> artırın; ya da ölçü o tarafta bitiyordur</td>
+</tr>
+<tr>
+<td>siyah kesit yok / siyah modelde boşluk</td>
+<td>Kesit ölçü alanının dışında ya da modelde delik var: A2 ve Senaryo B</td>
+</tr>
+<tr>
+<td>tip kesit atanmamış / tip kesit aralıkları arasında boşluk</td>
+<td><strong>Tip kesit editörü</strong>'nde km aralığı o kesiti kapsamıyor</td>
+</tr>
+<tr>
+<td>kırmızı kot yok</td>
+<td>Düşey o km'ye ulaşmıyor: profilde uca düşey nokta ekleyin</td>
+</tr>
+</tbody>
+</table></div>
+</li>
+<li><p>Tek kesitin siyahı yanlışsa: enkesitte <strong>sağ tık → Siyahı elle düzelt (tablo)…</strong> (kesitin siyah noktaları tabloda düzeltilir) ya da <strong>Kesit notu…</strong>. Düzeltme kesitin arazideki yerine bağlıdır; güzergâh değişip kesit kayarsa kullanılmaz (&quot;N elle düzeltme kullanılmadı&quot;).</p>
+</li>
+<li><p><strong>Güzergâh / Kesit → Enkesit → Kesitlerle karşılaştır</strong> ve <strong>Seçili kesitin noktaları…</strong> başka kaynaktan gelen kesitlerle ve seçili kesitin noktalarıyla ilgilidir.</p>
+</li>
+<li><p><strong>Kübaj / Çıktı → Kübaj → Yapı metrajı:</strong> tip kesitteki beton, taş, kaplama öğelerinin m²/m ve toplam m³ değeri.</p>
+</li>
+<li><p>Durum çubuğunda toplam kazı / dolgu ve uyarılı kesit sayısı her an görünür.</p>
+</li>
+</ol>
+<h3 id="a9-ciktilar">A9. Çıktılar<a class="anchor" href="#a9-ciktilar" aria-label="Bu başlığa bağlantı">#</a></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Çıktı</th>
+<th>Nereden</th>
+<th>Biçim</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kübaj cetveli</td>
+<td><strong>Kübaj / Çıktı → Kübaj → Kübaj cetveli</strong> (komut <code>KUBAJ</code>)</td>
+<td>Excel, PDF, CSV</td>
+</tr>
+<tr>
+<td>Enkesit paftaları</td>
+<td><strong>Kübaj / Çıktı → Paftalar → Enkesit paftaları</strong></td>
+<td>PDF, DXF, DWG (varsayılan A1, 1/200)</td>
+</tr>
+<tr>
+<td>Boy profil paftaları</td>
+<td><strong>Kübaj / Çıktı → Paftalar → Boy profil paftaları</strong></td>
+<td>PDF, DXF, DWG (A3, yatay 1/1000, düşey 1/100)</td>
+</tr>
+<tr>
+<td>Plan</td>
+<td><strong>Kübaj / Çıktı → Çıktılar → Plan (DXF)…</strong></td>
+<td>DXF, DWG, gerçek koordinat</td>
+</tr>
+<tr>
+<td>Netcad'e bütün takım</td>
+<td><strong>Kübaj / Çıktı → Çıktılar → Netcad takımı</strong></td>
+<td>KTB + LIS + KSE + KSP + PLX (kazı sonrası varsa ayrı KSE de)</td>
+</tr>
+<tr>
+<td>Yalnız güzergâh / tip kesit</td>
+<td><strong>Güzergâh → KTB…</strong>, <strong>Tip kesit → PLX…</strong></td>
+<td>Netcad KTB, PLX</td>
+</tr>
+<tr>
+<td>Civil 3D ve diğerleri</td>
+<td><strong>LandXML 1.2…</strong></td>
+<td>Güzergâh, düşey, arazi modeli</td>
+</tr>
+<tr>
+<td>Aplikasyon</td>
+<td><strong>Aplikasyon</strong></td>
+<td>Senaryo G</td>
+</tr>
+<tr>
+<td>HEC-RAS</td>
+<td><strong>HEC-RAS geometri…</strong></td>
+<td>Senaryo F</td>
+</tr>
+<tr>
+<td>Hepsi tek tıkla</td>
+<td><strong>Toplu çıktı</strong></td>
+<td>Senaryo E</td>
+</tr>
+<tr>
+<td>Şöme tablosu</td>
+<td><strong>ProCAD menüsü → Gönder → Şöme tablosu ve aliymanlar (Excel)…</strong></td>
+<td>Excel</td>
+</tr>
+<tr>
+<td>Arazi modeli</td>
+<td><strong>ProCAD menüsü → Gönder → Arazi modeli DXF / DWG…</strong></td>
+<td>Üçgenler, noktalar, kırık hatlar, ayrıntılar, şev taraması, eş yükselti</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Netcad'e dönüş:</strong> <strong>Netcad takımı</strong> bir KTB adı sorar; diğer dosyalar aynı adla yazılır. Yazıldıktan sonra kontrol edin: hangi dosyaların yazıldığı durum satırında, uyarılar notlar penceresinde çıkar. PLX'e yapı öğeleri ve şev tablosunun ikinci bandı yazılmaz (notlarda bildirilir).</p>
+<p><strong>DXF sürümü:</strong> kaydet penceresinde <strong>DXF — AutoCAD 2000</strong>'i (varsayılan) seçin: Netcad daha yeni sürümü açmaz, dosya dolu olduğu halde boş ekran görünür. İkinci seçenek AutoCAD 2010'dur. <strong>DWG — AutoCAD 2004</strong> de seçilebilir.</p>
+<p><strong>Enkesit paftasında şablon:</strong> <strong>Enkesit paftaları</strong>'nı seçince hangi şablonun kullanılacağı sorulur. <strong>Netcad / DSİ kesit paftası</strong> şablonu Netcad enkesit çizimi bantları, paftanın sağında kübaj cetveli ve DSİ anteti içerir; bu şablonda antet bilgileri (İdare, Proje adı, İşin adı, Yüklenici, Çizen, Kontrol, Onaylayan, Tarih, Pafta no öneki) sorulur; boş bıraktığınız alan antette boş kutu kalır. Şablonlar için Senaryo J'ye bakın.</p>
+<h3 id="a10-kubaji-onaylamak-dondurmak">A10. Kübajı onaylamak (dondurmak)<a class="anchor" href="#a10-kubaji-onaylamak-dondurmak" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>İdareye sunulan kübaj sonradan değişmemelidir.</p>
+<ol>
+<li>Projeyi kaydedin (Ctrl+S).</li>
+<li><strong>Kübaj / Çıktı → Kübaj → Kübajı onayla</strong> (komut <code>ONAY</code>): ad (ör. &quot;Proje kübajı&quot;, &quot;Hakediş 1&quot;) ve not girin. Uyarılı kesit varsa &quot;yine de onaylansın mı&quot; diye sorar.</li>
+<li>Onaylanan tablo proje dosyasında donar; güzergâhı, düşeyi ya da tip kesiti sonra değiştirseniz de değişmez. Proje ise dinamik çalışmaya devam eder (sonraki hakediş için).</li>
+<li><strong>Onaylı kübajlar</strong> dondurulmuş tabloları, tarihlerini ve güncel kübajla farkı gösterir; seçileni CSV'ye aktarırsınız.</li>
+</ol>
+<p>Birden çok eksen varsa onay eksen eksen yapılır ve ada eksen adı eklenir (&quot;Hakediş 3 — Sol kol&quot;).</p>
+<h3 id="tipik-hatalar-senaryo-a">Tipik hatalar (Senaryo A)<a class="anchor" href="#tipik-hatalar-senaryo-a" aria-label="Bu başlığa bağlantı">#</a></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Belirti</th>
+<th>Neden ve çözüm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&quot;Bu iş için güzergâh gerekli&quot;</td>
+<td>Proje yalnız ölçüyle başladı: A4</td>
+</tr>
+<tr>
+<td>Kübaj tablosu boş</td>
+<td>Güzergâh ya da tip kesit yok: A4 ve A6</td>
+</tr>
+<tr>
+<td>Bütün kesitlerde kazı 0</td>
+<td>Kırmızı kot arazinin üstünde: düşeyi indirin (A7)</td>
+</tr>
+<tr>
+<td>Eksen çizerken tık &quot;reddediliyor&quot;</td>
+<td>YAKALA açık ve yakalanacak nesne yok: F3 ile Serbest</td>
+</tr>
+<tr>
+<td>Kesitler yanlış yerden kesiliyor</td>
+<td>Kesit ölçü alanının dışına taşıyor ya da modelde uzun köprü üçgenler var: <strong>Üçgen oluştur…</strong>'da en uzun kenarı küçültün</td>
+</tr>
+<tr>
+<td>Netcad DXF'i boş gösteriyor</td>
+<td>DXF'i AutoCAD 2000 sürümünde kaydedin</td>
+</tr>
+<tr>
+<td>Kübaj Netcad'inkinden farklı</td>
+<td>Aynı modelle karşılaştırın: 5. bölüm</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="senaryo-b-siyah-alimdan-kendi-modelinizi-kurmak">Senaryo B: Siyah alımdan kendi modelinizi kurmak<a class="anchor" href="#senaryo-b-siyah-alimdan-kendi-modelinizi-kurmak" aria-label="Bu başlığa bağlantı">#</a></h2>
+<p><strong>Elinizde:</strong> kodlu nokta dosyası (NCN / TXT), AutoCAD halihazır ya da noktalarını kullanmak istediğiniz bir NCZ. Amaç: Netcad'e bağımlı olmadan temiz bir üçgen model kurmak.</p>
+<h3 id="b1-noktalari-okutmak">B1. Noktaları okutmak<a class="anchor" href="#b1-noktalari-okutmak" aria-label="Bu başlığa bağlantı">#</a></h3>
+<ol>
+<li><strong>ProCAD menüsü → Yeni</strong> (ya da mevcut projede <strong>ProCAD menüsü → Ekle → Siyah arazi: …</strong>).</li>
+<li><strong>Arazi Modeli → Veri → Siyah arazi ▾ → Nokta dosyası — ProCAD modeli kurar (NCN / TXT)…</strong></li>
+<li>Okunurken kodlar alım düzenine göre yorumlanır (aşağıdaki tablo). Okuma notlarını (sarı şerit) okuyun: hangi kod nasıl yorumlandı, hangi noktalar modele alınmadı, hangi kıyı hatları birleştirildi ya da bölündü burada nokta adlarıyla yazar.</li>
+</ol>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Kod (örnek)</th>
+<th>Ne olur</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>a</code>, <code>nokta</code>, <code>arazi</code></td>
+<td>Yalnızca arazi noktası</td>
+</tr>
+<tr>
+<td><code>td</code>, <code>direk</code></td>
+<td>Ayrıntı noktası (DIREK katmanı); modele girmez</td>
+</tr>
+<tr>
+<td><code>sb</code> → SEV_BASI, <code>sd</code> → SEV_DIBI, <code>…dibi</code>, <code>dere</code>, <code>kanal</code></td>
+<td>Kırık hat. Her kıyı mansaptan membaya tek hat olur</td>
+</tr>
+<tr>
+<td><code>…yol</code>, <code>patika</code>, <code>menfez</code></td>
+<td>İki kenarlı şerit: zikzak ya da karşılıklı alınmış noktalar sol ve sağ kenara ayrılır; kenarlar kırık hattır</td>
+</tr>
+<tr>
+<td><code>…duvar</code>, <code>…duvardibi</code>, <code>istinat</code></td>
+<td>Duvar üstü ve dibi kırık hat; modele girer</td>
+</tr>
+<tr>
+<td><code>…bina</code>, <code>…ev…</code>, <code>…kose</code>, <code>atolye</code>, <code>cesme</code></td>
+<td>Kapalı çokgen: yakın köşeler tek çokgen olur, 3 köşe alınmışsa 4. köşe dik açıdan tamamlanır; köşeler zemin sayılmaz, modele girmez</td>
+</tr>
+<tr>
+<td><code>base…</code>, <code>kurulum</code>, <code>poligon</code></td>
+<td>Modele girmez</td>
+</tr>
+<tr>
+<td>diğerleri (<code>odunluk</code>, <code>…btn</code> …)</td>
+<td>Ayrıntı çizgisi; modele girmez</td>
+</tr>
+</tbody>
+</table></div>
+<p>Her kod kendi katmanında ve renginde çizilir; sol panel → <strong>Katmanlar</strong> → &quot;Çizim katmanları&quot; altında ayrı ayrı açılıp kapanır. Şev dibi varsa dere akarı (şev diplerinin arasında modelin en alçak yolu) çizilir. Kod tablosunu değiştirecek bir pencere yoktur.</p>
+<p>DWG / DXF halihazırda N_Takeometri ve N_Detay noktaları ile şev, dere, yol katmanları kırık hat olur; zeminden 2 m yüksek detay noktaları (bina köşesi gibi) öneri olarak bildirilir, kendiliğinden çıkarılmaz.</p>
+<h3 id="b2-ucgenleri-kurmak">B2. Üçgenleri kurmak<a class="anchor" href="#b2-ucgenleri-kurmak" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p><strong>Arazi Modeli → Üçgen Oluştur → Üçgen oluştur…</strong> (komut <code>UCGEN</code>). Pencerede şunlar var:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Ayar</th>
+<th>Ne işe yarar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>En uzun üçgen kenarı</strong></td>
+<td>Bundan uzun kenarlı üçgenler atılır (Netcad'in BOZUK_UCGEN'i). Ölçü aralığınızın 2–3 katı verin. Ayrı düğme: <strong>En uzun üçgen kenarı…</strong></td>
+</tr>
+<tr>
+<td>Dış sınır temizliği (en büyük açı)</td>
+<td>Varsayılan 120°; 0 kapalı. Ölçü alanının dışına taşan yassı üçgenleri soyar</td>
+</tr>
+<tr>
+<td>En kısa üçgen kenarı + en çok kot farkı</td>
+<td>Birbirine çok yakın ve kotu tutan iki noktadan biri dışlanır; yakın ama kotu çok farklı noktalar (duvar, şev) dışlanmaz, raporda listelenir</td>
+</tr>
+<tr>
+<td>En küçük / en büyük Z</td>
+<td>Aralık dışındaki noktaları dışlar</td>
+</tr>
+<tr>
+<td>Sınır yakınlık kriteri</td>
+<td>Modelin dışından içe doğru uzun dış kenarlı üçgenleri soyar</td>
+</tr>
+<tr>
+<td><strong>Binaları delik yap</strong></td>
+<td>Bina, ev, atölye çokgenlerinin içinde üçgen kurulmaz</td>
+</tr>
+<tr>
+<td><strong>Kota duyarlı üçgenleme</strong></td>
+<td>Sırt ve vadiyi kodlanmamış olsa da izler; Netcad modelinden ayrılır</td>
+</tr>
+</tbody>
+</table></div>
+<p>Hepsi tek adımda uygulanır, Ctrl+Z geri alır. Ölçü alanından çok uzaktaki noktalar (çizim hatası, 0,0'a düşmüş köşe) modele alınmaz, notta yazılır.</p>
+<h3 id="b3-elle-duzeltme">B3. Elle düzeltme<a class="anchor" href="#b3-elle-duzeltme" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p><strong>Arazi Modeli → Model Düzelt</strong> grubu (yalnız ölçüden kurulan modelde çalışır; Netcad NCZ üçgen modelinde ölçü noktaları olmadığı için kullanılamaz). Düzeltmeden sonra <strong>Düzenle → Seçim → Seç</strong>'e dönün (Esc de seçime döndürür).</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Araç</th>
+<th>Komut</th>
+<th>Ne yapar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Model düzelt</strong></td>
+<td><code>MODELDUZELT</code></td>
+<td>Çizim çizgisine (koddan çizilen yol kenarı, duvar dibi ya da elle çizilen çizgi) tıklayın; çizgi kırık hat olur, üçgen kenarları onu kesmez</td>
+</tr>
+<tr>
+<td><strong>Nokta ekle</strong></td>
+<td><code>NOKTAEKLE</code></td>
+<td>Tıklanan yere ölçü noktası; ad, kot (boşsa modelden okunur) ve kod sorulur</td>
+</tr>
+<tr>
+<td><strong>Nokta sil (dışla)</strong></td>
+<td><code>DISLA</code></td>
+<td>Yakınlaşınca ölçü noktaları görünür; tıklanan nokta modelden çıkar (kırmızı ×), yeniden tıklamak geri alır. Bina köşesi aslında zemindeyse bununla geri alırsınız</td>
+</tr>
+<tr>
+<td><strong>Üçgen sil</strong></td>
+<td><code>UCGENSIL</code></td>
+<td>Tıklanan üçgen çıkar; delik olarak saklanır, model yeniden kurulsa da yerinde kalır. <strong>Delikleri kaldır</strong> geri getirir</td>
+</tr>
+<tr>
+<td><strong>Üçgen döndür</strong></td>
+<td><code>UCGENDONDUR</code></td>
+<td>Üçgen kenarına tıklayın; kenar karşı köşelere çevrilir (kırık hat olarak eklenir)</td>
+</tr>
+<tr>
+<td><strong>Kırık hat çiz</strong> / <strong>Kırık hat sil</strong></td>
+<td><code>KIRIKHAT</code> / <code>KIRIKHATSIL</code></td>
+<td>Noktalara sırayla tıklayın; sağ tık, çift tık ya da Enter bitirir, Esc vazgeçer. Kırık hatlar turuncudur</td>
+</tr>
+<tr>
+<td><strong>Model sınırı</strong></td>
+<td><code>SINIR</code></td>
+<td>Köşelere tıklayarak çokgen çizin; dışında kalan üçgenler atılır (mavi kesik çizgi). <strong>Model sınırını kaldır</strong> geri alır</td>
+</tr>
+<tr>
+<td><strong>Delik çiz</strong></td>
+<td><code>DELIK</code></td>
+<td>Havuz, bina içi gibi alanı modelden çıkarır</td>
+</tr>
+</tbody>
+</table></div>
+<p>Her değişiklikten sonra model arka planda yeniden kurulur, kesitler ve kübaj yenilenir.</p>
+<p><strong>Bozuk üçgenler nasıl bulunur ve düzeltilir:</strong></p>
+<ol>
+<li><strong>Model denetimi</strong> listesindeki Y, X yerine gidin (<code>GIT Y X</code> komutu planı o noktaya götürür ve arazi kotunu yazar).</li>
+<li>Üst üste binen ya da çok sivri üçgen: <strong>Üçgen döndür</strong> ile kenarı çevirin.</li>
+<li>Duvar gibi dik üçgen: duvarın üst ve alt çizgisi kırık hat olmalı; <strong>Model düzelt</strong> ile ya da <strong>Kırık hat çiz</strong> ile hatları tanımlayın.</li>
+<li>Dere tabanında zikzak (ters eğim) ya da çukur nokta: noktanın kodu ya da kotu yanlıştır. <strong>Nokta sil (dışla)</strong> ile çıkarın ya da alımı kontrol edin.</li>
+<li>Yanlış yere köprü kuran uzun üçgen: <strong>En uzun üçgen kenarı…</strong> küçültün ya da <strong>Üçgen sil</strong> / <strong>Delik çiz</strong>.</li>
+<li><strong>Model karnesi</strong> bütün satırlar İYİ olana kadar tekrarlayın.</li>
+</ol>
+<h3 id="b4-sev-taramasi">B4. Şev taraması<a class="anchor" href="#b4-sev-taramasi" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p><strong>Arazi Modeli → Analiz → Şev taraması</strong> (komut <code>TARAMA</code>): şev başı hattı boyunca her 1 m'de (değiştirilebilir) en yakın şev dibine çizgi çeker (SEV_TARAMA katmanı). <strong>Ters şev</strong> (şev başı şev dibinden alçak), <strong>çok dik şev</strong>, <strong>şev dibi yok</strong>, <strong>şevde yassı üçgen</strong> sorunlarını yerleriyle listeler. Netcad'de elle yapılan taramanın otomatiğidir.</p>
+<h3 id="b5-ncz-ek-katman-sorusu">B5. NCZ ek katman sorusu<a class="anchor" href="#b5-ncz-ek-katman-sorusu" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>Netcad NCZ'sinde ölçü noktaları dosyada saklanmaz; NCZ'yi iki biçimde alabilirsiniz:</p>
+<ul>
+<li><strong>Netcad üçgen modeli (NCZ)…:</strong> Netcad'in modeli olduğu gibi gelir (düzenleme araçları çalışmaz).</li>
+<li><strong>NCZ noktalarından ProCAD modeli…:</strong> NCZ'nin noktaları ve çizgileriyle model ProCAD'de yeniden kurulur; eksik üçgenler dolar, <strong>Nokta sil (dışla)</strong> ve kırık hat araçları çalışır. 3B çoklu çizgiler (yol, kaldırım, bina) kırık hat adayı olur.</li>
+</ul>
+<p>NCZ'deki çizgi, kot yazısı ve sembolleri çizim olarak almak için <strong>Araçlar → Yardımcı İşlemler → Altlık çizgileri al</strong> kullanılır: NCZ'nin katman adları <code>ALTLIK_…</code> önekiyle gelir, kotlu 3B çoklu çizgiler (eş yükselti eğrileri dahil) kotlarıyla gelir. Bunlar kübajı etkilemez, projeyle kaydedilir ve plan DXF'ine yazılır.</p>
+<h3 id="b6-arazi-modelini-netcad-autocad-e-vermek">B6. Arazi modelini Netcad / AutoCAD'e vermek<a class="anchor" href="#b6-arazi-modelini-netcad-autocad-e-vermek" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p><strong>ProCAD menüsü → Gönder → Arazi modeli DXF / DWG…</strong> üçgenleri 3B yüz olarak, noktaları kod katmanlarında, kırık hatları, ayrıntıları, şev taramasını ve eş yükselti eğrilerini (EGRI_ANA, EGRI_ARA) yazar. <strong>AutoCAD 2000</strong> sürümünü seçin. Kaydet penceresinde &quot;Netcad NCZ — deneysel&quot; de vardır; çıktıyı mutlaka Netcad'de açarak doğrulayın (yazılar, yaylar ve bloklar NCZ'ye yazılmaz).</p>
+<h3 id="tipik-hatalar-senaryo-b">Tipik hatalar (Senaryo B)<a class="anchor" href="#tipik-hatalar-senaryo-b" aria-label="Bu başlığa bağlantı">#</a></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Belirti</th>
+<th>Neden ve çözüm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Binanın içinde üçgen var</td>
+<td>&quot;Binaları delik yap&quot;ı işaretleyin; bina kodu <code>…bina</code>, <code>…ev</code> olmalı</td>
+</tr>
+<tr>
+<td>Kesitte şev dibi yerine ters eğimli zikzak</td>
+<td>Alımda şev dibi kotu hatalı; Model denetimi ve Şev taraması yerini gösterir</td>
+</tr>
+<tr>
+<td>Menfez ağzında dere kapanmış gibi görünüyor</td>
+<td>Menfez kenarı dere tabanını kesiyor olabilir; kesişen hatlarda alttaki hat bölünür, notlarda yazar</td>
+</tr>
+<tr>
+<td>Nokta düğmeleri çalışmıyor</td>
+<td>Model NCZ'den okunmuş: <strong>NCZ noktalarından ProCAD modeli</strong> ile yeniden kurun</td>
+</tr>
+<tr>
+<td>Hata sonrası eski haline dönmek istiyorum</td>
+<td>Ctrl+Z (her düzenleme tek adım)</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="senaryo-c-hakedis-kubaji-kazi-sonrasi-olcu">Senaryo C: Hakediş kübajı (kazı sonrası ölçü)<a class="anchor" href="#senaryo-c-hakedis-kubaji-kazi-sonrasi-olcu" aria-label="Bu başlığa bağlantı">#</a></h2>
+<p><strong>Elinizde:</strong> onaylı proje projesi (güzergâh, düşey, tip kesit) ve arazide kazı yapıldıktan sonra alınmış ölçü (NCZ, NCN ya da DWG). Amaç: yapılan, kalan, fazla ve hakedişe girecek kazıyı bulmak, onaylamak (dondurmak) ve çıktısını almak.</p>
+<h3 id="c1-hazirlik">C1. Hazırlık<a class="anchor" href="#c1-hazirlik" aria-label="Bu başlığa bağlantı">#</a></h3>
+<ol>
+<li>Projeniz açık ve kübaj hesaplanmış olmalıdır (Senaryo A). Hakedişte <strong>proje değişmez</strong>: güzergâh, düşey ve tip kesitleri önceki onaylı kübajdaki haliyle bırakın.</li>
+<li>Eski hakedişin onaylı kübajı varsa <strong>Kübaj / Çıktı → Kübaj → Onaylı kübajlar</strong> ile durduğunu kontrol edin.</li>
+</ol>
+<h3 id="c2-kazi-sonrasi-olcuyu-eklemek">C2. Kazı sonrası ölçüyü eklemek<a class="anchor" href="#c2-kazi-sonrasi-olcuyu-eklemek" aria-label="Bu başlığa bağlantı">#</a></h3>
+<ol>
+<li><p><strong>Arazi Modeli → Veri → Kazı sonrası ▾</strong> menüsünden dosya türünü seçin:</p>
+<ul>
+<li><strong>Netcad üçgen modeli (NCZ)…</strong></li>
+<li><strong>NCZ noktalarından ProCAD modeli (eksik üçgenler dolar)…</strong></li>
+<li><strong>Nokta dosyası (NCN / TXT)…</strong></li>
+<li><strong>AutoCAD (DWG / DXF)…</strong></li>
+</ul>
+<p>(Ayrıca <strong>Nokta bulutu</strong> ile drone verisi doğrudan <strong>Kazı sonrası olarak kur</strong> seçeneğiyle eklenebilir: Senaryo H.)</p>
+</li>
+<li><p>Model kurulunca kübaj tablosuna şu sütunlar eklenir:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Sütun</th>
+<th>Anlamı</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Yapılan m³</strong></td>
+<td>Siyah ile kazı sonrası arasındaki kazı</td>
+</tr>
+<tr>
+<td><strong>Kalan m³</strong></td>
+<td>Proje kotuna inmek için kalan kazı (kazı sonrası yüzeyi proje kotunun üstünde)</td>
+</tr>
+<tr>
+<td><strong>Aşırı m³</strong></td>
+<td>Proje kotunun altına inilen (fazla) kazı</td>
+</tr>
+<tr>
+<td><strong>Hakedişe m³</strong></td>
+<td>Proje çizgisinin <strong>içinde</strong> yapılan kazı. Projeden geniş ya da derin açılan kısım girmez</td>
+</tr>
+</tbody>
+</table></div>
+</li>
+<li><p>Enkesitte <strong>yeşil çizgi</strong> kazı sonrası yüzeyidir; <strong>mavi kesik çizgi</strong> hakediş kesitidir (kazı sonrası çizgisinin proje kazısı içinde kalan yeri olduğu gibi, dışına taşan yeri proje çizgisi üzerinden alınır; fazla kazı ödenmez).</p>
+</li>
+<li><p>Kazı sonrası alımı araziye bağlanmıyorsa (suyun içi, şev ya da şev başı ölçülmemiş) uç tamamlanır: son parça aynı eğimle araziye uzatılır; proje içinde araziye varmıyorsa ölçülmeyen kısım proje çizgisiyle tamamlanır. Kesit uyarısı tamamlandığını söyler. Bu DSİ hakediş kesitlerinin çizilme biçimidir.</p>
+</li>
+<li><p><strong>Kazı sonrası yüzeyini kaldır</strong> (aynı menüde) ölçüyü projeden çıkarır.</p>
+</li>
+</ol>
+<h3 id="c3-arazide-sev-farkli-acilmissa">C3. Arazide şev farklı açılmışsa<a class="anchor" href="#c3-arazide-sev-farkli-acilmissa" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p><strong>Kübaj / Çıktı → Kübaj → Arazi şevi:</strong> kazı sonrası yüzeyinden her kesitte kazı şevi ve kazı tabanı ölçülür, tablo halinde gösterilir. Ortanca şev (değiştirilebilir) tip kesitlerin kazı şevine yazılır; taban genişliği projedeki gibi kalır. Ctrl+Z geri alır. Hakedişte kazı şevi arazide açılan şev sayılıyorsa bunu kullanın; proje şevi geçerliyse kullanmayın.</p>
+<h3 id="c4-ek-olcu-yuzeyleri-ara-alimlar">C4. Ek ölçü yüzeyleri (ara alımlar)<a class="anchor" href="#c4-ek-olcu-yuzeyleri-ara-alimlar" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>Siyah ve kazı sonrası dışında başka ara ölçüleriniz varsa (1. alım, heyelan sonrası, temel kazısı, dolgu üstü …):</p>
+<ol>
+<li><strong>Kazı sonrası ▾ → Ek ölçü yüzeyleri (1. alım, heyelan sonrası, dolgu üstü …)…</strong> (komut <code>YUZEYLER</code>).</li>
+<li>Pencerede <strong>Ekle…</strong> ile dosyayı (NCZ, NCN, TXT, DWG, DXF) seçin; her yüzeye <strong>ad, renk ve açıklama</strong> verin. <strong>Düzenle…</strong>, <strong>Yukarı</strong>, <strong>Sil</strong> vardır.</li>
+<li>Enkesitte her yüzey kendi renginde çizgi olarak çıkar, yanında <strong>lejant</strong> durur; lejanttaki yüzeye <strong>sağ tıkla</strong> gizlenir / gösterilir.</li>
+<li>Netcad çıktısında her ek yüzey <strong>ayrı bir KSE</strong> olur.</li>
+<li>Ek yüzeyler dolgu bölgelerinde alt veya üst sınır olarak kullanılabilir (Senaryo D).</li>
+</ol>
+<h3 id="c5-kazi-sonrasi-yuzeyini-siyahla-karsilastirmak">C5. Kazı sonrası yüzeyini siyahla karşılaştırmak<a class="anchor" href="#c5-kazi-sonrasi-yuzeyini-siyahla-karsilastirmak" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p><strong>Arazi Modeli → Analiz → Yüzey karşılaştır…</strong> siyah modeli başka bir modelle (NCZ, nokta dosyası, DWG ya da varsa kazı sonrası yüzeyi) karşılaştırır: aynı üçgen oranı, ızgarada kot farkı (ortalama, karesel ortalama, en büyük), 10 cm'den farklı alan, en farklı 10 yer ve iki yüzey arası hacim. Kazı sonrası ile karşılaştırınca &quot;üstünde&quot; hacim yapılan kazıdır. Karşılaştırmadan sonra planda <strong>Fark haritası</strong> katmanı açılır: kırmızı siyahın yukarıda olduğu yer (kazı), mavi aşağıda (dolgu).</p>
+<h3 id="c6-kubaji-onaylamak-yapilan-is">C6. Kübajı onaylamak (yapılan iş)<a class="anchor" href="#c6-kubaji-onaylamak-yapilan-is" aria-label="Bu başlığa bağlantı">#</a></h3>
+<ol>
+<li>Projeyi kaydedin.</li>
+<li><strong>Kübaj / Çıktı → Kübaj → Kübajı onayla</strong> (ya da <code>ONAY</code>). Kazı sonrası ölçü varsa program onay türünü sorar:
+<ul>
+<li><strong>Evet:</strong> yapılan iş. Hakedişe giren gerçekleşen kazı dondurulur.</li>
+<li><strong>Hayır:</strong> proje kübajı.</li>
+</ul>
+</li>
+<li>Ad olarak &quot;Hakediş 1&quot;, &quot;Hakediş 2&quot; gibi yazın ve not ekleyin.</li>
+<li><strong>Kübaj / Çıktı → Kübaj → Onaylı kübajlar:</strong> dondurulmuş tablolar, tarihleri ve güncel kübajla farkları. Seçileni CSV'ye aktarabilirsiniz.</li>
+</ol>
+<p>Sonraki hakedişte yeni kazı sonrası ölçüsünü aynı yerden yükleyin (eskisinin yerine geçer) ve yeniden onaylayın (&quot;Hakediş 2&quot;). Önceki onaylı tablolar değişmez.</p>
+<h3 id="c7-ciktilar">C7. Çıktılar<a class="anchor" href="#c7-ciktilar" aria-label="Bu başlığa bağlantı">#</a></h3>
+<ol>
+<li><strong>Kübaj / Çıktı → Kübaj → Kübaj cetveli:</strong> yapılan, kalan, aşırı ve hakedişe giren kazı sütunlarıyla Excel, PDF ya da CSV. (Şablon seçeneği için Senaryo J: &quot;Kübaj cetveli&quot; şablonunda üç yönlü sütunlar yalnız kazı sonrası ölçüsü varsa çıkar.)</li>
+<li><strong>Kübaj / Çıktı → Çıktılar → Netcad takımı:</strong> KTB, LIS, KSE (siyah), KSP (proje) ile birlikte kazı sonrası için ayrı KSE yazılır; hakediş kesiti de <code>_HAKEDIS.KSE</code> olarak yazılır.</li>
+<li><strong>Enkesit paftaları:</strong> kesitte kazı sonrası ve hakediş çizgileri şablondaki &quot;Kazı sonrası çizgisi&quot; ve &quot;Hakediş&quot; seçeneklerine göre çizilir.</li>
+<li>Zemin sınıfı ya da kütle denetimi gerekiyorsa Senaryo F'deki <strong>Zemin sınıfları</strong> ve <strong>Brükner</strong>'e bakın; zemin sınıflı kübajda kazı sonrası ölçü varsa hakedişe giren kazı da aynı yüzdelerle sınıflanır.</li>
+</ol>
+<h3 id="tipik-hatalar-senaryo-c">Tipik hatalar (Senaryo C)<a class="anchor" href="#tipik-hatalar-senaryo-c" aria-label="Bu başlığa bağlantı">#</a></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Belirti</th>
+<th>Neden ve çözüm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Yapılan / Kalan sütunları yok</td>
+<td>Kazı sonrası ölçü yüklenmemiş (C2)</td>
+</tr>
+<tr>
+<td>Hakedişe giren, yapılan kazıdan az</td>
+<td>Normal: proje çizgisinden geniş ya da derin açılan kısım hakedişe girmez; fark <strong>Aşırı m³</strong>'te görünür</td>
+</tr>
+<tr>
+<td>Hakedişe giren çok küçük çıktı</td>
+<td>Şev araziye bağlanmamış olabilir (kazı sonrası ölçüsünde şev başı eksik); enkesitte &quot;tamamlandı&quot; uyarısına bakın, gerekirse <strong>Arazi şevi</strong></td>
+</tr>
+<tr>
+<td>Kazı sonrası yüzeyi yanlış yerde</td>
+<td>Koordinat sistemi farkı: <strong>Araçlar → Yardımcı Araçlar → Koordinat Dönüşümü</strong> (nokta dosyası için)</td>
+</tr>
+<tr>
+<td>Onaylı kübaj değişti sanıyorum</td>
+<td>Onaylı tablo değişmez; &quot;güncel&quot; ile farkı <strong>Onaylı kübajlar</strong>'da görürsünüz</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="senaryo-d-duvar-arkasi-tas-dolgu-gibi-ozel-kalemler">Senaryo D: Duvar arkası taş dolgu gibi özel kalemler<a class="anchor" href="#senaryo-d-duvar-arkasi-tas-dolgu-gibi-ozel-kalemler" aria-label="Bu başlığa bağlantı">#</a></h2>
+<p><strong>Elinizde:</strong> tip kesitte bulunmayan ama ayrı metrajı istenen bir bölge (duvar arkası taş dolgu, filtre, kum çakıl vb.). Amaç: bu bölgeyi kesitte tarayıp km aralığına göre ayrı kalem olarak kübaja eklemek.</p>
+<p><strong>Dolgu bölgeleri aracı</strong> sabit bir kural değil, sınırlarını her işte kendiniz seçtiğiniz bir araçtır.</p>
+<h3 id="d1-bolge-tanimlamak">D1. Bölge tanımlamak<a class="anchor" href="#d1-bolge-tanimlamak" aria-label="Bu başlığa bağlantı">#</a></h3>
+<ol>
+<li><p><strong>Kübaj / Çıktı → Kübaj → Dolgu bölgeleri</strong> (komut <code>DOLGUBOLGE</code>, <code>BOLGE</code>).</p>
+</li>
+<li><p>Soldaki listede <strong>Yeni</strong> ile bölge açın (<strong>Kopyala</strong>, <strong>Sil</strong> de var). Sağdaki formda:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Bölüm</th>
+<th>Alan</th>
+<th>Anlamı</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Bölge</strong></td>
+<td><strong>Ad</strong>, <strong>Renk (#RRGGBB)</strong></td>
+<td>Kesitte tarama ve tablo başlığı</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Başlangıç km</strong>, <strong>Bitiş km</strong></td>
+<td>Bölgenin uygulandığı km aralığı (ör. <code>0+400</code>)</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Yan</strong></td>
+<td>Sol / sağ</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Eksen (boş: hepsi)</strong></td>
+<td>Çoklu eksende hangi eksen</td>
+</tr>
+<tr>
+<td><strong>Alt ve üst sınır</strong></td>
+<td><strong>Alt sınır</strong></td>
+<td>Proje çizgisi, kazı sonrası, siyah ya da bir ek yüzey</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Üst sınır</strong>, <strong>Üst sınır değeri</strong>, <strong>Üst sınır çizgisi</strong></td>
+<td>Sabit kot, alt sınırın üstü (belli bir yükseklik), bir yüzey ya da tip kesit üstü</td>
+</tr>
+<tr>
+<td><strong>İç ve dış sınır</strong></td>
+<td><strong>İç sınır</strong>, <strong>İç uzaklık (m)</strong>, <strong>Yapı öğesi (adında geçen)</strong></td>
+<td>Sabit mesafe ya da <strong>tip kesit elemanının dış yüzü</strong> (duvarın arkası); öğe adının geçtiği yazı ile seçilir</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Dış sınır</strong>, <strong>Dış uzaklık / şev başı (m)</strong>, <strong>Şev yatay (1 düşeye)</strong></td>
+<td>Sabit mesafe, <strong>1:n şev</strong> ya da <strong>siyaha yapıştır</strong></td>
+</tr>
+</tbody>
+</table></div>
+</li>
+<li><p><strong>Uygula</strong> ile ekrana yansıtın, <strong>Tamam</strong> ile kapatın.</p>
+</li>
+</ol>
+<h3 id="d2-ornek-duvar-arkasi-tas-dolgu">D2. Örnek: duvar arkası taş dolgu<a class="anchor" href="#d2-ornek-duvar-arkasi-tas-dolgu" aria-label="Bu başlığa bağlantı">#</a></h3>
+<ul>
+<li><strong>Alt sınır:</strong> proje çizgisi (duvar temelinin üstü).</li>
+<li><strong>Üst sınır:</strong> tip kesit üstü ya da duvar üst kotu.</li>
+<li><strong>İç sınır:</strong> tip kesit elemanının dış yüzü (duvarın arka yüzü); yapı öğesi olarak duvarın adını yazın.</li>
+<li><strong>Dış sınır:</strong> 1:1 şev (<strong>Şev yatay</strong> = 1) ya da <strong>siyaha yapıştır</strong>.</li>
+<li><strong>Başlangıç km</strong> ve <strong>Bitiş km:</strong> dolgunun yapılacağı aralık. Aynı dolgunun iki farklı km aralığında farklı sınırlarla gerekiyorsa iki bölge tanımlayın (<strong>Kopyala</strong> işi kolaylaştırır).</li>
+<li><strong>Yan:</strong> dolgu sol duvarın gerisindeyse sol, sağdaysa sağ; iki yan için iki bölge.</li>
+</ul>
+<h3 id="d3-sonuc-nerede-gorunur">D3. Sonuç nerede görünür<a class="anchor" href="#d3-sonuc-nerede-gorunur" aria-label="Bu başlığa bağlantı">#</a></h3>
+<ul>
+<li><strong>Enkesit:</strong> bölge kendi renginde taralı çizilir.</li>
+<li><strong>Kübaj tablosu:</strong> &quot;Dolgu bölgeleri (alan · hacim)&quot; sütunu; her bölge ayrı kalem.</li>
+<li><strong>Çıktılar:</strong> kübaj cetvelinde ve enkesit paftalarında ayrı kalem olarak yer alır.</li>
+<li>Bölge <strong>kübaj toplamlarını değiştirmez</strong>; kazı ve dolgu toplamının dışında ek kalemdir.</li>
+</ul>
+<h3 id="d4-istasyon-bazli-tip-kesit">D4. İstasyon bazlı tip kesit<a class="anchor" href="#d4-istasyon-bazli-tip-kesit" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>Özel kalemin geometrisi tip kesitten geliyorsa tip kesidi km aralıklarına göre bölün:</p>
+<ol>
+<li><strong>Güzergâh / Kesit → Enkesit → Tip kesit editörü</strong>.</li>
+<li>Farklı kesit gereken aralık için <strong>Yeni</strong> ile ikinci tip kesit açın (ya da kopyalayıp düzenleyin).</li>
+<li>Altta <strong>Km aralıkları</strong> tablosunda her tip kesitin başlangıç ve bitiş km'sini verin (ör. &quot;Tip 1: 0+000 – 0+400&quot;, &quot;Tip 2: 0+400 – 1+000&quot;). Aralıklar güzergâhı boşluksuz örtmelidir; boşluk &quot;tip kesit aralıkları arasında boşluk&quot; uyarısı verir.</li>
+<li>Kübaj tablosunun &quot;tip kesit&quot; bilgisi ve enkesit paftasındaki tip kesit adı o km'deki tip kesiti gösterir.</li>
+</ol>
+<blockquote>
+<p>DSİ'de tip kesit genellikle bir kez onaylanır ve baştan sona aynı kesit kullanılır; km km değişen kesit kalıp işçiliğini artırır. Mümkünse tek tip kullanıp özel kalemleri Dolgu bölgeleriyle ayırın.</p>
+</blockquote>
+<h3 id="tipik-hatalar-senaryo-d">Tipik hatalar (Senaryo D)<a class="anchor" href="#tipik-hatalar-senaryo-d" aria-label="Bu başlığa bağlantı">#</a></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Belirti</th>
+<th>Neden ve çözüm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bölge kesitte görünmüyor</td>
+<td>Km aralığı o kesiti kapsamıyor, yan yanlış ya da eksen adı farklı</td>
+</tr>
+<tr>
+<td>Hacim sıfır</td>
+<td>Alt sınır üst sınırın üstünde kalmış ya da iç sınır dış sınırı geçmiş: sınırları yeniden seçin</td>
+</tr>
+<tr>
+<td>Bölge siyahı aşıyor</td>
+<td>Dış sınırı <strong>siyaha yapıştır</strong> yapın</td>
+</tr>
+<tr>
+<td>Sayılar beklenenden farklı</td>
+<td>Kazı sonrası alt sınır seçtiyseniz kazı sonrası ölçü yüklü olmalı</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="senaryo-e-coklu-eksen-yan-dere-kol">Senaryo E: Çoklu eksen (yan dere, kol)<a class="anchor" href="#senaryo-e-coklu-eksen-yan-dere-kol" aria-label="Bu başlığa bağlantı">#</a></h2>
+<p><strong>Elinizde:</strong> ana dere ve ona bağlanan bir ya da birkaç kol. Arazi modeli ortaktır; her eksenin kendi güzergâhı, düşeyi, tip kesitleri, km listesi ve kübajı vardır.</p>
+<h3 id="e1-yeni-eksen-eklemek">E1. Yeni eksen eklemek<a class="anchor" href="#e1-yeni-eksen-eklemek" aria-label="Bu başlığa bağlantı">#</a></h3>
+<ol>
+<li><strong>Güzergâh / Kesit → Güzergâh Tanımla → Eksenler</strong> (komut <code>EKSENLER</code>). Pencerede her eksenin boyu, kesit sayısı, kazı, dolgu ve hakedişe giren hacmi ve altta <strong>bütün eksenlerin toplamı</strong> görünür.</li>
+<li><strong>Yeni eksen…</strong> ad sorar (ör. &quot;Sol kol&quot;), boş bir eksen ekler, onu etkin yapar ve <strong>Eksen çiz</strong> aracını açar. Planda kırık noktalarına tıklayın.</li>
+<li>Dosyadan almak istiyorsanız yeni ekseni ekledikten sonra <strong>Güzergâh oku (KTB / LandXML)…</strong> etkin eksene yükler.</li>
+<li>Yeni eksen için Senaryo A'daki güzergâh, kesit, tip kesit ve düşey adımlarını tekrarlayın. Etkin eksenin kesit aralığı, genişlikleri ve ilk tip kesiti başlangıç olarak gelir.</li>
+<li><strong>Adlandır…</strong> ve <strong>Sil</strong> (son eksen silinemez; onaylı kübajlar silinmez) pencerede vardır. Ekleme, silme, adlandırma ve etkin eksen değişimi Ctrl+Z ile geri alınır.</li>
+</ol>
+<h3 id="e2-eksenler-arasinda-gezinmek">E2. Eksenler arasında gezinmek<a class="anchor" href="#e2-eksenler-arasinda-gezinmek" aria-label="Bu başlığa bağlantı">#</a></h3>
+<ul>
+<li>Durum çubuğunun solundaki <strong>Eksen</strong> kutusu, ya da Proje gezgininde eksene çift tık, ya da Eksenler penceresinde çift tık.</li>
+<li>Komut satırı: <code>EKSENSEC Sol kol</code> ya da <code>EKSENSEC 2</code>.</li>
+<li>Etkin olmayan eksenler planda soluk kahverengi, başlarında adlarıyla çizilir; yalnız etkin eksen sürüklenir (planda diğer eksene tıklayarak geçiş yoktur).</li>
+<li>Plan, boy profil, enkesit, kübaj tablosu, uzmanlar, asistan ve bütün çıktılar <strong>etkin ekseni</strong> kullanır.</li>
+</ul>
+<h3 id="e3-cikti-ve-onay">E3. Çıktı ve onay<a class="anchor" href="#e3-cikti-ve-onay" aria-label="Bu başlığa bağlantı">#</a></h3>
+<ul>
+<li><strong>Kübajı onayla</strong> her eksen için ayrı yapılır; ada eksen adı eklenir.</li>
+<li><strong>Kübaj / Çıktı → Çıktılar → Toplu çıktı</strong> (komut <code>TOPLU</code>): bütün eksenlerin çıktısını bir klasöre yazar.
+<ol>
+<li><strong>Seç…</strong> ile klasörü seçin (başlangıçta proje dosyasının yanındaki <code>&lt;proje&gt;_ciktilar</code>).</li>
+<li>İstenen çıktıları işaretleyin: kübaj cetveli, aplikasyon (<strong>Biçim:</strong> Netcad NCN ya da CSV ad,Y,X,Z,kod ya da ad,X,Y,Z,kod), enkesit paftaları, boy profil paftaları, HEC-RAS geometri, şöme tablosu. Yazılacak dosyalar önceden listelenir.</li>
+<li><strong>Yaz</strong>'a basın. Güzergâhı olmayan eksen atlanır; bir eksendeki hata diğerlerini durdurmaz. Sonuç listesinde dosya, durum (tamam / atlandı / hata) ve açıklama görünür; <strong>Klasörü aç</strong> klasörü açar. Aynı adlı dosya varsa tek onay istenir.</li>
+<li>Kübaj ve aplikasyon tek dosyadadır (kübaj Excel'inde Özet sayfası + eksen başına sayfa; aplikasyon noktaları <code>A1_</code>, <code>A2_</code> önekli). Paftalar ve HEC-RAS eksen başına ayrı dosyadır. Toplu çıktıdaki kübaj güncel kübajdır, onaylı değildir.</li>
+</ol>
+</li>
+</ul>
+<h3 id="e4-sinirlar">E4. Sınırlar<a class="anchor" href="#e4-sinirlar" aria-label="Bu başlığa bağlantı">#</a></h3>
+<ul>
+<li>Arazisi hazır siyah kesit (KSE) olan projeye eksen eklenmez.</li>
+<li>Netcad KTB'den gelen parametre bölümleri (dever vb.) yalnız o an etkin eksen için saklanır.</li>
+<li>Kolun ana dereye bağlandığı yerde kot denetimi ve kavşak geometrisi yoktur.</li>
+<li>Çok eksenli dosyayı ProCAD'in eski sürümleri açmaz.</li>
+</ul>
+<hr />
+<h2 id="senaryo-f-sanat-yapilari-zemin-siniflari-bruckner-kamulastir">Senaryo F: Sanat yapıları, zemin sınıfları, Brückner, kamulaştırma, hidrolik<a class="anchor" href="#senaryo-f-sanat-yapilari-zemin-siniflari-bruckner-kamulastir" aria-label="Bu başlığa bağlantı">#</a></h2>
+<p>Bu senaryo kübaj sonrası yapılan ek hesapları anlatır. Hepsi <strong>etkin eksen</strong> içindir.</p>
+<h3 id="f1-sanat-yapilari-ve-metraji">F1. Sanat yapıları ve metrajı<a class="anchor" href="#f1-sanat-yapilari-ve-metraji" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p><strong>Hidrolik → Yapılar → Sanat yapıları</strong> (komut <code>YAPI</code>): düşü, kutu menfez, brit ve geçiş yapısının beton, grobeton, kalıp ve (yaklaşık) demir metrajı.</p>
+<ol>
+<li><strong>Ekle ▾</strong> türü seçtirir. Yeni yapı, listede seçili yapının km'sine (liste boşsa güzergâh başına) konur; o km'deki tip kesitin kanalından ölçüler başlangıç değeri olarak gelir.</li>
+<li><strong>Profilden düşüleri al:</strong> düşey profildeki düşüleri (en çok 3 m'de en az 20 cm, en az %15 eğimle inen yerler) kendiliğinden yapı olarak ekler.</li>
+<li>Sağdaki ölçü kutularını kendi tip projenize göre değiştirin (değer girip alandan çıkınca metraj anında yenilenir). <strong>Çoğalt</strong>, <strong>Sil</strong>.</li>
+<li><strong>Excel…</strong> yapı yapı kalemleri yazar; <strong>Listeyi kopyala</strong> özeti panoya alır.</li>
+<li>Yapılar planda yerinde (düşü turuncu, menfez yeşil, brit macenta, geçiş camgöbeği; yalnız etkin eksenin yapıları) ve boy profilde adıyla çizilir. Kesitin km'sinde yapı varsa enkesitte ve pafta başlığında adı yazar. <strong>Sanat yapıları</strong> katmanı hepsini açar / kapatır.</li>
+<li>Ekleme, silme ve ölçü değişikliği Ctrl+Z ile geri alınır. Planda yapıya tıklayarak düzenleme yoktur.</li>
+</ol>
+<p><strong>Menfezi planda yerleştirmek.</strong> <strong>Hidrolik → Yapılar → Menfez yerleştir</strong> (<code>MENFEZ</code>) komutunda etkin güzergâhı kesen yol çizgisini seçin. Geçiş noktasını doğrudan göstermek için <code>N</code> yazın. ProCAD noktayı eksene izdüşürür.</p>
+<ol>
+<li>Yol kotunu saha ölçüsünden doğrulayın ve denetim debisini girin. Mevcut yapı için ölçülen merkez akar kotunu ve göz ölçülerini yazın. Yeni yapı merkezde kırmızı kotu izler. Eğim km artarken kot düşüyorsa pozitiftir.</li>
+<li>İki seçeneğin Manning ön kapasitesini ve merkezdeki örtüyü karşılaştırın. Seçtiğiniz yapı <strong>Sanat yapıları</strong> listesine kaydolur. Hidrolik veriyi <strong>Menfez hesabı…</strong> ile düzenleyin. Plan, boy profil, 3B koridor ve metraj aynı ölçüleri kullanır. Mevcut olarak kaydedilen yapının akar kotu Düşey profil uzmanının geçiş listesine gelir.</li>
+<li>Yeni menfezin <strong>brüt gövde kazısı</strong>, düz yol kotu ve girdiğiniz çalışma payıyla hesaplanan ayrı bir ön metrajdır. Excel'e de yazılır. Gövde kazısı kanal kazısıyla örtüşebilir.</li>
+</ol>
+<p>Yapı metrajı dikdörtgen betonarme tip geometriye dayanır. Demir beton hacmi ve seçilen donatı oranıyla yaklaşık hesaplanır.</p>
+<p><strong>Tersip bendi (ıslah sekisi).</strong> <strong>Hidrolik → Yapılar → Tersip bendi</strong> (komut <code>TERSIP</code>, <code>SEKI</code>). Yalnız haritacı kısmıdır: yerleşim, vadi ve boy kesiti, araziye oturtma, metraj, aplikasyon ve pafta. Statik hesap (devrilme, kayma, zemin gerilmesi) ve donatı bu modülün kapsamı dışındadır; tip projeden / projeciden alınır.</p>
+<ol>
+<li><strong>Yeni: planda 2 nokta</strong> ile bent ekseninin (kret orta çizgisi) vadiyi kestiği iki noktayı gösterin ya da <strong>Yeni: km ile</strong> etkin güzergâhın km'sinde, eksene dik yerleştirin. Mansap tarafı araziden bulunur (A→B'nin sağı); gerekirse <strong>Akış yönünü çevir</strong>.</li>
+<li>Ölçüler DSİ tipinden (Ağular sekisi: kret 88.75, savak 1.50 m derin 7.00 m tabanlı, 3 kademe × 2 m, temel 2 m, kret 2.50 m, mansap yüzü 1/5, blanket 12.10 m, havuz 5.10 m, çıkış eşiği 3.00 m) gelir; kret kotunu ve gerekenleri değiştirin. Savak ekseni boş bırakılırsa eksen üstündeki en düşük arazi (talveg) alınır.</li>
+<li><strong>Kademe uçları</strong> boşsa her kademe, tabanının sağlam zemini (tabii zemin − sıyırma kalınlığı) kestiği yerden en az soket boyu (3 m, Not 5) içeri uzatılır ve 0.5 m'ye yuvarlanır. Elle vermek için <code>temel; 1. kademe; …; kret</code> sırasıyla <code>sol/sağ</code> yazın (savak ekseninden metre). <strong>Soketler</strong> sekmesi her ucun sağlam ve tabii zemine göre soketini gösterir; 3 m'nin altındakiler uyarıdır.</li>
+<li>Önizleme sekmeleri: ön görünüş (A-A), boy kesit (savak ekseninde), plan, pafta. <strong>Metraj</strong>: sıyırma ve temel kazısı, C20/25 beton (temel, gövde, kanatlar, havuz, çıkış eşiği, blanket), kalıp, kaya dolgu, taş tahkimat, geri dolgu, barbakan, ızgara, korkuluk. Beton katman prizmalarından formülle, kazı ve geri dolgu arazi modelinden 0.25 m ızgarayla hesaplanır.</li>
+<li><strong>Planda göster</strong> bent çizgilerini ve P1–P6'yı <code>TERSIP_BENDI</code> katmanına çizer. <strong>Aplikasyon</strong> NCN / CSV / Excel, <strong>Pafta</strong> iki sayfa DSİ düzeni (PDF / DXF), <strong>Metraj</strong> Excel yazar. Her değişiklik Ctrl+Z ile geri alınır; bentler proje dosyasında saklanır.</li>
+</ol>
+<p>Ayrıntılar ve Ağular onaylı projesiyle karşılaştırma: <code>docs/TERSIP_BENDI.md</code>.</p>
+<h3 id="f2-zemin-siniflari-ve-siyirma">F2. Zemin sınıfları ve sıyırma<a class="anchor" href="#f2-zemin-siniflari-ve-siyirma" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p><strong>Kübaj / Çıktı → Kübaj → Zemin sınıfları</strong> (komut <code>ZEMIN</code>). Kazı birim fiyatı zemine bağlıysa:</p>
+<ol>
+<li>Solda dört sınıf vardır: Toprak, Küskü, Yumuşak kaya, Sert kaya (adları ve <strong>kabarma katsayıları</strong> değiştirilir; sınıf eklenip silinemez).</li>
+<li><strong>Km aralıkları</strong> için başlangıç, bitiş, sınıf yüzdeleri (toplam 100; yanındaki Σ % yeşil / kırmızı gösterir) ve <strong>sıyırma kalınlığı</strong> (m, 0: sıyırma yok) girin. <strong>Ekle</strong> yeni aralık açar, <strong>Tek aralık: bütün eksen</strong> tek aralık kurar. Km <code>0+120</code> ya da <code>120</code> yazılır; aralıklar çakışamaz.</li>
+<li>Sağda aralık aralık sıyırma ve sınıf sınıf kazı, altta yerinde ve kabarmış toplamlar çıkar. <strong>Excel…</strong>, <strong>Listeyi kopyala</strong>.</li>
+<li>Sıyırma (kalınlık × proje genişliği) ayrı kalemdir ve sınıflamadan önce kazıdan düşülür. Kübaj toplamları değişmez. Ayarlar eksen adına göre projede saklanır; kesitte sınıf çizgisi yoktur.</li>
+</ol>
+<h3 id="f3-bruckner-kutle-diyagrami">F3. Brückner (kütle) diyagramı<a class="anchor" href="#f3-bruckner-kutle-diyagrami" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p><strong>Kübaj / Çıktı → Kübaj → Brükner</strong> (komut <code>BRUKNER</code>, <code>KUTLE</code>): kesit kesit kümülatif (kazı − dolgu × k) eğrisi, denge noktaları, her döngünün taşınan hacmi ve ortalama taşıma mesafesi, net depoya giden ya da ariyet hacmi. <strong>k</strong> dolgu düzeltme katsayısıdır (varsayılan 1; oturumda hatırlanır, projeye yazılmaz). <strong>Excel…</strong>, <strong>Listeyi kopyala</strong>, <strong>Görüntüyü kaydet…</strong> (PNG).</p>
+<p>Sınırlar: denge yalnız başlangıç çizgisine göre aranır; sıyırma, zemin sınıfı ve yapı kazısı hesaba girmez; projede dolgu yoksa eğri yalnız yükselir ve döngü çıkmaz.</p>
+<h3 id="f4-kamulastirma-ve-parseller">F4. Kamulaştırma ve parseller<a class="anchor" href="#f4-kamulastirma-ve-parseller" aria-label="Bu başlığa bağlantı">#</a></h3>
+<ol>
+<li>Parselleri projeye alın (dosyadan; program TKGM servisine kendisi bağlanmaz):
+<ul>
+<li><strong>Kadastro → Parsel işlemleri → Parsel al:</strong> GeoJSON (<code>.geojson</code>, <code>.json</code>) ya da KML (birden çok dosya seçilebilir). Derece koordinatlar projenin dilimine çevrilir; sonuç notlarda yazar.</li>
+<li><strong>Parsel Sorgu:</strong> TKGM Parsel Sorgu sitesini ProCAD içinde, hattın geçtiği yerde açar. <strong>Km</strong> kutusu ve ◄ ► ile siteyi eksen boyunca yürütürsünüz; parsele tıklayıp sitenin <strong>İndir</strong> → KML ya da GeoJSON düğmesiyle indirin, parsel kendiliğinden projeye alınır. Program siteye kendisi tıklamaz. Windows'ta Microsoft Edge WebView2 Runtime gerekir.</li>
+<li><strong>Parselleri KML kaydet</strong> ile projeye alınmış parselleri seçip tek KML dosyasına yazın. Bu düğme Kadastro sekmesinde ve Parsel Sorgu penceresinde bulunur. Ctrl, Shift ya da <strong>Tümünü seç</strong> ile birden çok parsel seçebilirsiniz. KML koordinatları proje projeksiyonundan WGS84'e dönüştürülür.</li>
+<li>Kadastro Müdürlüğünden aldığınız sayısal veri (NCZ / DXF / DWG) <strong>Araçlar → Yardımcı İşlemler → Altlık çizgileri al</strong> ile gelir; katman adı KADASTRO / PARSEL ise rolü kendiliğinden parsel olur. Shape (.shp) okunmaz: QGIS'te GeoJSON'a çevirin.</li>
+</ul>
+</li>
+<li><strong>Parsel koridoru:</strong> eksenin soluna ve sağına genişlik verin (varsayılan 100 + 100 m); koridorla kesişen parselleri listeler (alan, yüzde, km aralığı, yan). <strong>Koridor sınırını çiz</strong> sınırı çizime ekler; <strong>Koridor dışındakileri sil</strong> gereksiz parselleri atar; <strong>Listeyi kopyala</strong> Excel'e yapışır.</li>
+<li><strong>Kadastro → Parsel işlemleri → Kamulaştırma</strong> (komut <code>KAMULASTIRMA</code>, <code>KAMU</code>): proje izinin (sol ve sağ şev uçları arası, istenirse emniyet şeridiyle) hangi parseli ne kadar aldığını tablolar: tapu alanı, alan, <strong>alınan</strong>, <strong>kalan</strong>, %, bölünüyor mu, km aralığı, yan. Üstte iz alanı, parselsiz kısım, tam ve kısmen alınan parsel sayısı özetlenir. <strong>Sınırı çiz</strong> (KAMULASTIRMA_SINIRI katmanı), <strong>Excel…</strong>, <strong>Listeyi kopyala</strong>. Sol / sağ emniyet şeridi ve km aralığı verilip <strong>Hesapla</strong>'ya basılır.</li>
+<li><strong>Parselleri sil</strong> (Kadastro → Parsel işlemleri) projedeki parselleri kaldırır.</li>
+</ol>
+<p>Dikkat: Parsel Sorgu verisi bilgilendirme amaçlıdır. Resmî kamulaştırma planı Kadastro Müdürlüğünün onaylı verisine dayanmalıdır; mülkiyet (malik) bilgisi bu veride yoktur.</p>
+<h3 id="f5-hidrolik-kanal-boyutlandirma-su-yuzu-taskin">F5. Hidrolik: kanal boyutlandırma, su yüzü, taşkın<a class="anchor" href="#f5-hidrolik-kanal-boyutlandirma-su-yuzu-taskin" aria-label="Bu başlığa bağlantı">#</a></h3>
+<ul>
+<li><strong>Kanal boyutlandır</strong> (Hidrolik → Proje tasarımı): <strong>Debi dosyasından al…</strong> düğmesiyle hidroloji tablosunu (Excel / CSV / PDF) okutabilirsiniz; Q2…Q10000 sütunları tanınır. Eğim ve duvar yüksekliği için en az / en çok sınır verip aday kesitleri (b, H, h100, h500, V, hava payı, Fr, beton ve taş metrajı, durum) karşılaştırırsınız. Hava payı DSİ şartnamesindeki ∆h = 0.60 + 0.036·V·h^⅓ bağıntısıyla hesaplanır. <strong>Uygula</strong> tip kesidi bütün güzergâha yazar. Bu bir ön tasarımdır.</li>
+<li><strong>Su yüzü:</strong> tip kesitte debili kanal tanımı varsa boy profilde mavi su yüzü çizilir (nehir rejimi mavi, sel rejimi kesik açık mavi, hava payı 0.5 m'den az olan yer kırmızı, kanal üstü gri kesik); profil değiştikçe yenilenir. Sol panelde <strong>Su yüzü (boy profilde)</strong> ile kapatılır.</li>
+<li><strong>Taşkın sınırı</strong> (Hidrolik → Taşkın → Taşkın sınırı, komut <code>TASKIN</code>): su kotunu her kesitte arazi ile kesiştirir. Sütunlar: Km, Su kotu, Kanal üst kotu, Hava payı, Sol / Sağ yayılım, Taşıyor, Kesit yetmedi. <strong>Sınırı çizime ekle</strong> sınırı TASKIN_SINIRI katmanına yazar (plan DXF'ine de gider). Planda <strong>Taşkın sınırı</strong> katmanında açık mavi bant, kesitin yetmediği uçta kırmızı nokta görünür. Debi ya da kanal tanımı yoksa pencere ne gerektiğini söyler. Yayılım <strong>kesit genişliği</strong> kadar aranır: yetmiyorsa <strong>Kesit genişliği…</strong> artırın.</li>
+<li><strong>HEC-RAS geometri…</strong> (Hidrolik → Taşkın ya da <strong>Kübaj / Çıktı → Çıktılar</strong>; komut <code>HECRAS</code>): etkin eksenin kesitlerini <code>.g01</code> dosyasına yazar. Komut üç değer sorar: <strong>Kesit</strong> (1 proje, 0 mevcut durum), <strong>Kanal Manning n</strong> ve <strong>taşkın yatağı Manning n</strong>. Akış yönü kırmızı kottan bulunur; kesitler mansaba bakarak yazılır; HEC-RAS bir kesitte en çok 500 nokta aldığından fazlası seyreltilir. Debi ve sınır koşullarını HEC-RAS'ta girersiniz. HEC-RAS'ta <strong>File → Open Geometry Data</strong> ile açın. <strong>Dosya HEC-RAS'ta açılarak henüz denenmedi: ilk kullanımda kesitleri HEC-RAS'ta kontrol edin.</strong></li>
+</ul>
+<p>Tipik hatalar: Taşkın sınırı penceresi &quot;kanal tanımı yok&quot; diyorsa önce <strong>Kanal boyutlandır</strong> ya da <strong>Düşey profil uzmanı</strong>'nı çalıştırıp <strong>Uygula</strong>'ya basın. Zemin sınıflarında toplam %100 değilse Σ kırmızıdır, düzeltin. HEC-RAS kesitinde sol / sağ ters görünüyorsa eksen yönü akışa ters olabilir; dosyadaki sonuç notları akış yönünü yazar.</p>
+<hr />
+<h2 id="senaryo-g-aplikasyon-araziye-cakilacak-noktalar">Senaryo G: Aplikasyon (araziye çakılacak noktalar)<a class="anchor" href="#senaryo-g-aplikasyon-araziye-cakilacak-noktalar" aria-label="Bu başlığa bağlantı">#</a></h2>
+<p><strong>Elinizde:</strong> hesaplanmış kesitler (güzergâh, düşey ve tip kesit tamam). Amaç: araziye çakılacak noktaların listesini alet / GNSS'e vermek.</p>
+<ol>
+<li><p><strong>Kübaj / Çıktı → Çıktılar → Aplikasyon</strong> (komut <code>APLIKASYON</code>).</p>
+</li>
+<li><p>Seçenekleri belirleyin:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Seçenek</th>
+<th>Ne verir</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Eksen noktaları</td>
+<td>Her kesitte eksen; kot = kırmızı kot. Ad <code>0+120.00</code></td>
+</tr>
+<tr>
+<td>Proje kesit noktaları</td>
+<td>Tip kesitin kırık noktaları (taban köşeleri, seki, duvar köşeleri). Ad <code>0+120.00-SOL1</code>, <code>-SAG1</code> …</td>
+</tr>
+<tr>
+<td>Şev uçları</td>
+<td>Proje çizgisinin araziye bağlandığı yer (kazıda şev başı, dolguda şev dibi); kod <code>SEV_UCU</code></td>
+</tr>
+<tr>
+<td>Güzergâh ana noktaları</td>
+<td>Kırık noktaları, kurp başı ve sonu (<code>S3</code>, <code>S3-TO</code>, <code>S3-TF</code>); km aralığından bağımsızdır</td>
+</tr>
+<tr>
+<td>Referans kazığı (m)</td>
+<td>Şev ucundan dışa bu uzaklıkta, <strong>arazi kotunda</strong> nokta (<code>-SOLREF</code>, <code>-SAGREF</code>): kazıda kaybolmayan kazık. 0: yok</td>
+</tr>
+<tr>
+<td>Ek ofsetler (m)</td>
+<td>Her kesitte eksenden verilen ofsetlerde nokta (sol eksi; <code>-5, 2.5</code>)</td>
+</tr>
+<tr>
+<td>Km aralığı</td>
+<td>Yalnız bu aralıktaki kesitler</td>
+</tr>
+</tbody>
+</table></div>
+</li>
+<li><p><strong>Planda göster</strong> noktaları plana <code>APLIKASYON</code> katmanıyla koyar; araziye çıkmadan önce yerlerine bakın (önceki gösterimin yerine geçer, plan DXF'ine de yazılır).</p>
+</li>
+<li><p><strong>Kaydet…</strong> ile biçimi seçin:</p>
+<ul>
+<li><strong>Netcad NCN:</strong> <code>ad Y X Z 0 &quot;kod&quot; &quot;&quot; &quot;&quot;</code>; kotu olmayan noktada Z = 0.</li>
+<li><strong>Alet / GNSS CSV:</strong> başlıksız, virgüllü, ondalık nokta. <code>ad,Y,X,Z,kod</code> ya da <code>ad,X,Y,Z,kod</code>: kumandanızın beklediği sırayı seçin.</li>
+<li><strong>Excel:</strong> km, ofset ve tür sütunlarıyla.</li>
+</ul>
+</li>
+<li><p><strong>Listeyi kopyala</strong> sekmeli metin verir.</p>
+</li>
+</ol>
+<p>Noktalar kesitlerin bulunduğu km'lerden gelir: daha sık nokta için <strong>Kesit aralığı…</strong> küçültün ya da <strong>Km listesi</strong>'ne km ekleyin. Liste o anki projeden üretilir, saklanmaz: güzergâh ya da kırmızı kot değişince yeniden alın.</p>
+<p>Başka yararlı komutlar: <code>KONUM Y X</code> bir noktanın km ve ofsetini verir; <code>KOT Y X</code> arazi kotunu söyler; <code>GIT Y X</code> planı noktaya götürür.</p>
+<p>Kontrol: kumandaya atmadan önce birkaç noktayı planda ya da Netcad'de doğrulayın. Y / X sırası ve dilim kumandadaki iş dosyasıyla aynı olmalıdır. Şev araziye ulaşmadıysa o uç şev ucu sayılmaz, proje noktası olarak gelir ve üstte uyarı yazar.</p>
+<hr />
+<h2 id="senaryo-h-drone-nokta-bulutu-las-laz">Senaryo H: Drone / nokta bulutu (LAS, LAZ)<a class="anchor" href="#senaryo-h-drone-nokta-bulutu-las-laz" aria-label="Bu başlığa bağlantı">#</a></h2>
+<p><strong>Elinizde:</strong> İHA fotogrametrisi ya da LiDAR'dan LAS / LAZ nokta bulutu. Amaç: bulutu zeminine süzüp arazi modeline (siyah ya da kazı sonrası) çevirmek.</p>
+<ol>
+<li><p><strong>Arazi Modeli → Veri → Nokta bulutu</strong> (ya da <strong>ProCAD menüsü → Ekle → Nokta bulutu (LAS)…</strong>, komut <code>LAS</code>). Dosyayı seçin. LAS 1.2–1.4 ve <strong>LAZ</strong> doğrudan okunur; birkaç GB'lık dosya parça parça işlenir.</p>
+</li>
+<li><p>Açılan <strong>Nokta bulutu (LAS / LAZ)</strong> penceresinde dosya bilgisi görünür (sürüm, nokta biçimi, nokta sayısı, kutu). Sırayla:</p>
+<p><strong>Zemin</strong></p>
+<ul>
+<li><strong>Zemin seçimi:</strong> &quot;Sınıf 2 (zemin) varsa o, yoksa zemin süzgeci&quot; (varsayılan), &quot;Her zaman zemin süzgeci (dosyadaki sınıflara bakmadan)&quot; ya da &quot;Yalnız seçilen sınıflar&quot; (onay kutuları: 1 sınıflanmamış, 2 zemin, 3–5 bitki, 6 bina, 9 su …). İHA verisi çoğu zaman sınıflanmamıştır: süzgeç bina ve ağaçları ayıklar.</li>
+<li><strong>Süzgeç ayarları:</strong> <strong>Süzgeç hücresi (m)</strong> (İHA'da 1–2), <strong>En büyük eğim (%)</strong> (varsayılan 25; dik şevli derede 40–60), <strong>En büyük pencere (m)</strong> (16), <strong>Yükseklik eşiği (m)</strong> (0.4). Basit morfolojik süzgeçtir; pencereden geniş düz damlar ve köprüler kalabilir, modeli mutlaka denetleyin.</li>
+</ul>
+<p><strong>Koordinat sistemi</strong></p>
+<ul>
+<li>Dosyada koordinat sistemi bilgisi varsa pencere onu yazar ve kaynak olarak önerir.</li>
+<li>Bulut projeyle aynı sistemde değilse <strong>Koordinat dönüştür (kaynak → hedef)</strong> kutusunu işaretleyip <strong>Kaynak datum, Kaynak projeksiyon, Kaynak DOM (°)</strong> ve <strong>Hedef datum (TM 3°), Hedef DOM (°)</strong> değerlerini verin (UTM 35 → 27, 36 → 33, 37 → 39, 38 → 45). Kot değişmez. ED50 ↔ ITRF96 dönüşümü Avrupa ortalamasıyla yapılır (birkaç metre hata verebilir); kadastro hassasiyeti gerekirse <strong>Araçlar → Yardımcı Araçlar → Koordinat Dönüşümü</strong> ile bölgesel parametre kullanın.</li>
+<li>Dönüşüm işaretlenmezse ProCAD Y = LAS X, ProCAD X = LAS Y alır. Bulut projeden 1 km'den uzaksa pencere uyarır: genellikle dilim ya da datum farkıdır.</li>
+</ul>
+<p><strong>Seyreltme ve koridor</strong></p>
+<ul>
+<li><strong>Izgara aralığı (m):</strong> üçgenlemeden önce her hücrede en alçak nokta kalır (önerilen 0.5–5 m, varsayılan 1; 0 seyreltmesiz, en çok 20 milyon nokta).</li>
+<li><strong>Eksen koridoruyla kırp ± (m):</strong> güzergâh varsa yalnız eksenin iki yanındaki şeridi alır (varsayılan 50).</li>
+<li><strong>En uzun üçgen kenarı (m):</strong> model kurulurken bundan uzun üçgenler atılır.</li>
+</ul>
+</li>
+<li><p>Ne yapılacağını seçin:</p>
+<ul>
+<li><strong>Siyah arazi olarak kur:</strong> mevcut durum modeli olur (kübaj bu modelden hesaplanır).</li>
+<li><strong>Kazı sonrası olarak kur:</strong> yapılan / kalan / aşırı kazı sütunları dolar (Senaryo C).</li>
+<li><strong>Yalnız 3B'de göster:</strong> model kurmadan <strong>Araçlar → 3D → 3B görünüm</strong>'de gösterir. 3B'de &quot;Nokta bulutu&quot; kutusu ve renk seçimi (Sınıfa göre, Kota göre, Dosya rengi (RGB)) çıkar; en çok 2 milyon nokta gösterilir.</li>
+</ul>
+</li>
+<li><p>Modeli <strong>Model karnesi</strong> ve <strong>Model denetimi</strong> ile denetleyin (Senaryo A2, B). Bitki ve bina tümüyle ayıklanmamış olabilir; kalanları <strong>Üçgen sil</strong>, <strong>Delik çiz</strong> ya da <strong>Nokta sil (dışla)</strong> ile düzeltin.</p>
+</li>
+</ol>
+<p>Sınırlar: Nokta bulutu projeyle <strong>kaydedilmez</strong> (proje kapanınca 3B'deki bulut gider; kurulan arazi modeli kalır). Gerekirse dosyayı yeniden okutun. DEM (yükseklik modeli) için <strong>Geniş alan ▾ → Yükseklik modelinden (DEM GeoTIFF …)…</strong> ayrı bir yoldur ve yalnız uzmanlar içindir.</p>
+<p>Tipik hatalar: Model çok kabaysa ızgara aralığını küçültün; model bitki yüzünden kabarıksa süzgeç eşiğini küçültün ya da hücreyi büyütün; bulut projeden km'lerce uzaktaysa koordinat dönüşümü eksiktir.</p>
+<hr />
+<h2 id="senaryo-i-cad-cizim-ve-duzenleme">Senaryo I: CAD çizim ve düzenleme<a class="anchor" href="#senaryo-i-cad-cizim-ve-duzenleme" aria-label="Bu başlığa bağlantı">#</a></h2>
+<p>Planda her şeyi kübajı etkilemeyen bir <strong>çizim katmanı</strong>na çizersiniz. Çizilenler projeyle kaydedilir, plan DXF'ine yazılır ve Ctrl+Z ile geri alınır. Çizim araçları her nesneden sonra etkin kalır (sağ tık, Enter ya da Esc bitirir).</p>
+<h3 id="i1-cizim-araclari-giris-cizim-araclari">I1. Çizim araçları (Giriş → Çizim Araçları)<a class="anchor" href="#i1-cizim-araclari-giris-cizim-araclari" aria-label="Bu başlığa bağlantı">#</a></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Araç</th>
+<th>Komut</th>
+<th>Nasıl</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Çizgi</strong> (Ctrl+L)</td>
+<td><code>CIZGI</code>, <code>L</code></td>
+<td>İki noktaya tıklayın; her parça ayrı nesnedir, sonraki parça son noktadan sürer. Son noktayı yeniden göstermek son parçayı geri alır</td>
+</tr>
+<tr>
+<td><strong>Çoklu Doğru</strong> (Ctrl+Shift+C)</td>
+<td><code>COKLUDOGRU</code>, <code>PL</code>, <code>CD</code></td>
+<td>Köşelere tıklayın (tek nesne); ilk köşeyi yeniden göstermek ya da <code>c</code> kapatır; <code>u</code> son köşeyi geri alır; sağ tık açık bitirir. Bitince <strong>Çoklu doğru özellikleri</strong> penceresi açılır (katman, ad, kapalı, boy / alan)</td>
+</tr>
+<tr>
+<td><strong>Nokta</strong> (Ctrl+N)</td>
+<td><code>NOKTA</code>, <code>PO</code></td>
+<td>Ad sıradaki numara; kot yakalanan noktadan ya da modelden gelir. Var olan çizim noktasına tıklarsanız düzeltme penceresi açılır</td>
+</tr>
+<tr>
+<td><strong>Yazı</strong></td>
+<td><code>YAZI</code></td>
+<td>Yazı yüksekliği (m) sorulur, sonra <strong>açı</strong> (planda tıklayarak gösterin ya da grad yazın; Enter = 0g), sonra konum ve metin</td>
+</tr>
+<tr>
+<td><strong>Daire</strong></td>
+<td><code>DAIRE</code>, <code>C</code></td>
+<td>Merkez → yarıçap (noktayı gösterin ya da metre yazın); ilk adımda <code>3n</code> yazarsanız üç noktadan</td>
+</tr>
+<tr>
+<td><strong>Yay</strong></td>
+<td><code>YAY</code>, <code>A</code></td>
+<td>Başlangıç → ara nokta → bitiş (yay ara noktadan geçer)</td>
+</tr>
+<tr>
+<td><strong>Dikdörtgen</strong></td>
+<td><code>DIKDORTGEN</code>, <code>REC</code>, <code>KUTU</code></td>
+<td>Karşılıklı iki köşe; kapalı çizgi</td>
+</tr>
+</tbody>
+</table></div>
+<p>Daire ve yay gerçek nesnedir (merkez, yarıçap, açı); plan DXF'ine gerçek <code>CIRCLE</code> ve <code>ARC</code> yazılır. <strong>Merkez</strong> ve <strong>Çeyrek</strong> yakalama bunlar içindir.</p>
+<h3 id="nokta-editoru-ve-iki-noktadan-donusum">Nokta editörü ve iki noktadan dönüşüm<a class="anchor" href="#nokta-editoru-ve-iki-noktadan-donusum" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p><strong>Hesap → Nokta Editörü</strong> (<code>NOKTAEDITORU</code>) çizim noktalarını tabloya alır. <strong>Plandan Nokta Seç</strong> belirli noktaları seçtirir. <strong>Arazi Noktaları</strong> ölçüden kurulan arazi modelinin nokta listesini açar.</p>
+<ul>
+<li><strong>Dosya yükle</strong> ile NCN, TXT, CSV veya XYZ alınır. Aynı adlı noktalarda eskiyi koruma, yenisini kullanma, ortalama alma ve yalnız kotu değiştirme seçenekleri vardır. Başlıksız CSV sırası <strong>Ad, Y, X, Z, Kod</strong> şeklindedir. XYZ sırası <strong>doğu, kuzey, kot</strong> şeklindedir.</li>
+<li>Ad ve tabaka maskesi ya da kot aralığı ile süzün. Başlıklara tıklayarak sıralayın. F3 satır ekler, F2 hücre düzenler, F4 hücre düzenlemeyi açıp kapatır. Satıra çift tıklamak veya <strong>Planda göster</strong> noktaya yaklaşır.</li>
+<li><strong>Düzenle</strong> menüsü seçili satırlarda çalışır. Seçim boşsa görünen satırlar kullanılır. Yeniden adlandırma, sıralı numara, çift nokta işaretleme ve ayıklama, kolon işlemleri, tabaka değiştirme, modelden kot okuma ve yuvarlama buradadır.</li>
+<li><strong>Hesap → 2 Noktadan Dönüşüm</strong> (<code>HIZALA</code>) seçili çizim nesnelerini kaynak ve hedef nokta çiftleriyle hizalar. <strong>Nokta Editörü → Düzenle → 2 noktadan dönüşüm</strong> aynı hesabı girilen koordinatlarla tablodaki noktalara uygular. Ölçekleme isteğe bağlıdır. Kot korunur.</li>
+<li><strong>Uygula</strong> düzenlemeleri tek geri alma adımıyla işler. İlgili seçenekleri işaretlerseniz eski nokta konumuyla eşleşen çizgi köşeleri ve kotları, ayrıca ortak konumdaki üçgen kotları güncellenebilir. Bir çizgiye tek ortak kot yazılır. Birbirinden farklı köşe kotları arazi modelinin kırık hatlarında saklanabilir.</li>
+<li><strong>Dosya sakla</strong> ile NCN, CSV veya XYZ alınır. Kotu boş noktaları CSV ile saklayın. <strong>Rapor / Yazdır</strong> seçtiğiniz sütunları Excel, PDF veya CSV olarak çıkarır. Projeksiyonu tanımlı projelerde <strong>Görünüm → İkinci projeksiyon</strong> ek koordinat sütunları gösterir.</li>
+</ul>
+<h3 id="i2-duzenleme-araclari-giris-duzenleme-araclari-duzenle-duzen">I2. Düzenleme araçları (Giriş → Düzenleme Araçları, Düzenle → Düzenleme Araçları / Dönüşüm Araçları)<a class="anchor" href="#i2-duzenleme-araclari-giris-duzenleme-araclari-duzenle-duzen" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>Nesneleri önce seçin (tıklayın, pencere ya da kesişen çizin, Ctrl+A) ya da komutu başlatıp seçtirin; sağ tık ya da Enter seçimi bitirir.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Araç</th>
+<th>Komut</th>
+<th>Adımlar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Sil</strong></td>
+<td><code>SIL</code>, <code>E</code></td>
+<td>Seçili nesneler silinir (Delete da)</td>
+</tr>
+<tr>
+<td><strong>Kaydır</strong></td>
+<td><code>KAYDIR</code>, <code>M</code>, <code>TASI</code></td>
+<td>Seç → baz noktası → hedef. Hedef adımında <code>k</code> yazarsanız kopyalama kipine geçer</td>
+</tr>
+<tr>
+<td><strong>Kopyala</strong></td>
+<td><code>KOPYALA</code>, <code>CO</code>, <code>CP</code></td>
+<td>Seç → baz → hedef; her tık bir kopya, sağ tık bitirir</td>
+</tr>
+<tr>
+<td><strong>Döndür</strong></td>
+<td><code>DONDUR</code>, <code>RO</code></td>
+<td>Seç → merkez → açı (imleçle gösterin ya da grad yazın; artı saat yönü); <code>k</code>: asıl kalsın, kopya dönsün. Yazıyı da döndürür</td>
+</tr>
+<tr>
+<td><strong>Ölçekle</strong></td>
+<td><code>OLCEKLE</code>, <code>SC</code></td>
+<td>Seç → baz noktası → katsayı yazın ya da referans uzaklığı ve yeni uzaklığı gösterin</td>
+</tr>
+<tr>
+<td><strong>Aynala</strong></td>
+<td><code>AYNALA</code>, <code>MI</code></td>
+<td>Seç → ayna doğrusunun iki noktası → asıl silinsin mi (<code>e</code> / <code>h</code>). Yazı okunur kalır; blok aynalanınca içeriği de ters çevrilir</td>
+</tr>
+<tr>
+<td><strong>Uzat-Kes</strong></td>
+<td><code>UZATKES</code> (<code>TR</code>, <code>KES</code>), <code>UZAT</code> (<code>EX</code>)</td>
+<td>Sınır nesnelerini seçip sağ tık; sonra kesilecek parçalara / uzatılacak uçlara (uca yakın) tıklayın. <code>y</code>: Kes ⇄ Uzat. Yay kesilir ya da uzatılır; daire yalnız kesilir</td>
+</tr>
+<tr>
+<td><strong>Paralel</strong></td>
+<td><code>PARALEL</code>, <code>O</code>, <code>OFSET</code></td>
+<td>Mesafe (hatırlanır) → nesneye tıklayın → kopyanın düşeceği yan; aynı mesafeyle sürer. <code>t</code>: seçilen noktadan geçsin, <code>s</code>: asıl çizgi silinsin</td>
+</tr>
+<tr>
+<td><strong>Kır</strong></td>
+<td><code>KIR</code>, <code>BR</code></td>
+<td>Çizgiye tıklayın → kırma noktası; iki ayrı nesne olur. Daire iki yaya, yay iki yaya bölünür</td>
+</tr>
+<tr>
+<td><strong>Birleştir</strong></td>
+<td><code>BIRLESTIR</code>, <code>J</code></td>
+<td>Çizgileri seçin; uçları 1 cm içinde çakışanlar tek çoklu doğru olur</td>
+</tr>
+<tr>
+<td><strong>Köşe yuvarlat</strong></td>
+<td><code>KOSE</code>, <code>F</code>, <code>KOSEYUVARLAT</code></td>
+<td>Yarıçap yazın (0: keskin köşe; hatırlanır) → birinci parça → ikinci parça. Çizgiler arasında gerçek yay üretir</td>
+</tr>
+<tr>
+<td><strong>Pah</strong></td>
+<td><code>PAH</code>, <code>CHA</code>, <code>CHAMFER</code></td>
+<td>İki mesafe sorulur: <code>2 3</code> (birinci, ikinci mesafe) ya da tek sayı (ikisi aynı) → birinci parça → ikinci parça; köşe düz kesikle değişir</td>
+</tr>
+<tr>
+<td><strong>Obje böl</strong></td>
+<td><code>OBJEBOL</code>, <code>DIV</code>, <code>BOL</code></td>
+<td>Nesneyi seçin → parça sayısı yazın ya da <code>u</code> yazıp parça uzunluğunu girin. Bölme noktalarına geçerli katmanda nokta konur</td>
+</tr>
+<tr>
+<td><strong>Hızlı kaydır</strong></td>
+<td><code>HIZLIKAYDIR</code>, <code>HK</code></td>
+<td>Seçili nesne baz sorulmadan imleci izler, tık bırakır (üst üste binen yazıları açmak için)</td>
+</tr>
+<tr>
+<td><strong>Kopyala kaydır</strong></td>
+<td><code>KOPYALAKAYDIR</code>, <code>KK</code></td>
+<td>Seç → referans → her tık bir kopya bırakır, referans son kopya olur (eşit aralıklı kopyalar)</td>
+</tr>
+<tr>
+<td><strong>Hizala</strong></td>
+<td><code>HIZALA</code>, <code>AL</code></td>
+<td>Seç → 1. kaynak → 1. hedef → 2. kaynak → 2. hedef → ölçeklensin mi (<code>e</code> / <code>h</code>)</td>
+</tr>
+<tr>
+<td><strong>Yön değiştir</strong></td>
+<td><code>YONDEGISTIR</code>, <code>YON</code></td>
+<td>Seçilen çizgilerin köşe sırasını ters çevirir</td>
+</tr>
+<tr>
+<td><strong>Katman değiştir</strong></td>
+<td><code>KATMAN</code>, <code>TABAKA</code></td>
+<td>Seçilen nesneleri var olan ya da yeni bir katmana alır</td>
+</tr>
+<tr>
+<td><strong>Çizim sil</strong></td>
+<td><code>CIZIMSIL</code></td>
+<td>Tıklanan çizim nesnesini siler</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Altlık Seçilebilir</strong> (Düzenle → Seçim): altlık çizgileri (DWG / DXF / NCZ'den gelenler) yalnız bu açıkken seçilir.</p>
+<h3 id="i3-grip-tutamak-ile-duzenleme">I3. Grip (tutamak) ile düzenleme<a class="anchor" href="#i3-grip-tutamak-ile-duzenleme" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p><strong>Seç</strong> aracıyla bir nesne seçince köşelerinde mavi kare tutamaklar çıkar; tutamağa yaklaşınca kırmızı olur.</p>
+<ul>
+<li><strong>Sürükleyerek:</strong> tutamağı basılı tutup götürün. <strong>Tıkla-tıkla:</strong> tutamağa tıklayıp bırakın; tutamak imleci izler, sonraki tık yerine koyar.</li>
+<li><strong>Yazarak:</strong> tutamak imleci izlerken komut satırına <code>Y,X</code> ya da <code>@semt,mesafe</code> yazıp Enter.</li>
+<li>Esc ya da sağ tık vazgeçirir. Her düzenleme tek geri alma adımıdır. Kilitli ya da donuk katmandaki nesnede tutamak çıkmaz.</li>
+<li>Çoklu doğruda her köşe, yayda uçlar (ucu taşır), orta (şişkinlik) ve merkez (taşır), dairede merkez (taşır) ve dört çeyrek noktası (yarıçapı değiştirir), yazı / nokta / blok / tabloda ekleme noktası (taşır), ölçüde iki tanım noktası ve ölçü çizgisinin yeri tutamaktır; yazının ikinci tutamağı onu döndürür.</li>
+</ul>
+<h3 id="i4-katman-yoneticisi">I4. Katman yöneticisi<a class="anchor" href="#i4-katman-yoneticisi" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>Sol panelde <strong>Katmanlar</strong> sekmesinden katmanları arayabilir ve çift tıklayarak geçerli yapabilirsiniz. Satırdaki düğmeler katmanı gösterir, kilitler veya dondurur. Ayrı pencereyi <strong>Görünüm → Görünüm Ayarları → Katman Yöneticisi</strong>, <code>TY</code> komutu veya durum çubuğundaki katman adıyla açabilirsiniz.</p>
+<ul>
+<li><strong>Sütunlar:</strong> geçerli katman işareti, Ad, <strong>Renk</strong> (kutuya tıklayınca palet ya da <code>#RRGGBB</code>), <strong>Açık</strong>, <strong>Kilitli</strong>, <strong>Donuk</strong>, Nesne sayısı.</li>
+<li><strong>Açık</strong> kapalıysa katman görünmez, seçilmez, yakalanmaz. <strong>Kilitli:</strong> görünür ve yakalanır ama seçilmez / düzenlenmez. <strong>Donuk:</strong> çizilmez, yakalanmaz, seçilmez.</li>
+<li>Düğmeler: <strong>Yeni katman</strong>, <strong>Yeniden adlandır</strong> (nesneler yeni ada taşınır; ad varsa birleşir), <strong>Sil</strong> (nesnesi varsa hangi katmana taşınacağı sorulur), <strong>Geçerli yap</strong> (çift tık da).</li>
+<li><strong>Geçerli katman:</strong> yeni çizilen nesneler buraya düşer. Giriş → Katman listesinden de değiştirilir.</li>
+<li>Katman tablosu projeyle kaydedilir; renkler plan DXF'ine yazılır.</li>
+</ul>
+<h3 id="i5-koordinat-hesabi-ve-olcme">I5. Koordinat hesabı ve ölçme<a class="anchor" href="#i5-koordinat-hesabi-ve-olcme" aria-label="Bu başlığa bağlantı">#</a></h3>
+<ul>
+<li><strong>Giriş → Sorgu Araçları → Koordinat Hesap</strong> (<code>KHM</code>): kipsiz küçük pencere. Üstte son nokta ve imlecin koordinatı görünür. <strong>Nokta ver</strong> bölümünde dört satır vardır: <strong>Koordinat</strong> (Y, X), <strong>Fark</strong> (ΔY, ΔX), <strong>Mesafe – semt</strong> (yatay mesafe, semt grad), <strong>Mesafe – eğim</strong> (eğik mesafe, semt, eğim %). <strong>Noktayı ver</strong> sonucu nokta bekleyen komuta yazılmış gibi verir (ör. Çizgi'nin ikinci noktası). Komut yokken &quot;1. noktayı göster / 2. noktayı göster&quot; ile iki nokta arası ΔY, ΔX, mesafe, semt ve (kot bulunabiliyorsa) eğim hesaplanır.</li>
+<li><strong>Cetvel</strong> (uzaklık ölç; Giriş → Sorgu Araçları, <code>MESAFE</code>): noktalara tıklayın; toplam uzaklık, son parçanın semti (grad), ΔY, ΔX ve arazi kot farkı ve eğim komut satırına yazılır. Sağ tık, çift tık ya da Enter bitirir.</li>
+<li><strong>Alan Sor</strong> (<code>ALAN</code>, <code>ALANSOR</code>; Netcad gibi): &quot;kapalı alanın içinde bir nokta gösterin&quot; — içine tıklanan en küçük kapalı nesne (kapalı çoklu doğru, koridor, daire; dış referanslar dahil) vurgulanır, <strong>Alan Sor / Kaydet</strong> penceresi açılır: projeksiyon, alan (m², ha, dönüm), çevre, köşe, katman. <strong>Adı</strong> ve <strong>Taralı</strong> buradan kaydedilir; <strong>Kopyala</strong> alanı panoya alır. Komut tekrarlar, Esc biter. <strong>S</strong>: nesneyi sınırından seçin (Netcad F3 Seç); <strong>Ç</strong>: köşelere tıklayarak çevirin (Netcad F2 Çevir; sonuç komut satırında). Çevreleyen alan yoksa söylenir.</li>
+<li><strong>Alan taraması</strong> (Netcad &quot;Taralı&quot;): kapalı çoklu doğru katman rengiyle, yarı saydam doldurulur. Çoklu doğru bitince açılan <strong>Çoklu Doğru / Alan Özellikleri</strong> penceresinde, kapalı bir çoklu doğrunun <strong>Obje özellikleri</strong>'nde (Ctrl+O) ya da Alan Sor'da <strong>Taralı</strong> işaretlenir. <strong>Görünüm → Tarama → Alan Taramaları</strong> bütün dolguları gösterir / gizler (ayar saklanır). DWG / DXF çizim ya da dış referans açılınca taramaları (HATCH) taralı kapalı alan olarak gelir; plan DXF / DWG çıktısında taralı alanlar katman renginde dolu (SOLID) tarama olarak yazılır. Adı olan kapalı alanın adı <strong>Alan Adları</strong> açıkken ortasında yazılır.</li>
+<li><strong>Obje özellikleri</strong> (Ctrl+O, <code>OZELLIK</code>): tür, katman, köşe sayısı, uzunluk, alan; yazı için <strong>Açı (grad)</strong> alanı. Blok, ölçü, tablo, nitelik tanımında kendi özellik penceresi açılır (çift tık da).</li>
+</ul>
+<h3 id="i6-olcu-dimension">I6. Ölçü (dimension)<a class="anchor" href="#i6-olcu-dimension" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p><strong>Detaylar → Ölçme Araçları</strong> grubu. <strong>Ölçülendir</strong> ya da <strong>Paralel Ölçülendir</strong> (<code>OLCU</code>) iki noktanın doğrultusunda, <strong>Yatay Ölçülendir</strong> (<code>OLCUYATAY</code>) doğu doğrultusundaki farkı (ΔY), <strong>Dikey Ölçülendir</strong> (<code>OLCUDUSEY</code>) kuzey doğrultusundaki farkı (ΔX) ölçer. Her biri: birinci nokta → ikinci nokta → ölçü çizgisinin yeri. Ölçü gerçek ölçü nesnesidir; çift tık katman, stil ve yazıyı düzenler (boş: ölçülen değer; <code>&lt;&gt;</code> ölçülen değerin yerine geçer, ör. <code>&lt;&gt; m</code>).</p>
+<p><strong>Ölçü stilleri</strong> (<code>OLCUSTILI</code>, <code>OS</code>): stil listesi, <strong>Yeni</strong>, <strong>Kopyala</strong>, <strong>Geçerli yap</strong>; stilde yazı yüksekliği, ok türü (ok, çentik, nokta) ve boyu, ondalık sayısı, birim eki, uzatma çizgisi boşluğu ve taşması, yazı konumu, renk, ölçek çarpanı. <strong>Uygula</strong> o stildeki bütün ölçüleri yeniden çizer. Açısal ölçü yoktur.</p>
+<h3 id="i7-blok-ve-nitelik">I7. Blok ve nitelik<a class="anchor" href="#i7-blok-ve-nitelik" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p><strong>Giriş → Çizim Araçları</strong>: <strong>Blok</strong> (blok ekle), <strong>Blok Tanımla</strong>, <strong>Nitelik</strong>; patlatma <strong>Düzenle → Düzenleme Araçları → Ayrıştır</strong>.</p>
+<ul>
+<li><strong>Blok tanımla</strong> (<code>BLOK</code>, <code>B</code>): bloğa girecek nesneleri seçin → taban noktası → ad, açıklama ve &quot;bloğa dönüşsün mü (<code>e</code> / <code>h</code>)&quot;. <code>e</code>: seçilenler silinir, yerine tek blok başvurusu gelir. Aynı ad varsa yeniden tanımlama sorulur (bütün başvurular yeni tanımı gösterir). İç içe blok olabilir.</li>
+<li><strong>Blok ekle</strong> (<code>BLOKEKLE</code>, <code>I</code>): listeden blok → ekleme noktası (önizlemeli) → dönüklük (imleç ya da grad) → ölçek ve nitelik değerleri. Başvuruya çift tık katman, dönüklük, ölçek ve nitelik değerlerini değiştirir.</li>
+<li><strong>Nitelik</strong> (<code>NITELIK</code>): etiket, istem, varsayılan değer, yükseklik → konum. BLOK ile seçilirse bloğun niteliği olur; ekleme sırasında değeri sorulur (antet, kot işareti gibi).</li>
+<li><strong>Patlat</strong> (<code>PATLAT</code>, <code>X</code>): blok, ölçü, tablo ve nitelik tanımlarını bir düzey açar.</li>
+</ul>
+<h3 id="i8-tablo-cizelge">I8. Tablo (CIZELGE)<a class="anchor" href="#i8-tablo-cizelge" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p><strong>Detaylar → Çizim Araçları → Tablo</strong> (<code>CIZELGE</code>, <code>TB</code>): veri kaynağı <code>b</code> boş tablo, <code>p</code> panodan (Excel'den ya da ProCAD tablolarından kopyalanan sekmeli satırlar), <code>d</code> CSV dosyası; satır, sütun, sütun genişliği, satır yüksekliği, yazı yüksekliği, başlık satırı → sol üst köşe. Tabloya çift tık hücreleri düzenler. (<code>TABLO</code> komutu güzergâh tablosudur, çizim tablosu değildir.)</p>
+<h3 id="i9-dis-referans-xref">I9. Dış referans (XREF)<a class="anchor" href="#i9-dis-referans-xref" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p><strong>Katmanlar → Referanslar</strong> ağacında sağ tıkla CAD dosyası, raster görüntü, nokta bulutu veya parsel ekleyebilir ve çevrimiçi altlığı açabilirsiniz. <strong>Görünüm → Pencere Araçları → Referanslar</strong> (<code>XREF</code>, <code>DISREF</code>) DWG / DXF / NCZ dosyasını <strong>salt okunur</strong> bağlar. Adı, ekleme noktasını, ölçeği ve dönüklüğü girin. Y ve X boşsa noktayı planda gösterin. Proje açılırken kaynak dosya yeniden okunur. Bağlı nesneler çizilir ve yakalanır. <code>DISREFLER</code> penceresinden <strong>Ekle</strong>, <strong>Yeniden yükle</strong>, <strong>Kaldır</strong> ve <strong>Bağla</strong> işlemleri yapılır. <strong>Bağla</strong> ile referansın nesneleri düzenlenebilir çizim nesnesine dönüşür. Dosya eksikse uyarı planda ve okuma notlarında görünür.</p>
+<p>DXF'e yazılırken blok gerçek <code>BLOCK</code> / <code>INSERT</code> / <code>ATTRIB</code> olur; ölçü gerçek <code>DIMENSION</code> değil, çizgi + ok + yazı olarak <code>OLCU_n</code> adlı bloğa yazılır; tablo çizgi ve yazı olur; dış referans düz nesne olarak yazılır.</p>
+<h3 id="i10-goruntu-komutlari">I10. Görüntü komutları<a class="anchor" href="#i10-goruntu-komutlari" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p><strong>Giriş → Görüntü Araçları</strong>: <strong>Limit Bul</strong> (Tümü; boşta çift tık; <code>SIGDIR</code>), <strong>Pencere Büyüt</strong> (Alt+Z, <code>PENCERE</code>), <strong>Önceki Pencere</strong> (Alt+C, <code>ONCEKI</code>, 30 adım; profil ve enkesitte de çalışır), <strong>Ekran Kaydır</strong> (Alt+X, <code>EKRANKAYDIR</code>; Esc ya da sağ tık bitirir).</p>
+<h3 id="tipik-hatalar-senaryo-i">Tipik hatalar (Senaryo I)<a class="anchor" href="#tipik-hatalar-senaryo-i" aria-label="Bu başlığa bağlantı">#</a></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Belirti</th>
+<th>Neden ve çözüm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tık reddediliyor, çizgi başlamıyor</td>
+<td>YAKALA açık ve yakalanacak nesne yok: F3 ile Serbest'e geçin ya da <code>Y,X</code> yazın</td>
+</tr>
+<tr>
+<td>Nesneleri başka çizime taşımak</td>
+<td>Kaynakta nesneleri seçip <strong>Panoya Kopyala</strong>’ya basın. Hedef sekmeye geçin ve <strong>Yapıştır</strong>’a basın.</td>
+</tr>
+<tr>
+<td>Nesne seçilmiyor / tutamak çıkmıyor</td>
+<td>Katman kilitli, kapalı ya da donuk (Katman yöneticisi); altlık nesnesiyse <strong>Altlık seçilebilir</strong> açık değildir</td>
+</tr>
+<tr>
+<td>Yazı yatay çıkıyor</td>
+<td><strong>Yazı</strong>'da açı adımında açıyı gösterin ya da grad yazın; mevcut yazı için <strong>Obje özellikleri</strong>'nde <strong>Açı (grad)</strong></td>
+</tr>
+<tr>
+<td>Koordinatı ters girdim</td>
+<td>ProCAD'de <strong>önce Y</strong>, sonra X yazılır</td>
+</tr>
+<tr>
+<td>Ölçü DXF'te &quot;ölçü&quot; olarak tanınmıyor</td>
+<td>Ölçü DXF'e çizgi + ok + yazı bloğu olarak yazılır, <code>DIMENSION</code> değildir</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="senaryo-j-pafta-duzeni-ve-cikti">Senaryo J: Pafta düzeni ve çıktı<a class="anchor" href="#senaryo-j-pafta-duzeni-ve-cikti" aria-label="Bu başlığa bağlantı">#</a></h2>
+<p>Bu senaryo planı, kesitleri ve cetveli kâğıda dökmeyi anlatır.</p>
+<h3 id="j1-cikti-sablonlari">J1. Çıktı şablonları<a class="anchor" href="#j1-cikti-sablonlari" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p><strong>Kübaj / Çıktı → Paftalar → Şablonlar</strong> (komut <code>SABLONLAR</code>): enkesit paftası ve kübaj cetveli çıktısının biçimini kendinize göre kaydedersiniz. Pencerede solda şablon türü (<strong>Enkesit paftası</strong> / <strong>Kübaj cetveli</strong>) ve şablon listesi (<strong>Yeni</strong>, <strong>Kopyala</strong>, <strong>Sil</strong>), ortada ayarlar, sağda açık projenin ilk sayfasının <strong>canlı önizlemesi</strong> vardır; <strong>Kaydet ve kapat</strong> yazar.</p>
+<ul>
+<li><strong>Varsayılan</strong> şablon bugünkü çıktıyı verir ve değiştirilemez: <strong>Kopyala</strong> ile yenisini açıp düzenleyin.</li>
+<li><strong>Netcad / DSİ kesit paftası</strong> hazır şablonu Netcad enkesit çizimi gibidir (A1, 1/200; kıyas, TERESMAN KOTU / SİYAH KOT / ARA MESAFE bantları; paftanın sağında kübaj cetveli; DSİ anteti). Bu şablonda <strong>Netcad / DSİ kesit paftası düzeni</strong>, <strong>Paftada kübaj cetveli (Netcad)</strong> ve <strong>Siyah, proje ucundan m (Netcad; 0: tamamı)</strong> seçenekleri vardır.</li>
+<li><strong>Enkesit şablonunda:</strong> kağıt (A4–A0), dikey kağıt, yatay ve düşey ölçek, kenarlar, satır × sütun (0: kendiliğinden), çizilecekler (<strong>Km</strong>, <strong>Kırmızı kot</strong>, <strong>Alanlar</strong>, <strong>Tip kesit adı</strong>, <strong>Arazi kotları bandı</strong>, <strong>Ofset bandı</strong>, <strong>Proje kotları bandı</strong>, <strong>Kazı sonrası çizgisi</strong> …), bant ve yazı boyları, antet.</li>
+<li><strong>Kübaj şablonunda:</strong> sütunlar (sırası, göster / gizle, başlık, ondalık), ara toplam (her N satırda ya da km aralığında, ör. 1000 m), üst yazı (<code>{baslik}</code> cetvel başlığıyla değişir), alt yazı, PDF'te kağıt yönü.</li>
+<li>Şablon <strong>Enkesit paftaları</strong>, <strong>Kübaj cetveli</strong> ve <strong>Toplu çıktı</strong> pencerelerinde seçilir (yanındaki <strong>Şablonlar…</strong> düğmesi bu pencereyi açar). Şablonlar bu bilgisayarda <code>%LOCALAPPDATA%\ProCAD\sablonlar.json</code> dosyasında saklanır (projeyle taşınmaz).</li>
+</ul>
+<h3 id="j2-pafta-duzeni-plan-paftasi">J2. Pafta düzeni (plan paftası)<a class="anchor" href="#j2-pafta-duzeni-plan-paftasi" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p><strong>Kübaj / Çıktı → Paftalar → Pafta düzeni</strong> (ya da <strong>ProCAD menüsü → Çizdir → Pafta düzeni…</strong>) (komut <code>PAFTA</code>, <code>LAYOUT</code>): kağıt uzayı. Solda önizleme (çerçeve, antet, ölçekli plan içeriği), sağda ayarlar.</p>
+<ol>
+<li><strong>Paftalar</strong> bölümünde <strong>Yeni</strong> (A3 yatay, bir pencere, 1/1000), <strong>Kopyala</strong>, <strong>Sil</strong>.</li>
+<li><strong>Kağıt ve antet:</strong> <strong>Ad</strong>, <strong>Kağıt</strong> (A4–A0), dikey, <strong>Kenar boşluğu (mm)</strong>, <strong>İş adı</strong>, <strong>Pafta adı</strong>, <strong>Ölçek</strong> (boş: ilk pencerenin), <strong>Tarih</strong> (boş: bugün), <strong>Hazırlayan</strong>, <strong>Kontrol</strong>; <strong>Paftayı uygula</strong>.</li>
+<li><strong>Görüntü pencereleri:</strong> her pencere kağıtta dikdörtgendir. <strong>Ekle</strong>, <strong>Sil</strong>, <strong>Plandan pencere</strong> (planda iki köşe göstererek pencere oluşturur). Ayrıca değer yazarak ayarlayabilirsiniz: <strong>Kağıtta sol X (mm)</strong>, <strong>Kağıtta alt Y (mm)</strong>, <strong>Genişlik (mm)</strong>, <strong>Yükseklik (mm)</strong>, <strong>Plan merkezi Y</strong>, <strong>Plan merkezi X</strong>, <strong>Ölçek 1/</strong>, <strong>Dönüklük (grad)</strong>, <strong>Katmanlar</strong> (virgülle; boş: hepsi; EKSEN, KESIT, EGRI, MODEL_SINIRI ve çizim katmanları); <strong>Pencereyi uygula</strong>.</li>
+<li><strong>Önizlemede</strong> pencereyi tıklayıp <strong>sürükleyerek</strong> taşırsınız, <strong>köşesinden</strong> tutup büyütürsünüz (0,5 mm adımla).</li>
+<li>Çıktı: <strong>PDF…</strong> (vektörel) ya da <strong>DXF / DWG…</strong> (kâğıt uzayı, mm). Pafta düzenleri projede saklanır.</li>
+</ol>
+<h3 id="j3-enkesit-ve-boy-profil-paftalari">J3. Enkesit ve boy profil paftaları<a class="anchor" href="#j3-enkesit-ve-boy-profil-paftalari" aria-label="Bu başlığa bağlantı">#</a></h3>
+<ol>
+<li><strong>Kübaj / Çıktı → Paftalar → Enkesit paftaları</strong>: şablon seçin (kağıt ve ölçek bu çıktı için değiştirilebilir); <strong>Netcad / DSİ</strong> şablonunda antet bilgileri sorulur. Kaydet penceresinde <strong>PDF</strong>, <strong>DXF</strong> ya da <strong>DWG — AutoCAD 2004</strong> seçin. Her kesitte siyah, proje, kazı sonrası, kıyas çizgisi, arazi kotları ve ofsetler, km, kırmızı kot ve alanlar yazılır.</li>
+<li><strong>Boy profil paftaları</strong>: kâğıt (varsayılan A3), yatay ölçek (1000) ve düşey ölçek (100) sorulur; siyah, kırmızı kot, düşey noktalar, altta km, arazi kotu, proje kotu ve kazı derinliği tablosu çizilir.</li>
+<li><strong>Plan (DXF)…</strong>: gerçek koordinatta eksen, teğetler, kırık noktaları, km'ler, kesit çizgileri; ayrıca taşkın sınırı, kamulaştırma sınırı, aplikasyon noktaları gibi katmanlar ve çizimleriniz. Halihazırın üstüne oturur.</li>
+</ol>
+<h3 id="j4-dxf-dwg-pdf-ve-ncz-olarak-kaydetme">J4. DXF, DWG, PDF ve NCZ olarak kaydetme<a class="anchor" href="#j4-dxf-dwg-pdf-ve-ncz-olarak-kaydetme" aria-label="Bu başlığa bağlantı">#</a></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Kaydet penceresindeki seçenek</th>
+<th>Ne zaman</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>PDF</strong></td>
+<td>Yazdırma ve idareye sunum (vektörel)</td>
+</tr>
+<tr>
+<td><strong>DXF — AutoCAD 2000</strong></td>
+<td>Netcad'e ve AutoCAD'e (varsayılan; Netcad daha yeni sürümü boş gösterir)</td>
+</tr>
+<tr>
+<td><strong>DXF — AutoCAD 2010</strong></td>
+<td>AutoCAD 2010 ile çalışanlar için ikinci seçenek</td>
+</tr>
+<tr>
+<td><strong>DWG — AutoCAD 2004</strong></td>
+<td>DWG isteyenler için (AutoCAD 2004 sonrası her sürüm açar)</td>
+</tr>
+<tr>
+<td><strong>Netcad NCZ — deneysel</strong></td>
+<td>Yalnız <strong>Plan</strong> ve <strong>Arazi modeli</strong> çıktılarında. Netcad'de açılarak doğrulanmalıdır; yazılar, yaylar ve bloklar yazılmaz</td>
+</tr>
+</tbody>
+</table></div>
+<p>Katman renkleri plan DXF'ine yazılır (paletteki renkler AutoCAD renk numarası olarak, diğerleri gerçek renk).</p>
+<h3 id="j5-toplu-cikti">J5. Toplu çıktı<a class="anchor" href="#j5-toplu-cikti" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>Senaryo E3'e bakın: <strong>Kübaj / Çıktı → Çıktılar → Toplu çıktı</strong>, bütün eksenlerin kübaj cetveli, aplikasyon, enkesit ve boy profil paftaları, HEC-RAS ve şöme dosyalarını bir klasöre yazar. Pafta antetinde iş adı ve hazırlayan yazılır.</p>
+<h3 id="tipik-hatalar-senaryo-j">Tipik hatalar (Senaryo J)<a class="anchor" href="#tipik-hatalar-senaryo-j" aria-label="Bu başlığa bağlantı">#</a></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Belirti</th>
+<th>Neden ve çözüm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Netcad DXF'i boş açıyor</td>
+<td><strong>DXF — AutoCAD 2000</strong> seçin</td>
+</tr>
+<tr>
+<td>Pafta penceresinde plan boş</td>
+<td><strong>Plan merkezi Y / X</strong> pencerenin dışında ya da <strong>Katmanlar</strong> alanında yanlış ad; <strong>Plandan pencere</strong> ile yeniden alın</td>
+</tr>
+<tr>
+<td>Enkesit paftasında kazı sonrası yok</td>
+<td>Şablonda &quot;Kazı sonrası çizgisi&quot; kapalı ya da kazı sonrası ölçü yüklenmemiş</td>
+</tr>
+<tr>
+<td>Şablon seçeneği listede yok</td>
+<td>Şablon bilgisayara özgüdür (<code>sablonlar.json</code>); başka bilgisayarda yeniden oluşturun</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="senaryo-k-3b-koridor-gorunumu">Senaryo K: 3B koridor görünümü<a class="anchor" href="#senaryo-k-3b-koridor-gorunumu" aria-label="Bu başlığa bağlantı">#</a></h2>
+<h3 id="k1-3b-gorunum">K1. 3B görünüm<a class="anchor" href="#k1-3b-gorunum" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p><strong>Araçlar → 3D → 3B görünüm</strong> (komut <code>3B</code>): arazi (kota göre renkli, uydu altlığı ya da altlık görüntüsü giydirilmiş; K3) ve etkin eksenin kanalı üç boyutlu görünür.</p>
+<ul>
+<li><strong>Fare:</strong> sol tuşla sürükle döndürür, sağ ya da orta tuşla sürükle kaydırır, tekerlek yakınlaştırır.</li>
+<li><strong>Düşey abartı</strong> (1–10), <strong>Arazi</strong> ve <strong>Kanal</strong> kutuları, <strong>Sığdır</strong>, <strong>Üstten</strong>, <strong>Görüntüyü kaydet (PNG)…</strong>.</li>
+<li>Arazi 400 000 üçgenden fazlaysa yalnız eksenin iki yanında 400 m'lik şerit çizilir.</li>
+<li>Kanal için güzergâh ve tip kesit gerekir; yoksa alt çubukta &quot;kanal yok&quot; yazar. Arazisi hazır siyah kesit (KSE) olan projede yalnız kanal gösterilir.</li>
+<li>Sunum içindir, ölçü alınmaz. Pencere açıldığı andaki projenin görüntüsüdür; sonradan değişiklik yapınca kendiliğinden yenilenmez: pencereyi kapatıp yeniden açın.</li>
+</ul>
+<h3 id="k2-koridor-modeli-kati-model">K2. Koridor modeli (katı model)<a class="anchor" href="#k2-koridor-modeli-kati-model" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p><strong>Araçlar → 3D → Koridor modeli</strong> (komut <code>KORIDOR3B</code>, <code>K3B</code>): ardışık kesitler arasında <strong>kapalı katılar</strong> kurulur.</p>
+<ol>
+<li>Pencerenin üstündeki kutular: <strong>Koridor modeli</strong> (kip açık / kapalı), <strong>Yapı öğeleri</strong> (tip kesitin beton, taş tahkimat, kaplama öğeleri; beton gri, taş kahve, diğer kum rengi), <strong>Kazı hacmi</strong> (siyah ile proje çizgisi arası, saydam turuncu; varsayılan kapalı), <strong>Su yüzü</strong> (taşkın hesabındaki su kotu; kanal tanımı ve debi gerekir), <strong>Sanat yapıları</strong> (düşü, menfez, brit, geçiş için yalın kutular).</li>
+<li>Sol üstteki <strong>Malzemeler</strong> tablosu her malzemeyi rengiyle ve kapalı katılarda hacmiyle (m³) gösterir.</li>
+<li><strong>OBJ olarak kaydet…</strong> (+ <code>.mtl</code>; Blender, CloudCompare, SketchUp açar; koordinatlar yerel başlangıca kaydırılır) ve <strong>DXF 3B…</strong> (her üçgen bir <code>3DFACE</code>, malzeme başına <code>KORIDOR_…</code> katmanı; AutoCAD 2000 ya da 2010). Dışa aktarma gerçek kotlarla yapılır, düşey abartıdan etkilenmez.</li>
+<li>LAS nokta bulutu yüklüyse aynı pencerede &quot;Nokta bulutu&quot; kutusu da çıkar (Senaryo H).</li>
+</ol>
+<p>Kutu menfezin açık gözleri, radyeleri ve 30° açılan kanat duvarları yapı ölçülerine göre çizilir. Kanatlarda girilen ortalama yükseklik kullanılır. Keskin kurplarda kanal kesimi az kayabilir. Model sunum ve aktarım içindir. Miktarlar kübaj ve yapı metrajından alınır.</p>
+<h3 id="k3-uydu-goruntusu-ustunde-proje-yuzeyiyle-u-kanal-duvar-bent">K3. Uydu görüntüsü üstünde, proje yüzeyiyle (U kanal, duvar, bent)<a class="anchor" href="#k3-uydu-goruntusu-ustunde-proje-yuzeyiyle-u-kanal-duvar-bent" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>Amaç: tip kesitteki U kanalı, duvarı ya da bendi koordinatlı yerinde, uydu görüntüsünün üstünde, kanalın başından ya da sonundan bakarak görmek. Pencerenin ikinci satırı <strong>Zemin</strong>, <strong>Renk</strong>, <strong>Çevre zemini</strong> ve <strong>Km</strong>; üçüncü satırı <strong>Kamera</strong> düğmeleridir.</p>
+<ol>
+<li><strong>Zemin:</strong>
+<ul>
+<li><strong>Proje yüzeyi</strong> (varsayılan): arazi proje çizgisi içinde oyulur. Kazı alınır, dolgu (bent, set) eklenir; kesitler arası doğrusal ara değerle. U kanal, duvar ve bent arazinin altında kalmaz, yerine oturur. Kazı şevleri toprak renginde görünür.</li>
+<li><strong>Mevcut arazi</strong>: ölçülen arazi olduğu gibi (kazıdaki kanal altında kalır, yalnız duvar üstleri görünür).</li>
+<li><strong>Mevcut arazi saydam</strong>: arazi yarı saydam; altında kalan kanal görünür.</li>
+</ul>
+</li>
+<li><strong>Renk:</strong>
+<ul>
+<li><strong>Kot renkleri</strong>: eskisi gibi.</li>
+<li><strong>Uydu altlığı</strong>: Planda açık uydu altlığı, yoksa Altlık ayarlarındaki sağlayıcı (Sentinel-2, Google, Esri, OSM, özel sunucu). <strong>Projeksiyon tanımlı olmalı</strong> (Altlık → Projeksiyon tanımla). Karolar araziye köşe başına tam hesapla (TM → enlem / boylam → Mercator pikseli) giydirilir, eğme yoktur. Önbellek kuralları plandakiyle aynıdır: Sentinel-2, OSM ve özel sunucu ağsızken önbellekten gelir, Google ve Esri gelmez. İndirme ilerlemesi alt çubukta görünür; gelmeyen karo gri kalır. Sağlayıcının adı ve telif yazısı sağ altta her zaman görünür, kaydedilen görüntüde de bulunur.</li>
+<li><strong>Doku: düşük / orta / yüksek</strong> görüntü için ayrılan piksel miktarını belirler. Aynı ayarda daha kısa bir km aralığına inerek ayrıntıyı artırabilirsiniz. Durum satırı seçilen düzeyi ve m/piksel değerini gösterir.</li>
+<li><strong>Görünüm → Altlık → Uydu Üstünde 3B</strong> uydu görüntüsünü, proje yüzeyini ve tip kesitteki yapı öğelerini birlikte açar. Sentinel-2 ile kullanmak için önce <strong>Ücretsiz uyduyu aç</strong> düğmesine basın. <strong>Baştan bak</strong> ve <strong>Sondan bak</strong> düğmeleri seçili km aralığının iki ucundan eksene bakar.</li>
+<li><strong>Altlık görüntü (dosya)</strong>: plana eklenen ortofoto ya da yerine oturtulmuş görüntü (GeoTIFF, dünya dosyası, dönük dahil). Görüntünün dışında kalan arazi kot renkli çizilir.</li>
+</ul>
+</li>
+<li><strong>Çevre zemini</strong> (200 / 500 / 1000 m): ölçülen arazi çoğu zaman yalnız bir koridordur. Bu seçenek çevreye uydu görüntülü bir zemin ekler. Her durumda <strong>yaklaşıktır, ölçü değildir</strong>; sağ üstteki not kotun nereden geldiğini yazar. Yanındaki kutudan kot kaynağı seçilir:
+<ul>
+<li><strong>Tahmin (kenardan)</strong>: kotlar modelin kenar noktalarından uzatılır (internet gerekmez).</li>
+<li><strong>Yükseklik modeli (Copernicus 30 m)</strong>: ücretsiz küresel yükseklik modeli Copernicus DEM GLO-30 (AWS Açık Veri). Gereken 1° × 1° karoların yalnız çevre zeminine düşen parçaları indirilir (Bolu örneğinde ≈ 11 MB; bütün karo ≈ 40 MB) ve <code>%LOCALAPPDATA%\ProCAD\yukseklik-onbellek</code> altında saklanır; sonra internetsiz de çalışır. Önbellek sınırı altlık önbelleğinin sınırıyla aynıdır (Altlık ayarları → Disk sınırı). İndirme ilerlemesi alt çubukta görünür, <strong>Esc</strong> ile bırakılır (çevre zemini kenardan tahminle kurulur). Denizde karo yoktur: orada kenardan tahmin kalır. <strong>Projeksiyon tanımlı olmalı</strong>; tanımsızsa altlıktaki gibi sorulur.
+<ul>
+<li>Bu bir <strong>yüzey modelidir (DSM)</strong>: bina ve ağaç tepeleri de içindedir, çıplak zemin değildir.</li>
+<li>Kotları EGM2008 geoidine göredir; Türkiye'deki proje kotları ortometrik (TUDKA-99) olduğundan aradaki fark dm düzeyindedir. ProCAD modelin kenarında DEM ile ölçülen arazi arasındaki ortalama farkı bulur, DEM'i bu kadar kaydırır ve ilk 50 m'de kenar tahminiyle yumuşakça harmanlar: kenarda basamak kalmaz. Kaydırma alt çubukta yazar (ör. &quot;kenara −0.20 m kaydırıldı&quot;).</li>
+<li>Telif: kullanıldığında lisansın istediği yazı (&quot;produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved&quot;) sağ alttaki telif kutusunda ve kaydedilen görüntüde görünür; silmeyin.</li>
+</ul>
+</li>
+<li><strong>Dosyadan yükseklik modeli…</strong>: elinizdeki GeoTIFF yükseklik modeli (HGM SYM, ALOS, SRTM, indirilmiş Copernicus karosu …). Coğrafi (derece) dosyada projeksiyon gerekir; projeli dosyanın proje sisteminde olduğu varsayılır. Kaydırma ve harmanlama aynıdır.</li>
+</ul>
+</li>
+<li><strong>Km</strong> başı – sonu, ardından <strong>Uygula</strong> (ör. <code>0+000</code> – <code>1+000</code>): yalnız bu aralığın kanalı, yapıları ve çevresindeki arazi gösterilir. Böylece 1000 m'lik bir U kanal tek başına görülür. Koridor modeli de bu aralığa kırpılır; OBJ ve DXF de bu aralıkla yazılır.</li>
+<li><strong>Kamera:</strong>
+<ul>
+<li><strong>Baştan bak</strong>: aralığın başında, biraz geride ve yukarıda durur, akış yönüne bakar.</li>
+<li><strong>Sondan bak</strong>: aralığın sonunda durur, akışın tersine bakar.</li>
+<li><strong>Kuş bakışı</strong>: aralığın başının gerisinden ve yüksekten ortasına bakar.</li>
+<li><strong>Yandan</strong>: sağ yakadan alçaktan bakar.</li>
+<li><strong>Göz</strong>: yerden yükseklik. 1.7 m insan gözüdür, 50–150 m İHA'dır. Yer kotu proje yüzeyinden ya da araziden alınır.</li>
+<li><strong>Km'ye git</strong>: kamerayı o km'ye götürür (ör. <code>0+450</code>, Enter).</li>
+<li><strong>▶ Uçuş</strong>: kamera eksen boyunca seçili hızda (2–40 m/s) ve yükseklikte ileriye bakarak ilerler. Sondan bak'tan sonra akışın tersine gider. Yeniden basınca ya da Boşluk tuşuyla duraklar.</li>
+<li><strong>Göz kipinde fare ve klavye:</strong> sol tuş etrafa bakar, sağ tuş kaydırır, tekerlek ileri / geri götürür. <strong>W A S D</strong> ya da oklar yürütür, <strong>Q / E</strong> yükseltir / alçaltır. <strong>Sığdır</strong>, <strong>Üstten</strong>, <strong>Kuş bakışı</strong> ve <strong>Yandan</strong> yörünge kipine döner.</li>
+</ul>
+</li>
+<li><strong>Kaydetme:</strong>
+<ul>
+<li><strong>Görüntüyü kaydet (PNG)…</strong>: yanındaki kutudan boyut seçilir (pencere boyutu, 1920 × 1080, 2560 × 1440, 3840 × 2160). Altlık telif yazısı ve sağ üst not görüntüye girer.</li>
+<li><strong>Video kareleri…</strong>: uçuşu km aralığı boyunca 25 kare/sn PNG dizisi olarak yazar (<code>kare_00001.png</code> …; en çok 9000 kare). Yeniden basınca durur. Videoya çevirmek için ör. <code>ffmpeg -framerate 25 -i kare_%05d.png -pix_fmt yuv420p ucus.mp4</code>.</li>
+</ul>
+</li>
+</ol>
+<p>Ekran kartı olmayan dizüstünde: büyük modelde eksen çevresi şeridi kullanılır. Uydu dokusu parçalara bölünür (parça kenarı ≈ 1024 piksel). Yavaşsa <strong>Doku: düşük</strong> seçin ya da km aralığını daraltın.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Belirti</th>
+<th>Neden / çözüm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&quot;uydu altlığı yok: projeksiyon tanımsız&quot;</td>
+<td>Altlık → Projeksiyon tanımla</td>
+</tr>
+<tr>
+<td>&quot;anahtar girilmemiş&quot;</td>
+<td>Altlık ayarlarında sağlayıcı anahtarını girin (Google Map Tiles API, ArcGIS)</td>
+</tr>
+<tr>
+<td>Arazi gri lekeli</td>
+<td>O karolar gelmedi (ağ yok, kota): alt çubuktaki iletiye bakın; OSM önbellekten çalışır</td>
+</tr>
+<tr>
+<td>Kanal arazinin altında</td>
+<td>Zemin <strong>Mevcut arazi</strong> seçili: <strong>Proje yüzeyi</strong> seçin</td>
+</tr>
+<tr>
+<td>Çevre zemini kanal kotuyla uyuşmuyor</td>
+<td>Çevre zemini yaklaşıktır (kenar kotlarından ya da 30 m yükseklik modelinden); ölçü dışında gerçek kot yoktur</td>
+</tr>
+<tr>
+<td>&quot;yükseklik modeli alınamadı: sunucuya ulaşılamıyor&quot;</td>
+<td>İnternet yok ve o yer daha önce indirilmemiş: çevre zemini kenardan tahminle kurulur</td>
+</tr>
+<tr>
+<td>Çevre zemininde tümsekler (yerleşim, orman)</td>
+<td>Copernicus bir yüzey modelidir (DSM): bina ve ağaç tepeleri dahil</td>
+</tr>
+<tr>
+<td>Koridor modelinde kesit kesit basamak</td>
+<td>Giderildi: öğe ardışık kesitlerde tek kabuk; kurpsuz kırıkta kesit açıortayda. Kalan basamaklar düşey profildeki gerçek düşülerdir</td>
+</tr>
+</tbody>
+</table></div>
+
+<nav class="pager" aria-label="Önceki ve sonraki sayfa"><a class="prev" href="baslarken.html"><small>← Önceki</small>Başlarken</a><a class="next" href="komut-listesi.html"><small>Sonraki →</small>Komut listesi</a></nav>
+  </main>
+</div>
+
+<!-- ALT:BASLA -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="../index.html"><img src="../assets/img/icon-192.png" width="32" height="32" alt=""><span>ProCAD</span></a>
+        <p class="muted" style="margin-top:10px">Dere ıslahı ve taşkın koruma projeleri için arazi modeli, güzergâh, enkesit, kübaj ve hakediş kesiti. Windows masaüstü programı.</p>
+      </div>
+      <div>
+        <h2>Ürün</h2>
+        <ul>
+          <li><a href="../index.html#ozellikler">Özellikler</a></li>
+          <li><a href="../index.html#bicimler">Dosya biçimleri</a></li>
+          <li><a href="../indir.html">İndir</a></li>
+          <li><a href="../indir.html#surum-notlari">Sürüm notları</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Belgeler</h2>
+        <ul>
+          <li><a href="../kullanim.html">Kullanım videoları</a></li>
+          <li><a href="../belgeler/index.html">Kullanım rehberi</a></li>
+          <li><a href="../belgeler/basvuru.html">Başvuru kılavuzu</a></li>
+          <li><a href="../belgeler/sinirlar.html">Sınırlar</a></li>
+          <li><a href="../belgeler/ucuncu-taraf.html">Üçüncü taraf bildirimleri</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Kurumsal</h2>
+        <ul>
+          <li><a href="../lisans.html">Lisans</a></li>
+          <li><a href="../iletisim.html">İletişim</a></li>
+          <li><a href="../gizlilik.html">Gizlilik</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <p>© 2026 ProCAD. Bu site çerez ve izleme kodu kullanmaz.</p>
+      <p>Netcad, ilgili sahibinin ticari markasıdır; AutoCAD ve DWG, Autodesk, Inc.'in ticari markalarıdır. HEC-RAS, ABD Ordu Mühendisleri Birliği'nin (USACE) yazılımıdır. ProCAD bağımsız bir yazılımdır; bu kuruluşlarla bağlantısı yoktur ve onlar tarafından onaylanmamıştır. Dosya biçimleriyle uyumluluk, birlikte çalışabilirlik amacıyla belirtilir.</p>
+    </div>
+  </div>
+</footer>
+<!-- ALT:BITIR -->
+<script src="../assets/js/arama.js" defer></script>
+</body>
+</html>
