@@ -1,0 +1,15 @@
+body:
+  - type: textarea
+    id: ihtiyac
+    attributes:
+      label: Hangi işi kolaylaştırmak istiyorsunuz?
+      description: Şu anda bu işi nasıl yaptığınızı ve hangi adımın zaman aldığını anlatın.
+    validations:
+      required: true
+  - type: textarea
+    id: oneri
+    attributes:
+      label: Öneriniz
+      description: ProCAD’de nasıl çalışmasını istediğinizi açıklayın.
+    validations:
+      required: true

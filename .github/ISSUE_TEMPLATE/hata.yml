@@ -1,0 +1,34 @@
+name: Hata bildirimi
+description: ProCAD’de karşılaştığınız bir hatayı tekrar oluşturma adımlarıyla bildirin.
+labels: [bug]
+body:
+  - type: input
+    id: surum
+    attributes:
+      label: ProCAD sürümü
+      placeholder: Örnek 0.99.8
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows sürümü
+      options:
+        - Windows 10
+        - Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: adimlar
+    attributes:
+      label: Hatayı tekrar oluşturma adımları
+      description: Hangi dosya biçiminde, menüde veya komutta ortaya çıktığını yazın.
+    validations:
+      required: true
+  - type: textarea
+    id: sonuc
+    attributes:
+      label: Beklenen ve gerçekleşen sonuç
+      description: Varsa hata mesajını yazın. Lisans anahtarını, kişisel bilgileri ve gizli proje verilerini çıkartın.
+    validations:
+      required: true

@@ -1,0 +1,13 @@
+body:
+  - type: input
+    id: surum
+    attributes:
+      label: ProCAD sürümü
+      placeholder: Örnek 0.99.8
+  - type: textarea
+    id: soru
+    attributes:
+      label: Sorunuz
+      description: Kullandığınız komutu, yapmak istediğiniz işlemi ve takıldığınız adımı yazın. Bu konu herkese açıktır.
+    validations:
+      required: true

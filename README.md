@@ -2,7 +2,7 @@
 
 ProCAD, dere ıslahı ve taşkın koruma projeleri için geliştirilmiş bir Windows masaüstü uygulamasıdır. Arazi modelini, güzergâhı, boy profili, enkesitleri ve kübajı aynı projede bir arada tutar. Güzergâh değiştiğinde ona bağlı kesitler ve hacimler güncellenir.
 
-[ProCAD 0.99.8’i indir](https://github.com/ixayldz/PROCAD/releases/download/v0.99.8/ProCAD-0.99.8-kurulum.exe) · [Web sitesi](https://procad-ai.com/) · [Kullanım rehberi](https://procad-ai.com/belgeler/) · [Sürüm notları](https://procad-ai.com/indir.html#surum-notlari)
+[ProCAD 0.99.8’i indir](https://github.com/ixayldz/PROCAD/releases/download/v0.99.8/ProCAD-0.99.8-kurulum.exe) · [Web sitesi](https://procad-ai.com/) · [Kullanım rehberi](https://procad-ai.com/belgeler/) · [Sürüm notları](https://procad-ai.com/indir.html#surum-notlari) · [Soru-Cevap](https://procad-ai.com/soru-cevap.html)
 
 ![ProCAD’de güzergâh planı ve enkesit görünümü](assets/img/ekran/plan-enkesit.webp)
 
