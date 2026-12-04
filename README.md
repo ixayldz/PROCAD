@@ -2,7 +2,7 @@
 
 ProCAD, dere ıslahı ve taşkın koruma projeleri için geliştirilmiş bir Windows masaüstü uygulamasıdır. Arazi modelini, güzergâhı, boy profili, enkesitleri ve kübajı aynı projede bir arada tutar. Güzergâh değiştiğinde ona bağlı kesitler ve hacimler güncellenir.
 
-[ProCAD 0.99.8’i indir](https://github.com/ixayldz/PROCAD/releases/download/v0.99.8/ProCAD-0.99.8-kurulum.exe) · [Web sitesi](https://ixayldz.github.io/PROCAD/) · [Kullanım rehberi](https://ixayldz.github.io/PROCAD/belgeler/) · [Sürüm notları](https://ixayldz.github.io/PROCAD/indir.html#surum-notlari)
+[ProCAD 0.99.8’i indir](https://github.com/ixayldz/PROCAD/releases/download/v0.99.8/ProCAD-0.99.8-kurulum.exe) · [Web sitesi](https://procad-ai.com/) · [Kullanım rehberi](https://procad-ai.com/belgeler/) · [Sürüm notları](https://procad-ai.com/indir.html#surum-notlari)
 
 ![ProCAD’de güzergâh planı ve enkesit görünümü](assets/img/ekran/plan-enkesit.webp)
 
@@ -11,7 +11,7 @@ ProCAD, dere ıslahı ve taşkın koruma projeleri için geliştirilmiş bir Win
 - Nokta dosyalarından üçgen arazi modeli oluşturabilir, kırık hatları ve model sınırlarını düzenleyebilirsiniz.
 - Yatay ve düşey güzergâhı tanımlayabilir, tip kesiti araziye uygulayabilir ve boy profil ile enkesitleri oluşturabilirsiniz.
 - Kazı ve dolgu hacimlerini hesaplayabilir, kübaj cetveli, hakediş kesiti, pafta ve aplikasyon çıktıları hazırlayabilirsiniz.
-- Netcad NCZ, NCN ve KTB ile DWG ve DXF dosyalarını projede kullanabilirsiniz. Okuma ve yazma kapsamı biçime göre değişir. [Desteklenen dosya biçimleri](https://ixayldz.github.io/PROCAD/#bicimler)
+- Netcad NCZ, NCN ve KTB ile DWG ve DXF dosyalarını projede kullanabilirsiniz. Okuma ve yazma kapsamı biçime göre değişir. [Desteklenen dosya biçimleri](https://procad-ai.com/#bicimler)
 
 ## Kurulum
 
@@ -33,6 +33,6 @@ Get-FileHash -LiteralPath .\ProCAD-0.99.8-kurulum.exe -Algorithm SHA256
 
 ## Lisans ve destek
 
-ProCAD, yıllık ve süresiz lisans seçenekleri sunar. Etkinleştirme adımları [Lisans sayfasında](https://ixayldz.github.io/PROCAD/lisans.html) yer alıyor.
+ProCAD, yıllık ve süresiz lisans seçenekleri sunar. Etkinleştirme adımları [Lisans sayfasında](https://procad-ai.com/lisans.html) yer alıyor.
 
-Lisans, kurulum ve teknik destek için **PROCAD CAD çözümleri** ile e-posta yoluyla iletişime geçebilirsiniz. [ixayldz@gmail.com](mailto:ixayldz@gmail.com) · [İletişim](https://ixayldz.github.io/PROCAD/iletisim.html)
+Lisans, kurulum ve teknik destek için **PROCAD CAD çözümleri** ile e-posta yoluyla iletişime geçebilirsiniz. [ixayldz@gmail.com](mailto:ixayldz@gmail.com) · [İletişim](https://procad-ai.com/iletisim.html)
