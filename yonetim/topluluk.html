@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Soru-Cevap Yönetimi — ProCAD</title>
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script src="../assets/js/config.js" defer></script>
+<script src="../assets/js/topluluk.js" defer></script>
+</head>
+<body>
+<main>
+  <div class="page-head">
+    <div class="container">
+      <h1>Soru-Cevap Yönetimi</h1>
+      <p>Gönderileri inceleyin, yayımlayın ve ProCAD adına yanıtlayın.</p>
+    </div>
+  </div>
+  <div class="container community" data-community="admin">
+    <section class="card community-section" aria-labelledby="oturum-baslik">
+      <div class="community-toolbar">
+        <h2 id="oturum-baslik">Yönetim oturumu</h2>
+        <a href="../soru-cevap.html">Soru-Cevap sayfası</a>
+      </div>
+      <form data-login method="post" class="community-form">
+        <fieldset disabled>
+          <label>Yönetim anahtarı
+            <input data-token type="password" required maxlength="200" autocomplete="off" spellcheck="false">
+          </label>
+          <button class="btn btn-primary" type="submit">Yönetimi aç</button>
+        </fieldset>
+        <p data-login-status role="status">Yönetim panelini açmak için JavaScript’i etkinleştirin.</p>
+      </form>
+      <button class="btn btn-ghost community-form" type="button" data-logout hidden>Oturumu kapat</button>
+    </section>
+    <section class="community-section" aria-labelledby="inceleme-baslik" data-review hidden>
+      <h2 id="inceleme-baslik">Konu inceleme</h2>
+      <div class="community-toolbar">
+        <label class="community-filter">Durum
+          <select data-filter>
+            <option value="pending">İnceleme bekliyor</option>
+            <option value="published">Yayımlandı</option>
+            <option value="rejected">Reddedildi</option>
+          </select>
+        </label>
+        <button class="btn btn-ghost" type="button" data-refresh>Listeyi yenile</button>
+      </div>
+      <p class="muted" data-list-status role="status"></p>
+      <div class="community-topics" data-topics></div>
+      <button class="btn btn-ghost" type="button" data-more hidden>Daha fazla konu</button>
+    </section>
+  </div>
+</main>
+</body>
+</html>

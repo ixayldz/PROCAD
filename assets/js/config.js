@@ -15,6 +15,8 @@
 window.PROCAD_CONFIG = {
   surum: "0.99.8",
 
+  topluluk: { api: "https://procad-topluluk.procad-ai.workers.dev" },
+
   indirme: {
     kurulum: "https://github.com/ixayldz/PROCAD/releases/download/v0.99.8/ProCAD-0.99.8-kurulum.exe",
     zip: "#"      // ProCAD-0.99.8.zip (taşınabilir) adresi

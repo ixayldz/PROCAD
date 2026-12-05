@@ -226,10 +226,36 @@ section { padding: 80px 0; }
 .card h3 { margin-bottom: .4em; }
 .card p { color: var(--muted); margin: 0; }
 .card ul { color: var(--muted); padding-left: 1.2em; margin: .6em 0 0; }
-.support-card { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
-.support-card h2 { font-size: 1.25rem; margin: 0; }
-.support-card .btn { margin-top: auto; }
-.support-note { margin-top: 20px; }
+.community { max-width: 880px; padding-block: 44px 64px; display: grid; gap: 34px; }
+.community-section { padding-block: 0; min-width: 0; }
+.community-section.card { padding: clamp(18px, 4vw, 28px); }
+.community-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.community-toolbar h2 { margin: 0; }
+.community-filter { margin: 14px 0; width: min(100%, 230px); }
+.community label { display: grid; gap: 5px; font-weight: 650; }
+.community :is(input, select, textarea) {
+  width: 100%; min-width: 0; padding: 10px 12px; border: 1px solid var(--line);
+  border-radius: 8px; background: var(--bg); color: var(--text); font: inherit; font-weight: 400;
+}
+.community textarea { resize: vertical; }
+.community fieldset { min-width: 0; margin: 0; padding: 0; border: 0; display: grid; gap: 14px; }
+.community :disabled { opacity: .65; cursor: not-allowed; }
+.community-form { margin-top: 18px; }
+.community-form p:empty, .community [data-list-status]:empty { display: none; }
+.community-form [data-form-status]:not(:empty) { margin-top: 12px; }
+.community-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 225px), 1fr)); gap: 14px; }
+.community fieldset > .btn { justify-self: start; }
+.community .community-trap { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.community [hidden] { display: none !important; }
+.community-topics { display: grid; gap: 14px; }
+.community-topic { padding: clamp(18px, 4vw, 26px); overflow-wrap: anywhere; }
+.community-topic h3 { margin: 8px 0; font-size: 1.2rem; }
+.community-topic .community-meta { font-size: .88rem; }
+.community-topic .community-category { color: var(--accent); font-weight: 700; }
+.community-topic .community-text { color: var(--text); white-space: pre-wrap; }
+.community-answer { margin-top: 16px; padding: 12px 14px; border-left: 3px solid var(--accent); background: var(--surface-2); border-radius: 6px; }
+.community-answer h4 { margin: 0 0 5px; }
+.community [data-more] { margin-top: 14px; }
 .feature .ico {
   width: 44px; height: 44px; border-radius: 10px; display: grid; place-items: center; margin-bottom: 14px;
   background: var(--accent-soft); color: var(--accent);

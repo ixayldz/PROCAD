@@ -27,6 +27,7 @@
 <script src="assets/js/config.js" defer></script>
 <script src="assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
+<script src="assets/js/topluluk.js" defer></script>
 </head>
 <body>
 <!-- UST:BASLA -->
@@ -66,33 +67,51 @@
     </div>
   </div>
 
-  <section aria-label="Soru ve bildirimler">
-    <div class="container">
-      <div class="grid grid-3">
-        <article class="card support-card">
-          <h2>Kullanım soruları</h2>
-          <p>Bir komutu veya iş akışını nasıl kullanacağınızı sorun. Yanıtlanmış konularda işaretlenen çözümleri okuyun.</p>
-          <a class="btn btn-primary" href="https://github.com/ixayldz/PROCAD/discussions/new?category=q-a">Soru sor</a>
-          <a href="https://github.com/ixayldz/PROCAD/discussions/categories/q-a">Soruları ve yanıtları gör</a>
-        </article>
-        <article class="card support-card">
-          <h2>Özellik önerileri</h2>
-          <p>Yeni bir araç önerin veya mevcut bir özelliğin işinizi nasıl kolaylaştırabileceğini anlatın.</p>
-          <a class="btn btn-ghost" href="https://github.com/ixayldz/PROCAD/discussions/new?category=ideas">Öneri gönder</a>
-          <a href="https://github.com/ixayldz/PROCAD/discussions/categories/ideas">Önerileri gör</a>
-        </article>
-        <article class="card support-card">
-          <h2>Hata bildirimleri</h2>
-          <p>Hatayı gördüğünüz ProCAD sürümünü ve tekrar oluşması için izlediğiniz adımları yazın.</p>
-          <a class="btn btn-ghost" href="https://github.com/ixayldz/PROCAD/issues/new?template=hata.yml">Hata bildir</a>
-          <a href="https://github.com/ixayldz/PROCAD/issues">Hata kayıtlarını gör</a>
-        </article>
+  <div class="container community" data-community="public">
+    <section aria-labelledby="konular-baslik" class="community-section">
+      <div class="community-toolbar">
+        <h2 id="konular-baslik">Yayımlanan konular</h2>
+        <a class="btn btn-primary" href="#yeni-konu">Yeni konu</a>
       </div>
-      <div class="note support-note">
-        <p>Konular herkese açıktır. Soru sormak, öneri göndermek ve yanıt yazmak için GitHub hesabınızla giriş yapın. Lisans anahtarı, kişisel bilgiler ve gizli proje dosyaları için <a href="iletisim.html">e-posta ile iletişim kurun</a>.</p>
-      </div>
-    </div>
-  </section>
+      <label class="community-filter">Konu türü
+        <select data-filter disabled>
+          <option value="">Tümü</option>
+          <option value="question">Sorular</option>
+          <option value="suggestion">Öneriler</option>
+          <option value="bug">Hata bildirimleri</option>
+        </select>
+      </label>
+      <p class="muted" data-list-status role="status">Konuları görüntülemek için JavaScript’i etkinleştirin.</p>
+      <div class="community-topics" data-topics></div>
+      <button class="btn btn-ghost" type="button" data-more hidden>Daha fazla konu</button>
+    </section>
+
+    <section id="yeni-konu" class="card community-section" aria-labelledby="yeni-konu-baslik">
+      <h2 id="yeni-konu-baslik">Yeni konu gönder</h2>
+      <p>Gönderiniz incelemeden sonra herkese açık olarak yayımlanabilir. Lisans anahtarları ve gizli proje bilgileri için <a href="iletisim.html">iletişim sayfasını</a> kullanın.</p>
+      <form data-submission method="post" class="community-form">
+        <fieldset disabled>
+          <div class="community-fields">
+            <label>Konu türü
+              <select name="category" required>
+                <option value="question">Kullanım sorusu</option>
+                <option value="suggestion">Özellik önerisi</option>
+                <option value="bug">Hata bildirimi</option>
+              </select>
+            </label>
+            <label>Görünen ad (isteğe bağlı)<input name="author" maxlength="40" autocomplete="nickname"></label>
+          </div>
+          <label data-version hidden>ProCAD sürümü<input name="version" maxlength="30" placeholder="Örn. 0.99.8" disabled></label>
+          <label>Başlık<input name="title" required minlength="6" maxlength="120"></label>
+          <label>Açıklama<textarea name="body" required minlength="15" maxlength="3000" rows="6" aria-describedby="konu-ipuclari"></textarea></label>
+          <p class="muted" id="konu-ipuclari">Hata bildirirken sorunun hangi adımlarla tekrarlandığını yazın.</p>
+          <label class="community-trap" aria-hidden="true">Web adresi<input name="website" tabindex="-1" autocomplete="off"></label>
+          <button class="btn btn-primary" type="submit">İncelemeye gönder</button>
+        </fieldset>
+        <p data-form-status role="status"></p>
+      </form>
+    </section>
+  </div>
 </main>
 
 <!-- ALT:BASLA -->
