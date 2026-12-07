@@ -1,0 +1,16 @@
+{
+  "surum": "0.99.9",
+  "tarih": "2026-12-07",
+  "ad": "ProCAD-0.99.9-kurulum.exe",
+  "boyut": 100799754,
+  "sha256": "677549CCCD55720B7AD9049AC763E476BF2FE4E45FC613AEF067D24DBD7CAB89",
+  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.9/ProCAD-0.99.9-kurulum.exe",
+  "notlar": [
+    "HBB canlı ortofoto altlığının plan çizimi sırasında verdiği hata giderildi.",
+    "SEC ve ESC komutları açık çizim veya ekran aracından seçim moduna dönüyor.",
+    "KM komutu geçersiz kilometreyi reddediyor ve seçili kesiti koruyor.",
+    "NCN ölçülerini planda seçilen bağımsız bölgelerde üçgenleme ve bölgeleri projeyle kaydetme.",
+    "Program içi güncelleme ProCAD’in canlı adresindeki imzalı sürüm bilgisini kullanıyor."
+  ],
+  "imza": "az82p7hbE53hlPVRSj1SBACGefSQ0Artqm4tzlrNFWzict3w8RdexKrYtehqhXY57UbrZJolBQGxMrYxFeurIg=="
+}
