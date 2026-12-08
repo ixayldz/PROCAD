@@ -1,16 +1,19 @@
 {
-  "surum": "0.99.9",
-  "tarih": "2026-12-07",
-  "ad": "ProCAD-0.99.9-kurulum.exe",
-  "boyut": 100799754,
-  "sha256": "677549CCCD55720B7AD9049AC763E476BF2FE4E45FC613AEF067D24DBD7CAB89",
-  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.9/ProCAD-0.99.9-kurulum.exe",
+  "surum": "0.99.10",
+  "tarih": "2026-12-08",
+  "ad": "ProCAD-0.99.10-kurulum.exe",
+  "boyut": 100792664,
+  "sha256": "4AB44EF58CB6D15102BB7082F3346110066AFD91E35B1CC3804AAF58851BD434",
+  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.10/ProCAD-0.99.10-kurulum.exe",
   "notlar": [
-    "HBB canlı ortofoto altlığının plan çizimi sırasında verdiği hata giderildi.",
-    "SEC ve ESC komutları açık çizim veya ekran aracından seçim moduna dönüyor.",
-    "KM komutu geçersiz kilometreyi reddediyor ve seçili kesiti koruyor.",
-    "NCN ölçülerini planda seçilen bağımsız bölgelerde üçgenleme ve bölgeleri projeyle kaydetme.",
-    "Program içi güncelleme ProCAD’in canlı adresindeki imzalı sürüm bilgisini kullanıyor."
+    "Eksenli projede siyah NCN ile değiştirilince model eskisi gibi kuruluyor; kesitler ve kübaj boşalmıyor.",
+    "NCN açılınca ilk üçgen bölgesinden sonra dere akarından geçici eksen kuruluyor.",
+    "Üçgen bölgeleri: sınırı kesen kırık hatların içerideki parçası korunuyor; ince üçgenlerde hata vermiyor.",
+    "Çizgi kalınlığı açıkken bellek şişmesi ve yavaşlama giderildi; ölçüler ve dış referanslar kalınlaşmıyor.",
+    "Sayısal tuş takımındaki - + * komut değer beklerken yazılıyor (ör. KAYDIR -12.5).",
+    "Delete yalnız plan odaktayken plandaki seçimi siliyor (katman satırında değil).",
+    "Excel'den çizime aktarmada sayılar temiz yazılıyor, sondaki boş satırlar sınırı doldurmuyor.",
+    "0.99.9: HBB canlı ortofoto hatası giderildi; SEC / ESC seçim moduna dönüyor; KM komutu geçersiz km'yi reddediyor; NCN ölçüleri seçilen bölgelerde üçgenleniyor."
   ],
-  "imza": "az82p7hbE53hlPVRSj1SBACGefSQ0Artqm4tzlrNFWzict3w8RdexKrYtehqhXY57UbrZJolBQGxMrYxFeurIg=="
+  "imza": "d0ZQ1X/nvZeC2QuXxbbuZbu4ue9dg8fHtYq/w2YUp6b7Gm//TKYJ/glNBHgszcnmQ7rZ9ldw8+sQ71E9ZzwzZA=="
 }
