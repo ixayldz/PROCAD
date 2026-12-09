@@ -1,19 +1,17 @@
 {
-  "surum": "0.99.10",
-  "tarih": "2026-12-08",
-  "ad": "ProCAD-0.99.10-kurulum.exe",
-  "boyut": 100792664,
-  "sha256": "4AB44EF58CB6D15102BB7082F3346110066AFD91E35B1CC3804AAF58851BD434",
-  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.10/ProCAD-0.99.10-kurulum.exe",
+  "surum": "0.99.11",
+  "tarih": "2026-12-09",
+  "ad": "ProCAD-0.99.11-kurulum.exe",
+  "boyut": 100883896,
+  "sha256": "6F1AB5B27A2754B7C944F37542B94EE7E9270F80D36C8393AE1505CBCFFC2748",
+  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.11/ProCAD-0.99.11-kurulum.exe",
   "notlar": [
-    "Eksenli projede siyah NCN ile değiştirilince model eskisi gibi kuruluyor; kesitler ve kübaj boşalmıyor.",
-    "NCN açılınca ilk üçgen bölgesinden sonra dere akarından geçici eksen kuruluyor.",
-    "Üçgen bölgeleri: sınırı kesen kırık hatların içerideki parçası korunuyor; ince üçgenlerde hata vermiyor.",
-    "Çizgi kalınlığı açıkken bellek şişmesi ve yavaşlama giderildi; ölçüler ve dış referanslar kalınlaşmıyor.",
-    "Sayısal tuş takımındaki - + * komut değer beklerken yazılıyor (ör. KAYDIR -12.5).",
-    "Delete yalnız plan odaktayken plandaki seçimi siliyor (katman satırında değil).",
-    "Excel'den çizime aktarmada sayılar temiz yazılıyor, sondaki boş satırlar sınırı doldurmuyor.",
-    "0.99.9: HBB canlı ortofoto hatası giderildi; SEC / ESC seçim moduna dönüyor; KM komutu geçersiz km'yi reddediyor; NCN ölçüleri seçilen bölgelerde üçgenleniyor."
+    "Giriş sekmesi Netcad 8.5 düzeninde: her araç altında ▾ menüsü; 2 Daireye Teğet Doğru, Çoklu Doğru Parçası Çıkar, Elips: Serbest, Biçim Boya, Pencere Küçült eklendi.",
+    "Sağ tık çizgi ve alan çizimini hemen bitiriyor; yakalama modları Netcad gibi başta kapalı.",
+    "NCN / NCZ açılınca yalnız noktalar geliyor; alan çevirip üçgenle, çevrilen alan çizgisi kalmıyor, kenarda bozuk üçgen kalmıyor.",
+    "Kazı / kaydırma kodlu noktalar (tmlkaydrma, 50cmkaxi gibi) zemin sayılıp modele giriyor.",
+    "Farklı Kaydet güvenli: proje önce geçici dosyaya yazılıyor; kübajda eksik kesit aralığı uyarısı.",
+    "Koordinat dönüşümü, aplikasyon karşılaştırması ve DWG yay çıktısında hatalar giderildi."
   ],
-  "imza": "d0ZQ1X/nvZeC2QuXxbbuZbu4ue9dg8fHtYq/w2YUp6b7Gm//TKYJ/glNBHgszcnmQ7rZ9ldw8+sQ71E9ZzwzZA=="
+  "imza": "YGk0ZgdfWaZMRu952mDZTW2fNHKDZR5swAbw8kAZB/8mlHQ8a4el+4Fle7pnK4qmhGomx4tBpVXhpU7m14HFDw=="
 }
