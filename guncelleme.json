@@ -1,13 +1,14 @@
 {
-  "surum": "0.99.13",
+  "surum": "0.99.14",
   "tarih": "2026-12-09",
-  "ad": "ProCAD-0.99.13-kurulum.exe",
-  "boyut": 100993495,
-  "sha256": "B32DDC6A9F8C8784F10607DBD41B1FC56D4600973BD5928E35FFB8202EE8AF17",
-  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.13/ProCAD-0.99.13-kurulum.exe",
+  "ad": "ProCAD-0.99.14-kurulum.exe",
+  "boyut": 100982359,
+  "sha256": "70188A3809097592635784CF655EA125991C3366F794C95310FEF6AFFA5AC28B",
+  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.14/ProCAD-0.99.14-kurulum.exe",
   "notlar": [
-    "Büyük çizimlerde (Netcad NCZ halihazır, binlerce nokta ve yazı) plan akıcı: kaydırırken ekran yeniden çizilmez, hazır görüntü kayar.",
-    "Uzaktan bakınca aynı piksele düşen köşe ve nokta işaretleri bir kez çizilir; yeniden çizim daha kısa, görüntü aynı."
+    "Netcad NCZ renkleri düzeltildi: katman renklerinde kırmızı ile mavi yer değiştirmişti; artık Netcad'de nasıl görünüyorsa öyle.",
+    "NCZ, Netcad'de en son kaydedildiği görünümde açılır (güzergâh, menfez gibi ayrıntılar ilk bakışta görünür; Limit Bul bütün çizimi gösterir).",
+    "Açık bir dosyanın yanında başka dosya açınca ya da sekmeler arasında geçince ekran yanıp sönmez."
   ],
-  "imza": "mGNdW2bWdF3YlCFklvL1tvjWqDPAba+L+qgA69e4HN0MN8h8UoMJ3Sa3WFng/AehaYRFpxsQJIgOBPQ07+7grg=="
+  "imza": "fi2DiJ3rqhMd94vmNjtefemxrWtUMdcEsHPiRjq3y0Hf+dUItsf89ScfMgYv+HtyP9+IghKaXSLHmFJEQ5YJkw=="
 }
