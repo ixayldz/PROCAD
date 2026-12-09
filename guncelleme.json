@@ -1,17 +1,17 @@
 {
-  "surum": "0.99.11",
+  "surum": "0.99.12",
   "tarih": "2026-12-09",
-  "ad": "ProCAD-0.99.11-kurulum.exe",
-  "boyut": 100883896,
-  "sha256": "6F1AB5B27A2754B7C944F37542B94EE7E9270F80D36C8393AE1505CBCFFC2748",
-  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.11/ProCAD-0.99.11-kurulum.exe",
+  "ad": "ProCAD-0.99.12-kurulum.exe",
+  "boyut": 100985783,
+  "sha256": "FA4B7F7E8C318E9D45790B42E20F62DFD91E063B21CEA3AEA57D9CB59A3162D4",
+  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.12/ProCAD-0.99.12-kurulum.exe",
   "notlar": [
-    "Giriş sekmesi Netcad 8.5 düzeninde: her araç altında ▾ menüsü; 2 Daireye Teğet Doğru, Çoklu Doğru Parçası Çıkar, Elips: Serbest, Biçim Boya, Pencere Küçült eklendi.",
-    "Sağ tık çizgi ve alan çizimini hemen bitiriyor; yakalama modları Netcad gibi başta kapalı.",
-    "NCN / NCZ açılınca yalnız noktalar geliyor; alan çevirip üçgenle, çevrilen alan çizgisi kalmıyor, kenarda bozuk üçgen kalmıyor.",
-    "Kazı / kaydırma kodlu noktalar (tmlkaydrma, 50cmkaxi gibi) zemin sayılıp modele giriyor.",
-    "Farklı Kaydet güvenli: proje önce geçici dosyaya yazılıyor; kübajda eksik kesit aralığı uyarısı.",
-    "Koordinat dönüşümü, aplikasyon karşılaştırması ve DWG yay çıktısında hatalar giderildi."
+    "Siyaha uzat Netcad gibi: siyah yetmezse son eğimiyle uzatılır, proje çizgisi ona bağlanır.",
+    "Netcad NCZ üçgen modeli düzenlenebilir: üçgen seç (Alt+tık), sil, kenar çevir, köşe kotu düzelt, nokta ekle / sil, alanı yeniden üçgenle.",
+    "NCN / TXT noktaları NOKTA katmanında nokta nesnesi: seçilir, sorgulanır, katmanı değişir, kopyalanır; Üçgenle çizimdeki noktaları kullanır.",
+    "Alan Sor ayrı çizgilerin çevrelediği alanı da bulur; neredeyse kapalı çizgiler kapalı sayılır.",
+    "Güzergâh / Kesit → Çizgiden eksen: var olan çizgi seçilip güzergâh yapılır (Eksen çiz'de S tuşu).",
+    "Pencere Büyüt iki tıkla çalışır; yapıştırılan nesne ekranda yoksa ekran ona gider; kullanılmayan şerit sekmeleri sağ tıkla gizlenir."
   ],
-  "imza": "rk2KykFEP34piB5Y1ULL9z34RvxTQcjySUfBYAPdt6c6SP0aNegeBzd/GDbFUC/QPqvzgWTYkWYLNzN0JNNysg=="
+  "imza": "aS0mqkw5eSA0LyyAZhjo1saDd344CxKRxe8jrhv5FCufkpG+f5sqR2HnxFGLF00UK3ZzNaN6SnTPjl05nsyIHA=="
 }
