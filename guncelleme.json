@@ -1,14 +1,12 @@
 {
-  "surum": "0.99.16",
+  "surum": "0.99.17",
   "tarih": "2026-12-10",
-  "ad": "ProCAD-0.99.16-kurulum.exe",
-  "boyut": 100984618,
-  "sha256": "49A6DB56ECCB9FEA7201E7EA3333872B0F390B7AAFA79F912281E955C41EB15F",
-  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.16/ProCAD-0.99.16-kurulum.exe",
+  "ad": "ProCAD-0.99.17-kurulum.exe",
+  "boyut": 100982861,
+  "sha256": "58456F2F7AFF6CDC2814BA775989E13D9F40BCB91FBE0ED78ADC122E6076ED8B",
+  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.17/ProCAD-0.99.17-kurulum.exe",
   "notlar": [
-    "Netcad NCZ nokta kodları okunur: Görünüm → Nokta Kodları açıkken kodlar noktaların yanında görünür; NCZ'ye kaydederken korunur.",
-    "Netcad'de \"Taralı\" işaretli alanlar ProCAD'de de boyalı görünür (Görünüm → Alan Taramaları); NCZ'ye kaydederken taralı işareti yazılır.",
-    "Yeni komut: Siyah kesitler → Netcad KSE (siyah.kse). Oluşturulan siyah enkesitler tek başına KSE olarak kaydedilir; Netcad'de tip kesit ve KSP için kullanılır (ProCAD menüsü → Gönder ya da Kübaj / Çıktı → Siyah → KSE)."
+    "AutoCAD çizimlerindeki aynalı (ters ölçekli) bloklar doğru yerde açılır: içlerindeki çoklu çizgiler ve taramalar artık çizimin öbür ucuna düşmüyor (ör. kot işaretleri, menfez detayları)."
   ],
-  "imza": "ySdeTejxX421lTxSAfxeoZ+8YeuTVUlPL3sR4sME4jyfGiA4IpeyuswVcdEQQ8xwavaY6DsCU4T67bU0Kc6Nyg=="
+  "imza": "1HlAVA08kBSN56mgjjOfLSK3GjEOlovpuwWn7h/04Zerazle3OWp1C4fRYWYUb83ZnRmftQNdxdP18oW6Uwjpw=="
 }
