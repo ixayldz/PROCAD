@@ -1,14 +1,14 @@
 {
-  "surum": "0.99.14",
-  "tarih": "2026-12-09",
-  "ad": "ProCAD-0.99.14-kurulum.exe",
-  "boyut": 100982359,
-  "sha256": "70188A3809097592635784CF655EA125991C3366F794C95310FEF6AFFA5AC28B",
-  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.14/ProCAD-0.99.14-kurulum.exe",
+  "surum": "0.99.15",
+  "tarih": "2026-12-10",
+  "ad": "ProCAD-0.99.15-kurulum.exe",
+  "boyut": 100977829,
+  "sha256": "D588A0806DBE727063E5F15579A8B1927BB7580AF37FEBD6ED37C0CEE26EC90A",
+  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.15/ProCAD-0.99.15-kurulum.exe",
   "notlar": [
-    "Netcad NCZ renkleri düzeltildi: katman renklerinde kırmızı ile mavi yer değiştirmişti; artık Netcad'de nasıl görünüyorsa öyle.",
-    "NCZ, Netcad'de en son kaydedildiği görünümde açılır (güzergâh, menfez gibi ayrıntılar ilk bakışta görünür; Limit Bul bütün çizimi gösterir).",
-    "Açık bir dosyanın yanında başka dosya açınca ya da sekmeler arasında geçince ekran yanıp sönmez."
+    "Netcad NCZ yazıları Netcad'deki boyda görünür: yazı yüksekliği büyük harf boyu sayılır (Netcad, AutoCAD ve pafta çıktısıyla aynı).",
+    "NCZ yazılarının açısı okunur: güzergâh boyunca dönük km yazıları Netcad'deki gibi eğik durur.",
+    "Plan ekranındaki bütün çizim yazıları PDF ve DXF çıktısıyla aynı boyda çizilir; seçim kutuları da yeni boya göre ayarlandı."
   ],
-  "imza": "fi2DiJ3rqhMd94vmNjtefemxrWtUMdcEsHPiRjq3y0Hf+dUItsf89ScfMgYv+HtyP9+IghKaXSLHmFJEQ5YJkw=="
+  "imza": "TPE63P0dOIFtyd/bQyTjJL+s9shAtdmsoQmPKWyny2PMpSIESrKHHQP9oGQ8/SGeMq2yz7e6eUeo/ruGcvcfqQ=="
 }
