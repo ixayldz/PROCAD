@@ -1,12 +1,13 @@
 {
-  "surum": "0.99.19",
+  "surum": "0.99.20",
   "tarih": "2026-12-11",
-  "ad": "ProCAD-0.99.19-kurulum.exe",
-  "boyut": 101057602,
-  "sha256": "76B25FA65ABDC28CD07BE5A0A545771C1B1A5EB710E16DBD8BC2E537B803A084",
-  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.19/ProCAD-0.99.19-kurulum.exe",
+  "ad": "ProCAD-0.99.20-kurulum.exe",
+  "boyut": 101061519,
+  "sha256": "4594C86E5EDEDCB7C6BB6A3D03966F3DA5CD74EB7477708EE42501004DD25D51",
+  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.20/ProCAD-0.99.20-kurulum.exe",
   "notlar": [
-    "Güncelleme indirmesi yavaş ve kopuk hatlarda yarıda kalmıyor: bağlantı koparsa ya da 3 dakika veri gelmezse kaldığı yerden sürüyor (en çok 6 deneme); yarım indirme saklanıyor, program yeniden açıldığında da oradan devam ediyor."
+    "Lisans: bilgisayarın saati bir ara ileri alınıp (ör. yanlış yıl) sonra düzeltildiyse program artık kilitli kalmıyor; saat internetten doğrulanıp program açılıyor. Saati gerçekten geri alan için kilit sürüyor.",
+    "Ağırlık duvarı tahkiki: DSİ rapor yönteminin yanında daha temkinli \"sanal arka yüz\" denetimi yapılıyor; sağlanmıyorsa notlarda DİKKAT olarak gösteriliyor (ana sonuç değişmedi)."
   ],
-  "imza": "IeUKDOikYceSWiz/eKoC1Xk2EwVVF+oPHOJs/TSbjniCzKwc0wchetowdMk8/Uqzqb3mBB28ZH1+aQG9yKlwNg=="
+  "imza": "scsxoFkyaWtnNfbWgYLfYgIYuPFOkB6tKKkF+HBD12/TQpHXpE2HHO/TE3xCCGwr2v3Cq90eeAhxT31ZMQ9WRQ=="
 }
