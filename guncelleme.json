@@ -1,26 +1,12 @@
 {
-  "surum": "0.99.18",
+  "surum": "0.99.19",
   "tarih": "2026-12-11",
-  "ad": "ProCAD-0.99.18-kurulum.exe",
-  "boyut": 101051148,
-  "sha256": "5F58D7A9680E9E31480FEB95E9BDFD8A8036182B68F9E79ABD86642227784C09",
-  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.18/ProCAD-0.99.18-kurulum.exe",
+  "ad": "ProCAD-0.99.19-kurulum.exe",
+  "boyut": 101057602,
+  "sha256": "76B25FA65ABDC28CD07BE5A0A545771C1B1A5EB710E16DBD8BC2E537B803A084",
+  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.19/ProCAD-0.99.19-kurulum.exe",
   "notlar": [
-    "Genel denetim: programın bütün bölümleri tek tek incelendi, bulunan hatalar düzeltildi (aşağıda).",
-    "Kübaj: tip kesitinde düşey basamak ya da duvar olan kesitlerde (kutu kesit, ağırlık duvarı) alan artık doğru; duvarın bir yanında kot yanlış taraftan okunduğu için kazı eksik çıkıyordu (Ağular kutu kesit örneğinde kazı %8 arttı). Bolu ve Atılım kazı hacimleri değişmedi.",
-    "Kübaj: proje kesiti olmayan (kırmızı kot ya da tip kesit eksik) ve kazı sonrası ölçüsünün örtmediği aralıklara artık yarım hacim yazılmıyor; uyarıda bu km'ler gösteriliyor. Kalan kazı, ölçülmeyen yerleri de yapılmamış sayıyor.",
-    "Kübaj cetveli (Excel, PDF, Netcad tablosu) toplamları hesapla birebir aynı; Excel'de sayılar sayı hücresi; PDF'de büyük sayılar kırpılmıyor, sığmazsa küçük yazılıyor.",
-    "Tablolarda virgüllü sayı doğru okunuyor (güzergâh tablosu, kesit düzenleme, tip kesit editörü, km listesi): \"1,5\" artık 15 değil; okunamayan hücre kırmızı olup uyarı veriyor, sessizce eski değere dönmüyor.",
-    "Km yazısı yuvarlamada kaymıyor (1999.996 artık \"1+1000.00\" değil \"2+000.00\"); ekrandaki sayılar her yerde noktalı.",
-    "LandXML okuma: kurpsuz kırık noktalar, düşey kurplar ve geçiş eğrileri kaybolmuyor.",
-    "Virgül ondalıklı NCN/TXT nokta dosyaları doğru okunuyor; başlık satırı dosyayı reddettirmiyor. Excel'de açık tablo da okunuyor; \"KAZI HACMİ\" başlıklı kübaj tabloları tanınıyor.",
-    "NCZ ve DWG/DXF: kapalı çoklu çizgilerin son kenarı, blok öznitelik değerleri, ortalı ve sağa yaslı yazıların yeri, Türkçe karakterler düzeltildi.",
-    "Arazi modeli: çok parçalı modelin sınırı tek parçaya inmiyor; aynı nokta iki kez ölçülmüşse içe aktarma durmuyor; kırık hat eklenemeyince modelde delik kalmıyor; büyük modellerde karşılaştırma hızlandı.",
-    "Çizim: yay ve daireler kes, uzat, kır ve paralel komutlarında kullanılabiliyor; tutamakla değişen nesne dolgu ve kalınlığını koruyor; kapalı çoklu çizginin ilk köşesine pah ve köşe yuvarlatma yapılabiliyor.",
-    "Hidrolik: deprem durumunda toprak itkisi iki kez sayılmıyor; betonarme kanalın taban plağı duvar momentine göre donatılıyor; HEC-RAS ve taşkın alanı kanal kesitini kullanıyor; sıfır eğimli menfez kapasitesi 0 çıkmıyor.",
-    "Proje: geri almadan sonra \"kaydedilmedi\" işareti çıkıyor; güzergâh değişince siyah KSE eski KTB'ye bağlanmıyor; deneme süresi dolsa da proje kaydedilebiliyor; otomatik yedek kaydetmeyle çakışmıyor.",
-    "Görünüm: yakın yaklaşınca ortofoto sürekli yeniden çizilmiyor; boy profilde düşey kurplar çiziliyor; kesitte dolgu kazı renginde boyanmıyor; Alt+Tab sonrası takılı kalan sürükleme giderildi.",
-    "Ayarlar ve lisans dosyaları yarım yazılmıyor; güncelleme kurulmadan önce yeniden doğrulanıyor, UAC iptal edilince program kapanmıyor; asistanın yarıda kalan yanıtı sonraki soruları bozmuyor."
+    "Güncelleme indirmesi yavaş ve kopuk hatlarda yarıda kalmıyor: bağlantı koparsa ya da 3 dakika veri gelmezse kaldığı yerden sürüyor (en çok 6 deneme); yarım indirme saklanıyor, program yeniden açıldığında da oradan devam ediyor."
   ],
-  "imza": "6F73J5JCdb1ollSicuHbv0EwqIeUEIsCR+h0zAgAwX98iGVHALi3uQLrWDvAZkKyIBWIK7gNizTqXEDPfOFinA=="
+  "imza": "IeUKDOikYceSWiz/eKoC1Xk2EwVVF+oPHOJs/TSbjniCzKwc0wchetowdMk8/Uqzqb3mBB28ZH1+aQG9yKlwNg=="
 }
