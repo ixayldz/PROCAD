@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
 <link rel="stylesheet" href="assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="assets/js/config.js" defer></script>
+<script src="assets/js/config.js?v=0.99.22" defer></script>
 <script src="assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="index.html" aria-label="ProCAD ana sayfa">
       <img src="assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.8</span>
+      <span class="ver" data-surum>0.99.22</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -62,7 +62,7 @@
   <section class="hero" aria-labelledby="hero-baslik">
     <div class="container">
       <div class="hero-copy">
-        <span class="eyebrow">Sürüm <span data-surum>0.99.8</span> · Windows 10 / 11</span>
+        <span class="eyebrow">Sürüm <span data-surum>0.99.22</span> · Windows 10 / 11</span>
         <h1 id="hero-baslik">Yapım işleri, <span class="accent">siyah alımdan hakedişe</span> tek programda.</h1>
         <p class="lead">ProCAD; üçgen arazi modeli, güzergâh, boy profil, enkesit, tip kesit ve kübajı birbirine bağlı tutar. Güzergâhı değiştirdiğinizde kesitler ve kübaj kendiliğinden yenilenir. Netcad dosyalarınızı okur, Netcad'e geri yazar.</p>
         <div class="hero-cta">
@@ -75,7 +75,7 @@
             Belgeler
           </a>
         </div>
-        <p class="hero-note">Kayıt ve internet gerekmez · Deneme tam sürümdür · Yıllık ya da süresiz lisans, 2 bilgisayar</p>
+        <p class="hero-note">Kayıt gerekmez · 30 günlük tam sürüm · Yıllık ya da süresiz lisans, 2 bilgisayar</p>
       </div>
       <div class="hero-shot">
         <button type="button" data-lightbox="assets/img/ekran/plan-enkesit.webp" data-alt="ProCAD ana penceresi: solda plan görünümünde güzergâh ve kesit çizgileri, sağda seçili kesitin enkesiti" data-caption="Plan + Enkesit düzeni: planda güzergâh ve kesit çizgileri, sağda seçili kesit (km 0+880). Örnek proje verisi.">
@@ -90,8 +90,8 @@
     <div class="container">
       <div class="section-head">
         <span class="kicker">Özellikler</span>
-        <h2 id="ozellikler-baslik">Bir DSİ işinin her adımı için araç</h2>
-        <p>Ölçüden modele, güzergâhtan kübaja, kazı sonrası ölçüden hakediş kesitine kadar. Hesap düğmesi yoktur: her değişiklikte kesitler ve kübaj yenilenir, her işlem Ctrl+Z ile geri alınır.</p>
+        <h2 id="ozellikler-baslik">Arazi ölçüsünden saha teslimine</h2>
+        <p>Ölçü noktalarından arazi modeli oluşturun. Güzergâh değiştiğinde kesitler ve kübaj yeniden hesaplansın. Sahadan dönen ölçülerle projeyi karşılaştırın.</p>
       </div>
       <div class="grid grid-3">
         <article class="card feature">
@@ -169,6 +169,24 @@
           <h3>Proje tanıt</h3>
           <p>Projecinin DWG paftaları, LandXML, KTB, PLX, KSP, KSE, LIS ve KUB dosyalarını birlikte okur, kübajı kendisi hesaplar ve projecinin tablosuyla km km karşılaştırır.</p>
         </article>
+        <article class="card feature">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18V9Q6 5 11 5H18M3 18h6v4H3zM16 3h5v5h-5zM13 16h8M17 12v8"/></svg></div>
+          <h3>AutoKTB ile güzergâh</h3>
+          <p>PDF veya CAD paftasından yatay some tablosunu ve düşey profili okuyun. Bulunan değerleri kontrol edip güzergâhı KTB olarak kaydedin.</p>
+          <a href="belgeler/basvuru.html#autoktb-ile-guzergah-olusturma">AutoKTB adımları</a>
+        </article>
+        <article class="card feature">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v13H9l-6 4zM7 9h10M7 13h6"/></svg></div>
+          <h3>ProCAD Asistan</h3>
+          <p>Çizim ve proje belgelerini inceletin. Yapmak istediğiniz değişikliği yazarak tarif edin. Yapay zekâ özellikleri için model ayarı gerekir.</p>
+          <a href="belgeler/basvuru.html#yapay-zeka-asistani-asistan-sekmesi-ya-da-ctrl-bosluk">Asistan ayarları</a>
+        </article>
+        <article class="card feature">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11a8 8 0 1 1 16 0M3 11a8 8 0 0 0 8 8M11 1v5M1 11h5M13 17l3 3 6-7"/></svg></div>
+          <h3>Saha ve teslim</h3>
+          <p>Ölçülen noktaları aplikasyon hedefleriyle karşılaştırın. Revizyonda değişen hedefleri belirleyip sahaya gönderilecek NCN veya CSV dosyasını hazırlayın.</p>
+          <a href="belgeler/saha-ve-teslim.html#revizyon-ve-aplikasyon">Saha kontrolü</a>
+        </article>
       </div>
     </div>
   </section>
@@ -177,10 +195,16 @@
     <div class="container">
       <div class="section-head">
         <span class="kicker">Ekran görüntüleri</span>
-        <h2 id="galeri-baslik">Programın kendisi, süssüz</h2>
-        <p>Görüntüler programın 0.99.4 sürümünden, örnek bir dere ıslahı projesiyle alınmıştır. Büyütmek için tıklayın.</p>
+        <h2 id="galeri-baslik">ProCAD ekranları</h2>
+        <p>Yeni şerit menüyü ve önceki sürümlerde örnek bir dere ıslahı projesinden alınan görüntüleri büyütmek için tıklayın.</p>
       </div>
       <div class="gallery">
+        <figure>
+          <button type="button" data-lightbox="assets/img/ekran/serit-022.png" data-alt="ProCAD 0.99.22 Giriş sekmesindeki çizim ve düzenleme araçları" data-caption="Giriş sekmesinde çizim, sorgu ve düzenleme araçları. Dar pencerede fare tekerleğiyle şeridi kaydırabilirsiniz.">
+            <img src="assets/img/ekran/serit-022.png" width="1280" height="760" loading="lazy" alt="ProCAD 0.99.22 şerit menüsü ve dört bölmeli çalışma alanı">
+          </button>
+          <figcaption><strong>Yeni şerit menü</strong> — Kullanım ve Yardım en sağda.</figcaption>
+        </figure>
         <figure>
           <button type="button" data-lightbox="assets/img/ekran/enkesit-dolgu-bolgesi.webp" data-alt="Enkesit görünümü: siyah arazi, kazı tip kesiti, kazı sonrası çizgisi ve taranmış taş dolgu bölgesi" data-caption="Enkesit: siyah arazi, kazı tip kesiti, örnek kazı sonrası çizgisi ve duvar arkası taş dolgu bölgesi.">
             <img src="assets/img/ekran/enkesit-dolgu-bolgesi-k.webp" width="720" height="363" loading="lazy" alt="Enkesit görünümü: siyah arazi, kazı tip kesiti, kazı sonrası çizgisi ve taranmış taş dolgu bölgesi">
@@ -353,7 +377,7 @@
         <h2 id="son-cta">Kendi projenizde deneyin</h2>
         <p>30 gün boyunca bütün özellikler açık. Netcad dosyalarınızı okutun, kübajı karşılaştırın.</p>
         <div class="hero-cta" style="margin:0">
-          <a class="btn btn-primary" href="indir.html">İndir — sürüm <span data-surum>0.99.8</span></a>
+          <a class="btn btn-primary" href="indir.html">İndir — sürüm <span data-surum>0.99.22</span></a>
           <a class="btn btn-ghost" href="belgeler/senaryolar.html">Senaryo A: Netcad dosyalarından proje</a>
         </div>
       </div>

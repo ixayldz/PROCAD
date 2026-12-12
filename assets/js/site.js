@@ -34,11 +34,12 @@
   }
 
   /* ---- Sürüm ---- */
-  document.querySelectorAll("[data-surum]").forEach(function (el) { if (cfg.surum) el.textContent = cfg.surum; });
+  document.querySelectorAll("[data-surum]").forEach(function (el) { if (!el.textContent.trim() && cfg.surum) el.textContent = cfg.surum; });
 
   /* ---- İndirme bağlantıları (config.js) ---- */
   document.querySelectorAll("a[data-indir]").forEach(function (a) {
-    var url = (cfg.indirme || {})[a.getAttribute("data-indir")];
+    var url = a.getAttribute("href");
+    if (!url || url === "#") url = (cfg.indirme || {})[a.getAttribute("data-indir")];
     if (url && url !== "#") {
       a.href = url;
       a.removeAttribute("aria-disabled");

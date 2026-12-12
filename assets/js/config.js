@@ -13,13 +13,13 @@
  * İLETİŞİM: Boş bırakılan alanlar İletişim sayfasında gösterilmez.
  */
 window.PROCAD_CONFIG = {
-  surum: "0.99.10",
+  surum: "0.99.22",
 
   topluluk: { api: "https://procad-topluluk.procad-ai.workers.dev" },
 
   indirme: {
-    kurulum: "https://github.com/ixayldz/PROCAD/releases/download/v0.99.10/ProCAD-0.99.10-kurulum.exe",
-    zip: "https://github.com/ixayldz/PROCAD/releases/download/v0.99.10/ProCAD-0.99.10.zip"
+    kurulum: "https://github.com/ixayldz/PROCAD/releases/download/v0.99.22/ProCAD-0.99.22-kurulum.exe",
+    zip: "https://github.com/ixayldz/PROCAD/releases/download/v0.99.22/ProCAD-0.99.22.zip"
   },
 
   iletisim: {

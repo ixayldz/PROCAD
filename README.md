@@ -2,7 +2,7 @@
 
 ProCAD, dere ıslahı ve taşkın koruma projeleri için geliştirilmiş bir Windows masaüstü uygulamasıdır. Arazi modelini, güzergâhı, boy profili, enkesitleri ve kübajı aynı projede bir arada tutar. Güzergâh değiştiğinde ona bağlı kesitler ve hacimler güncellenir.
 
-[ProCAD 0.99.10’u indir](https://github.com/ixayldz/PROCAD/releases/download/v0.99.10/ProCAD-0.99.10-kurulum.exe) · [Web sitesi](https://procad-ai.com/) · [Kullanım rehberi](https://procad-ai.com/belgeler/) · [Sürüm notları](https://procad-ai.com/indir.html#surum-notlari) · [Soru-Cevap](https://procad-ai.com/soru-cevap.html)
+[ProCAD 0.99.22’yi indir](https://github.com/ixayldz/PROCAD/releases/download/v0.99.22/ProCAD-0.99.22-kurulum.exe) · [Web sitesi](https://procad-ai.com/) · [Kullanım rehberi](https://procad-ai.com/belgeler/) · [Sürüm notları](https://procad-ai.com/indir.html#surum-notlari) · [Soru-Cevap](https://procad-ai.com/soru-cevap.html)
 
 ![ProCAD’de güzergâh planı ve enkesit görünümü](assets/img/ekran/plan-enkesit.webp)
 
@@ -15,8 +15,8 @@ ProCAD, dere ıslahı ve taşkın koruma projeleri için geliştirilmiş bir Win
 
 ## Kurulum
 
-1. [Windows kurulum dosyasını](https://github.com/ixayldz/PROCAD/releases/download/v0.99.10/ProCAD-0.99.10-kurulum.exe) indirin.
-2. `ProCAD-0.99.8-kurulum.exe` dosyasını çalıştırın ve kurulum sihirbazını izleyin.
+1. [Windows kurulum dosyasını](https://github.com/ixayldz/PROCAD/releases/download/v0.99.22/ProCAD-0.99.22-kurulum.exe) indirin.
+2. `ProCAD-0.99.22-kurulum.exe` dosyasını çalıştırın ve kurulum sihirbazını izleyin.
 3. Başlat menüsünden ProCAD’i açın. İlk açılışta 30 günlük deneme başlar.
 
 Windows 10 (1809 veya sonrası) ya da Windows 11’in 64 bit sürümü gerekir. .NET çalışma zamanı pakete dahildir. Varsayılan kurulum için yönetici izni gerekmez.
@@ -26,10 +26,10 @@ Windows 10 (1809 veya sonrası) ya da Windows 11’in 64 bit sürümü gerekir. 
 İndirdiğiniz dosyanın SHA-256 değerini PowerShell ile hesaplayabilirsiniz.
 
 ```powershell
-Get-FileHash -LiteralPath .\ProCAD-0.99.8-kurulum.exe -Algorithm SHA256
+Get-FileHash -LiteralPath .\ProCAD-0.99.22-kurulum.exe -Algorithm SHA256
 ```
 
-`4CFB195F833E30D2ED0DD8F7946028FCF005FB10DE0198F85D769EBA8C2A8004`
+`F3A28C5D0F26BCE51D99EE28BEFEFEAD229533988DE32A394A55E9FD66F3FDDA`
 
 ## Lisans ve destek
 

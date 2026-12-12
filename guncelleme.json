@@ -1,13 +1,13 @@
 {
-  "surum": "0.99.20",
-  "tarih": "2026-12-11",
-  "ad": "ProCAD-0.99.20-kurulum.exe",
-  "boyut": 101061519,
-  "sha256": "4594C86E5EDEDCB7C6BB6A3D03966F3DA5CD74EB7477708EE42501004DD25D51",
-  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.20/ProCAD-0.99.20-kurulum.exe",
+  "surum": "0.99.22",
+  "tarih": "2026-12-12",
+  "ad": "ProCAD-0.99.22-kurulum.exe",
+  "boyut": 101224054,
+  "sha256": "F3A28C5D0F26BCE51D99EE28BEFEFEAD229533988DE32A394A55E9FD66F3FDDA",
+  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.22/ProCAD-0.99.22-kurulum.exe",
   "notlar": [
-    "Lisans: bilgisayarın saati bir ara ileri alınıp (ör. yanlış yıl) sonra düzeltildiyse program artık kilitli kalmıyor; saat internetten doğrulanıp program açılıyor. Saati gerçekten geri alan için kilit sürüyor.",
-    "Ağırlık duvarı tahkiki: DSİ rapor yönteminin yanında daha temkinli \"sanal arka yüz\" denetimi yapılıyor; sağlanmıyorsa notlarda DİKKAT olarak gösteriliyor (ana sonuç değişmedi)."
+    "Şerit menüde çizim, arazi, kesit ve saha komutları için vektör simgeler kullanıldı. Dosya menüsündeki uzun açıklamalar artık alt satıra geçiyor.",
+    "Kullanım ve Yardım en sağa taşındı. Dar pencerelerde sekme sırası korunuyor. Şeride sığmayan araçlara fare tekerleğiyle ulaşabilirsiniz."
   ],
-  "imza": "scsxoFkyaWtnNfbWgYLfYgIYuPFOkB6tKKkF+HBD12/TQpHXpE2HHO/TE3xCCGwr2v3Cq90eeAhxT31ZMQ9WRQ=="
+  "imza": "MUdRvsskWgUbP9ml2wItTJVG2I2HUeGcnxB/5LtY8TVi3t9fMIXnoviQojwg7gZ0DF/J7sqJGKSBmM3BxXtwPA=="
 }
