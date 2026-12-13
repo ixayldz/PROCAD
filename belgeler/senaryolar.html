@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.22" defer></script>
+<script src="../assets/js/config.js?v=0.99.23" defer></script>
 <script src="../assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.22</span>
+      <span class="ver" data-surum>0.99.23</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -1175,7 +1175,7 @@
 <li><strong>Dosya yükle</strong> ile NCN, TXT, CSV veya XYZ alınır. Aynı adlı noktalarda eskiyi koruma, yenisini kullanma, ortalama alma ve yalnız kotu değiştirme seçenekleri vardır. Başlıksız CSV sırası <strong>Ad, Y, X, Z, Kod</strong> şeklindedir. XYZ sırası <strong>doğu, kuzey, kot</strong> şeklindedir.</li>
 <li>Ad ve tabaka maskesi ya da kot aralığı ile süzün. Başlıklara tıklayarak sıralayın. F3 satır ekler, F2 hücre düzenler, F4 hücre düzenlemeyi açıp kapatır. Satıra çift tıklamak veya <strong>Planda göster</strong> noktaya yaklaşır.</li>
 <li><strong>Düzenle</strong> menüsü seçili satırlarda çalışır. Seçim boşsa görünen satırlar kullanılır. Yeniden adlandırma, sıralı numara, çift nokta işaretleme ve ayıklama, kolon işlemleri, tabaka değiştirme, modelden kot okuma ve yuvarlama buradadır.</li>
-<li><strong>Hesap → 2 Noktadan Dönüşüm</strong> (<code>HIZALA</code>) seçili çizim nesnelerini kaynak ve hedef nokta çiftleriyle hizalar. <strong>Nokta Editörü → Düzenle → 2 noktadan dönüşüm</strong> aynı hesabı girilen koordinatlarla tablodaki noktalara uygular. Ölçekleme isteğe bağlıdır. Kot korunur.</li>
+<li><strong>Hesap → 2 Noktadan Dönüşüm</strong> (<code>HIZALA</code>) için objeleri tek tek veya <code>W</code> ile alan içinde seçin. Sağ tıklayın, iki referansı ve ardından iki yeni yeri gösterin. Ölçek otomatiktir. İki referanstan sonra başka bir açık sekmeye geçmek hedefe kopyalar ve kaynağı korur. <strong>Nokta Editörü → Düzenle → 2 noktadan dönüşüm</strong> aynı hesabı girilen koordinatlarla tablodaki noktalara uygular. Ölçekleme isteğe bağlıdır. Kot korunur.</li>
 <li><strong>Uygula</strong> düzenlemeleri tek geri alma adımıyla işler. İlgili seçenekleri işaretlerseniz eski nokta konumuyla eşleşen çizgi köşeleri ve kotları, ayrıca ortak konumdaki üçgen kotları güncellenebilir. Bir çizgiye tek ortak kot yazılır. Birbirinden farklı köşe kotları arazi modelinin kırık hatlarında saklanabilir.</li>
 <li><strong>Dosya sakla</strong> ile NCN, CSV veya XYZ alınır. Kotu boş noktaları CSV ile saklayın. <strong>Rapor / Yazdır</strong> seçtiğiniz sütunları Excel, PDF veya CSV olarak çıkarır. Projeksiyonu tanımlı projelerde <strong>Görünüm → İkinci projeksiyon</strong> ek koordinat sütunları gösterir.</li>
 </ul>
@@ -1268,7 +1268,7 @@
 <tr>
 <td><strong>Hizala</strong></td>
 <td><code>HIZALA</code>, <code>AL</code></td>
-<td>Seç → 1. kaynak → 1. hedef → 2. kaynak → 2. hedef → ölçeklensin mi (<code>e</code> / <code>h</code>)</td>
+<td>Seç → sağ tık → 1. ve 2. referans → 1. ve 2. hedef → otomatik ölçek</td>
 </tr>
 <tr>
 <td><strong>Yön değiştir</strong></td>

@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.22" defer></script>
+<script src="../assets/js/config.js?v=0.99.23" defer></script>
 <script src="../assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.22</span>
+      <span class="ver" data-surum>0.99.23</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -111,7 +111,7 @@
 <tbody>
 <tr>
 <td>Sol tık</td>
-<td>Seç aracında çizim nesnesini seçime ekler; seçili nesneye yeniden tıklamak onu seçimden çıkarır. Boş yere tıklamak seçimi bırakır (Shift ya da Ctrl basılıysa korur). Komut sürerken nokta ya da nesne gösterir</td>
+<td>Seç aracında çizim nesnesini seçime ekler; seçili nesneye yeniden tıklamak onu seçimden çıkarır. Shift ile tıklamak yalnızca seçimden çıkarır. Boş yere tıklamak seçimi bırakır (Shift ya da Ctrl basılıysa korur). Komut sürerken nokta ya da nesne gösterir</td>
 </tr>
 <tr>
 <td>Sol sürükleme (boş yerden)</td>
@@ -145,8 +145,16 @@
 </thead>
 <tbody>
 <tr>
-<td>Enter / Boşluk</td>
-<td>Boştayken son komutu yineler; komut sürerken bitirir</td>
+<td>Enter</td>
+<td>Komut sürerken adımı bitirir. Boştayken son komutu yineler</td>
+</tr>
+<tr>
+<td>Boşluk / Tab</td>
+<td>Seçim sırasında üst üste objeleri ve iç içe alanları listeler. Liste açılmadığında Boşluk, Enter gibi davranır</td>
+</tr>
+<tr>
+<td>W / Shift+W</td>
+<td>Plan seçiminde alanla ekler veya çıkarır. İki köşeyle dikdörtgen, daha çok köşeyle çokgen oluşturur. Sağ tıkla onaylayın. Esc önceki seçimi korur</td>
 </tr>
 <tr>
 <td>Esc</td>
@@ -389,7 +397,7 @@
 <td>Hizala</td>
 <td>HIZALA, AL</td>
 <td>Giriş › Düzenleme</td>
-<td>Seç → iki kaynak ve iki hedef nokta → ölçeklensin mi (<code>e</code> / <code>h</code>)</td>
+<td>Seç → sağ tık → iki referans → iki hedef → otomatik ölçek</td>
 </tr>
 <tr>
 <td>Kopyala</td>
@@ -557,11 +565,22 @@
 <li>Katman tablosu (renk, açık, kilitli, donuk, geçerli katman) projeyle kaydedilir; her değişiklik tek geri alma adımıdır. <strong>Katman renkleri plan DXF'ine yazılır</strong> (paletteki renkler AutoCAD renk numarası, öbürleri gerçek renk).</li>
 <li>Görünüm → Görünüm Ayarları'ndaki düğme <strong>Sol Panel</strong>'dir (komut KATMANLAR, PANEL): proje gezgini ve katmanlar panelini açıp kapatır. Paneldeki onay kutuları katmanı hızla açıp kapar.</li>
 </ul>
+<p><strong>Seçim ve düzenleme</strong></p>
+<p>Detaylar → Bağlı Ölçü komutunda bir çizgi veya iki nesne seçip sağ tıkla onaylayın. Köşeleri belirtip ölçü çizgisinin konumunu gösterin. Dinamik Blok ve Yazı Alanı komutlarında tek bir geçerli nesneye tıklamak yeterlidir. Geçerli ön seçim varsa doğrudan ayarlar açılır.</p>
+<ul>
+<li>Obje Özellikleri açıkken başka bir çizgiye tıklamak paneli o çizgiye geçirir. Ctrl ile tıklayarak seçimi genişletin, Shift ile tıklayarak seçimden çıkarın.</li>
+<li>Kes komutunda silinecek parçanın içine tıklayın. Sınırla kesişim noktasına tıklarsanız seçim yenilenir. Uzat, uçta yinelenen köşeleri tek uç gibi işler.</li>
+<li>Kır komutunda uç noktayı veya kapalı çizgide aynı noktayı iki kez seçerseniz yeni bir nokta gösterin. Dairenin merkezinden kırma yönü belirlenemez.</li>
+<li>Paralel komutunda sabit mesafeyle çalışırken boşluğa tıklayarak yön gösterin. T ile noktadan geçme moduna geçebilirsiniz. S ile asıl nesneyi değiştirme seçeneğini açıp kapatabilirsiniz. Geçiş noktası sonuç üzerinde kalmıyorsa kopya oluşturulmaz.</li>
+<li>Konuma Kopyala ve Kopyala Kaydır komutlarında kaynak veya son kopyayla aynı konum seçilirse yeni bir hedef gösterin.</li>
+</ul>
 <p><strong>Kaydır alt komutları</strong> (Netcad 7 Kaydır'ın alt komutları).</p>
 <ul>
 <li><strong>HIZLIKAYDIR (HK):</strong> seçili nesneler (seçim yoksa tıkladığınız nesne) baz noktası sorulmadan imleci izler; yeni yere tıklayın (yakalama geçerli), Esc vazgeçirir. Üst üste binen yazı ve ölçü yazılarını açmak için.</li>
+<li><strong>Diğer sayfaya kopyalama</strong> için <code>KK</code> veya <code>KOPYALA</code> komutunda objeleri seçin. <code>Ctrl+Tab</code> ile hedef sayfaya geçin. <strong>Boşluk → YXZ</strong> veya <code>YXZ</code> yazıp Enter ile yer koordinatlarını ve kotları aynen koruyun. Koordinat sistemi dönüşümü uygulanmaz. Belirli bir köşeye oturtmak için kaynakta seçimi sağ tıkla onaylayıp referans noktasını seçin, ardından sayfa değiştirip hedefi tıklayın. Referans seçilmediyse ilk seçilen objenin ilk noktası kullanılır. Hedefte Esc iptal eder, yapıştırmadan sonra Ctrl+Z yalnız hedefteki eklemeyi geri alır.</li>
 <li><strong>KOPYALAKAYDIR (KK):</strong> seçin → referans noktası → her tık bir kopya bırakır ve referans son kopyanın yeri olur; <code>@semt,mesafe</code> ya da mesafe son kopyadan ölçülür (eşit aralıklı çoklu kopya). Asıl nesneler yerinde kalır; sağ tık ya da Esc bitirir. Kaydır'ın hedef adımında <code>k</code> yazarak da bu moda geçilir.</li>
-<li><strong>HIZALA (AL):</strong> seçin → 1. kaynak → 1. hedef → 2. kaynak → 2. hedef → &quot;ölçeklensin mi? <code>e</code> / <code>h</code>&quot; (varsayılan <code>h</code>, tık: hayır). 1. kaynak 1. hedefe oturur, kaynak doğrusu hedef doğrusunun doğrultusuna döner; <code>e</code> ise uzunluk da hedefe ölçeklenir (yazı yüksekliği dahil). Nesneler taşınır, kopya kalmaz.</li>
+<li><strong>Ortak plan seçimi</strong> sırasında boş bir yerden sağa sürüklemek tamamen içeride kalanları, sola sürüklemek ayrıca sınırı kesenleri seçer. Yeniden tıklama seçimi tersine çevirir. Shift ile tıklamak veya sürüklemek seçimden çıkarır. <code>W</code> ile alan seçin, <code>Shift+W</code> ile alandakileri seçimden çıkarın. Esc alan adımını bırakıp önceki seçime döner. Üst üste objelerde Tab veya Boşluk ile listeyi açın. İç içe alanlar küçükten büyüğe sıralanır. Seçimi sağ tık veya Enter ile onaylayın.</li>
+<li><strong>HIZALA (AL)</strong> ile objeleri seçip sağ tıklayın. <code>W</code> ile iki köşeden dikdörtgen veya en az üç köşeden çokgen çizin. Sağ tık, tamamen içeride kalan seçilebilir objeleri seçime ekler ve referans adımına geçirir. Önce iki referansı, ardından aynı sırada iki hedefi gösterin. Çizim otomatik döner ve ölçeklenir. Aynı sayfada objeler taşınır. İkinci referanstan sonra, ilk hedefe tıklamadan başka bir açık sekmeye geçerseniz o sayfaya kopyalanır. Hedefte başka bir komut açıksa önce bitirin. Ctrl+Z ile hedefteki işlemi geri alın.</li>
 </ul>
 <p><strong>Koordinat hesap makinesi</strong> (komut KHM; Giriş → Sorgu → Koordinat hesap). Kipsiz küçük pencere; çizim sürerken açık kalır. Üstte son nokta ve imlecin koordinatı görünür.</p>
 <ul>
@@ -887,7 +906,7 @@
 <h3 id="3b-gorunum-araclar-3d-3b-gorunum-komut-3b">3B görünüm (Araçlar → 3D → 3B görünüm, komut: 3B)<a class="anchor" href="#3b-gorunum-araclar-3d-3b-gorunum-komut-3b" aria-label="Bu başlığa bağlantı">#</a></h3>
 <p>Arazi modeli ve etkin eksenin kanalı üç boyutlu gösterilir: arazi kota göre renkli (alçak yeşil, yüksek açık), kanal proje kesitlerinden örülür (ardışık proje kesitleri arasında yüzey).</p>
 <ul>
-<li><strong>Fare:</strong> sol tuşla sürükle döndürür, sağ ya da orta tuşla sürükle kaydırır, tekerlek yakınlaştırır.</li>
+<li><strong>Fare:</strong> sol tuşla sürükle döndürür, orta tuşla sürükle kaydırır, tekerlek yakınlaştırır.</li>
 <li><strong>Düşey abartı</strong> (1–10): kotları büyütür. <strong>Arazi</strong> ve <strong>Kanal</strong> kutuları ikisini ayrı ayrı açıp kapar. Kanal açıkken kanalın planda kapladığı şeritte arazi çizilmez (kazıda arazi kanalın üstünü örtmesin).</li>
 <li><strong>Sığdır</strong> kamerayı başa alır, <strong>Üstten</strong> kuşbakışı yapar, <strong>Görüntüyü kaydet…</strong> çizim alanını PNG olarak yazar.</li>
 <li><strong>Büyük model:</strong> arazi 400 000 üçgenden fazlaysa yalnız eksenin iki yanında 400 m'lik şerit çizilir (üçgen sayısı sınıra inene kadar şerit yarıya indirilir); alt çubukta &quot;eksenin ... m çevresi; model ... üçgen&quot; yazar.</li>
@@ -1095,7 +1114,7 @@
 <td>Arazi Modeli: üçgen oluştur, model düzelt, nokta ekle, nokta sil (dışla), üçgen sil, üçgen döndür, kırık hat çiz / sil, model sınırı, delik</td>
 </tr>
 <tr>
-<td>EGRIGECIR (ESYUKSELTI), KARNE (MODELKARNESI), DENETIM (MODELDENETIMI), TARAMA (SEVTARAMASI)</td>
+<td>EGRIGECIR (ESYUKSELTI), KARNE (MODELKARNESI), DENETIM (MODELDENETIMI), TARAMA (MODELDENSEVTARA), SEVTARA (SEVTARAMASI)</td>
 <td>Eğri geçir, model karnesi, model denetimi, şev taraması</td>
 </tr>
 <tr>
@@ -1245,7 +1264,7 @@
 <ul>
 <li>Noktalar km listesindeki kesitlerden gelir: daha sık nokta için Güzergâh / Kesit → Enkesit → Kesit aralığı küçültülür ya da Km listesi'ne km eklenir.</li>
 <li><strong>Kaydet…</strong>: <strong>Netcad NCN</strong> (<code>ad Y X Z 0 &quot;kod&quot; &quot;&quot; &quot;&quot;</code>; kotu olmayan noktada Z = 0), <strong>alet / GNSS CSV</strong> (başlıksız, virgüllü, ondalık nokta: <code>ad,Y,X,Z,kod</code> ya da <code>ad,X,Y,Z,kod</code> — kumandanızın beklediği sırayı seçin), <strong>Excel</strong> (km, ofset ve tür sütunlarıyla).</li>
-<li><strong>Listeyi kopyala</strong> sekmeyle ayrılmış metin verir. <strong>Planda göster</strong> noktaları <code>APLIKASYON</code> katmanına ekler (öncekilerin yerine geçer; plan DXF'ine de yazılır, Katman yöneticisinden kapatılır).</li>
+<li><strong>Listeyi kopyala</strong> sekmeyle ayrılmış metin verir. <strong>Planda göster</strong> noktaları <code>APLIKASYON</code> katmanına ekler (plan DXF'ine de yazılır). Yalnız bu sürümün otomatik olarak işaretlediği aplikasyon noktaları yenilenir. Kullanıcı çizimleri ve kaynağı bilinmeyen eski noktalar korunur. Eski projelerde üst üste gelen noktaları kontrol edin. APLIKASYON katmanındaki noktalar siyah arazi üçgenlemesine alınmaz.</li>
 <li>Liste o anki projeden üretilir, saklanmaz: güzergâh ya da kırmızı kot değişince yeniden alın.</li>
 <li>Kumandaya atmadan önce birkaç noktayı Netcad'de ya da planda kontrol edin; Y / X sırası ve dilim kumandadaki iş dosyasıyla aynı olmalı.</li>
 </ul>
@@ -1253,8 +1272,20 @@
 <p><strong>Kübaj / Çıktı → Aplikasyon</strong> ile NCN veya CSV kaydedildiğinde sahaya verilen nokta listesi proje kaydına eklenir. Varsa <strong>Proje revizyonu</strong> alanına işte kullanılan revizyon adını girin. Program verilen geometri için ayrıca bir kimlik üretir. Kutu menfezin giriş ve çıkış akar noktalarını almak için <strong>Menfez akar noktaları</strong> seçeneğini açın. Projeyi kaydederek paketleri ve saha ölçülerini <code>.procad</code> dosyasında saklayın.</p>
 <p><strong>Aplikasyon Kontrolü</strong> (<code>APLIKASYONKONTROL</code>) penceresinden paketi seçip sahadan gelen NCN veya CSV’yi açın. İşin yatay ve kot toleranslarını metre olarak girin. Bir hedef için birden çok ölçü bulunduğunda <strong>Eşleştir</strong> ile hedefi elle belirtebilir veya <strong>Eşleştirme dışı / otomatik</strong> ile fazladan ölçüyü eşleştirmenin dışında bırakabilirsiniz. Ölçü tablosundaki satır planı ve ilgili enkesiti açar. Yeşil kabul, kırmızı tolerans dışı, mavi kare ölçülmemiş, turuncu inceleme gerektiren kayıttır. <strong>Güncel projeyle revizyon farkı</strong> sekmesi yeniden gönderilecek ve listeden çıkan noktaları, <strong>Excel / PDF</strong> düğmesi saha kontrol raporunu verir.</p>
 <p>Nokta Editörü’ndeki bir grup saha ölçüsünü kullanmak için satırları seçip <strong>Dosya → Seçili noktalarla aplikasyon kontrolü</strong> komutunu açın.</p>
+<p>Netpro → Modelden enkesit penceresinde yalnızca aralığı değiştirirseniz özgün kesit genişlikleri korunur. Sol veya sağ genişliği değiştirirseniz girilen iki genişlik tüm kesitlere uygulanır.</p>
+<h3 id="klasik-proje-ve-kontrol-araclari">Klasik proje ve kontrol araçları<a class="anchor" href="#klasik-proje-ve-kontrol-araclari" aria-label="Bu başlığa bağlantı">#</a></h3>
+<ul>
+<li><strong>Netsurf → Otomatik sınırlar</strong> (<code>OTOSINIR</code>) yakınlık mesafesine göre ayrı halkaları MODEL_SINIR katmanına çizer. Çizgileri tutamaklarla düzenleyin. Modeli güncellemek için Kapalı alanı seç komutunu kullanın. Tüm ölçü / ayarlar yeni modelin üçgen sayısını onaydan önce gösterir. Birden fazla halka çıkarsa tek bir halkanın dışındaki veriyi atmamak için yakınlıkla tek sınır oluşturma durur.</li>
+<li><strong>Netpro → Proje yöneticisi</strong> içinde Dosyalar ve bağlantılar dalını açın. Çift tıkla güzergâh okuma, KTB kaydı, modelden kesit üretimi, KSE, proje referansları ve hacim raporuna ulaşın. Yatay ve Düşey Editör'de araya eklenen satır komşu değerlerin ortalamasıyla başlar. Gerçek koordinat ve kotu girin. PB ve PS silinemez.</li>
+<li><strong>Tip kesit editörü</strong> içinde sol ve sağ yarma, dolgu kutularının yanındaki üç noktaya basın. Her kademeye yükseklik ve yatay mesafe veya şev oranı girin. Son satır yalnızca araziye uzanacak oranı taşır. Malzeme grupları düğmesiyle ofset ve göreli kot çiftlerinden yapı elemanları oluşturun. Çakışan öğelerin hacimleri ayrı toplanır.</li>
+<li><strong>Şevli kotlu plan</strong> (<code>SEVLIKOTLUPLAN</code>) proje ve siyah kesit uçlarının kot farkı en fazla 0,03 m olduğunda kotu yazar. Bu eşik çizim içindir. Uygulama kabul toleransı olarak kullanmayın. Şev uçları arasındaki bağlantılar eksik aralıklarda kesilir. <strong>Km yazı aralığı</strong> 0 ise her hesap kesitine, örneğin 20 ise ilk kesitten başlayarak 20 m arayla eksene dik bir işaret ve kilometre yazısı eklenir. Son kesit de etiketlenir. <code>PROCAD_SEV_KM</code> çizim katmanıdır. Km yazısı görünür bir yazıya denk gelirse önce eksenin diğer tarafı, sonra kesit doğrultusunda daha uzak yerler denenir. Eksen işareti yerinde kalır. Uzak etiketlerin bağlantıları <code>PROCAD_SEV_KM_BAG</code> katmanında çizilir. İşaretler yeni ölçü veya hesap kesiti oluşturmaz. Otomatik yenileme açıksa aralık proje değiştiğinde korunur.</li>
+<li><strong>Hacimler Excel</strong> altı sayfa üretir. K, birim sıkışmış dolgu için gereken yerinde kazı katsayısıdır. Brükner penceresindeki oturum değeri kullanılır ve ilk değer 1'dir. Kabarma ve dağılım zemin sınıflarından gelir. Bir aralık tamamen sınıflandırılmadıysa kabarmış hacim boş kalır. Malzeme metrajı ortalama alanlar yöntemiyle proje öğelerine göre hesaplanır. Kazı ve dolgudan ayrı gösterilir.</li>
+<li><strong>Kübaj / Çıktı → KUB karşılaştır</strong> (<code>KUBKONTROL</code>) km'yi üç ondalığa yuvarlayarak eşler. Alan farkı 0,01 m²'yi aşan, uyarılı, eksik veya mükerrer satırları gösterir. Eşleşen satıra çift tıklayarak kesite gidin. Karşılaştırma kaynakların aynı tarih ve revizyonda olduğunu garanti etmez.</li>
+<li><strong>3B</strong> penceresi açıkken plan kesitini seçerek kamerayı o kilometreye taşıyın. 3B penceresinde kilometreye gidince en yakın kesit seçilir. Otomatik uçuş sürerken kamerayı devralmak için önce uçuşu durdurun.</li>
+<li><strong>Hesap → Rasat ve Poligon</strong> içinde Excel raporu hem koordinat sonuçlarını hem de rasat karnesini içerir. Kanava yenilenirken kullanıcı çizimleri ve üretim işareti olmayan eski kayıtlar korunur.</li>
+</ul>
 <h3 id="autoktb-ile-guzergah-olusturma">AutoKTB ile güzergâh oluşturma<a class="anchor" href="#autoktb-ile-guzergah-olusturma" aria-label="Bu başlığa bağlantı">#</a></h3>
-<p><strong>AutoKTB → AutoKTB oluştur</strong> (<code>AUTOKTB</code>) penceresinde yatay some tablosunu ve düşey boy profili ayrı ayrı seçin. Birden fazla paftayı aynı seçimde açabilirsiniz. Kaynak olarak PDF, DWG, DXF, NCZ, LandXML, KTB ve başlıklı CSV kullanılabilir. Civil 3D’nin canlı nesneleri için LandXML, çizilmiş tablolar için patlatılmış pafta kullanın.</p>
+<p><strong>Netpro → Proje → AutoKTB oluştur (klasik sekmeler kapalıysa Güzergâh / Kesit)</strong> (<code>AUTOKTB</code>) penceresinde yatay some tablosunu ve düşey boy profili ayrı ayrı seçin. Birden fazla paftayı aynı seçimde açabilirsiniz. Kaynak olarak PDF, DWG, DXF, NCZ, LandXML, KTB ve başlıklı CSV kullanılabilir. Civil 3D’nin canlı nesneleri için LandXML, çizilmiş tablolar için patlatılmış pafta kullanın.</p>
 <ul>
 <li><strong>Yatay some tablosu</strong> nokta adını, Y doğu, X kuzey, R ve varsa kaynak TO/TF bilgilerini gösterir. Eksik PB/PS için plan geometrisi veya uç kurbun teğet bilgileri kullanılabilir. Belirsiz yönü seçebilir veya uç koordinatını ekleyebilirsiniz.</li>
 <li><strong>Düşey km ve kot</strong> paftadaki kırmızı kotlardan, doğrulanabilen boy profil çizgisinden veya düşey geometri bandından bulunur. Ölçek ve kot işaretleri otomatik eşleşmediyse <strong>Boy profil çizgisini kalibre et</strong> ile çizgiyi ve iki km ile iki kot referansını seçin.</li>
@@ -1352,7 +1383,8 @@
 </ul>
 <p>Her kod kendi katmanında ve renginde çizilir. Sol panelin Katmanlar sekmesinde &quot;Çizim katmanları&quot; altında ayrı ayrı açılıp kapanır.</p>
 <p>Şev dibi varsa <strong>dere akarı</strong> (şev diplerinin arasında modelin en alçak yolu) çizilir. Güzergâh seçilmediyse geçici eksen olur.</p>
-<p><strong>Üçgen oluştur… (Arazi Modeli → Üçgen Oluştur), Netcad'deki gibi:</strong></p>
+<p>Netsurf → Üçgen oluştur ile alanı çevirin ve Enter ile kapatın. Mevcut bir çizgi için Kapalı alanı seç komutunu kullanın. Sınırı koru başlangıçta açıktır ve ön seçimi kullanır. Bu seçeneği kapatırsanız çizgiyi tekrar seçmeniz gerekir. Başarılı üçgenlemede çizgi kaldırılır. Çalışma sırasında çizim değişirse program eski veriden hesaplanan modeli uygulamaz.</p>
+<p><strong>Netsurf → Tüm ölçü / ayarlar</strong></p>
 <ul>
 <li>Önce analiz: kullanılan nokta sayısı, Z aralığı, modeldeki en kısa / en uzun / ortalama / ortanca kenar.</li>
 <li><strong>En uzun üçgen kenarı:</strong> bundan uzun kenarlı üçgenler atılır (Netcad BOZUK_UCGEN).</li>
@@ -1556,7 +1588,8 @@
 <li><strong>Bilgi:</strong> dikiş istatistiği ve kaba yüzeyin ölçü alanındaki doğruluğu (yüzey karşılaştırması). Bir uygulama projesinde 1/1000 eğrilerinden kurulan yüzey ölçüyle karesel 0.48 m tutar; ölçü kutusunun dışında karesel 0.42 m.</li>
 <li>Proje dosyasında saklanır (noktalar ve eğriler); birleşik yüzey açılışta ve ölçü değişince yeniden kurulur. Ctrl+Z ile geri alınır.</li>
 </ul>
-<p><strong>Şev taraması (Arazi Modeli → Analiz → Şev taraması):</strong> Netcad'de elle yapılan tarama, şev başı ve şev dibi hatlarından kendiliğinden.</p>
+<p><strong>Şev taraması</strong> (<code>SEVTARA</code>) için metre cinsinden tarama aralığı girin. Şev başında en az iki nokta seçin. Sağ tıklayıp şev altında en az iki nokta seçin. Tekrar sağ tıklayın. Tarama seçilen aralıkla <code>SEV_TARAMA_ELLE</code> katmanına çizilir.</p>
+<p><strong>Modelden şev tara</strong> (<code>TARAMA</code>) ölçüdeki şev başı ve dibi hatlarını kullanır.</p>
 <ul>
 <li>Şev başı hattı boyunca her 1 m'de (değiştirilebilir) hatta dik doğrultuda en yakın şev dibine çizgi; uzun-kısa sırayla, SEV_TARAMA katmanında. Arazi kodlarından (NCN) okununca kendiliğinden çizilir. Arazi modeli DXF'ine gider.</li>
 <li>Şev bandındaki sorunlar yerleriyle listelenir (Model denetimi'nde de):
@@ -2320,7 +2353,7 @@
 <ul>
 <li><strong>PI taşıma:</strong> Plan görünümünde bir kırık noktasını sol tuşla sürükleyin. Sürüklerken kesitler, profil ve kübaj canlı güncellenir.</li>
 <li><strong>Kırmızı kot değiştirme:</strong> Profilde bir düşey noktayı yukarı/aşağı sürükleyin. Sürüklenen nokta &quot;kotu sabit&quot; olur.</li>
-<li><strong>Sağ tık menüleri</strong> (sağ tuşla tıklayıp bırakın; sağ tuşla sürüklemek görünümü kaydırır):
+<li><strong>Sağ tık menüleri</strong> (kaydırmak için orta tuşu basılı tutun. Sağ tuş, fare hareket etse de komutu bitirir veya ayarınıza göre menü açar):
 <ul>
 <li>Planda kırık noktası üstünde: <strong>Yarıçap…</strong>, <strong>Koordinat gir…</strong>, <strong>Kırık noktasını sil</strong>. Boş yerde: <strong>En yakın teğete kırık noktası ekle</strong> (güzergâh şekli değişmez; sonra sürükleyin; yarıçap komşu kurptan alınır).</li>
 <li>Profilde düşey nokta üstünde: <strong>Km, kot, düşey kurp gir…</strong>, <strong>Kot kuralı</strong> (kotu sabit ↔ eğimi koru), <strong>Düşey noktayı sil</strong>. Boş yerde: <strong>Buraya düşey nokta ekle</strong> (tıklanan km ve kot).</li>
@@ -2329,7 +2362,7 @@
 </li>
 <li><strong>Kesit seçme:</strong> Tabloda bir satıra, plandaki bir kesit çizgisine ya da profilde bir km'ye tıklayın.</li>
 <li><strong>Geri al / yinele:</strong> Ctrl+Z / Ctrl+Y. Bir sürükleme tek adım sayılır.</li>
-<li><strong>Görünüm:</strong> Tekerlek yakınlaştırır, sağ ya da orta tuşla sürükleme kaydırır, boşta çift tık Tümü yapar (ayrıntı: &quot;Netcad gibi çalışma&quot;). Komut sürerken sağ tık işlemi bitirir; Seç aracında menü açar.</li>
+<li><strong>Görünüm:</strong> Tekerlek yakınlaştırır, orta tuşla sürükleme kaydırır, boşta çift tık Tümü yapar (ayrıntı: &quot;Netcad gibi çalışma&quot;). Komut sürerken sağ tık işlemi bitirir; Seç aracında menü açar.</li>
 </ul>
 <h2 id="altlik-goruntu-gorunum-altlik-goruntu-ekle">Altlık görüntü (Görünüm → Altlık → Görüntü Ekle)<a class="anchor" href="#altlik-goruntu-gorunum-altlik-goruntu-ekle" aria-label="Bu başlığa bağlantı">#</a></h2>
 <p>Ortofoto, uydu görüntüsü ya da taranmış pafta planda üçgen modelin altında görünür. Birden çok görüntü eklenebilir.</p>

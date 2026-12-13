@@ -474,7 +474,9 @@ tbody tr:last-child td { border-bottom: 0; }
 /* Kullanım videoları (kullanim.html; kartlar tools/belgeler-uret.cs ile videolar.json'dan) */
 .videos { display: grid; gap: 28px; }
 .video-card { display: grid; gap: 22px; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); align-items: start; scroll-margin-top: 90px; }
-.video-card video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 10px; border: 1px solid var(--line); background: #000; }
+.video-seek { cursor:pointer; color:inherit; background:transparent; border:1px solid currentColor; padding:.2em .55em; margin:.25em .25em .25em 0; border-radius:6px; font:600 .9rem monospace; }
+.video-seek:hover,.video-seek:focus-visible { background:#0c4658; color:white; }
+.video-card video { display: block; width: 100%; height: auto; aspect-ratio: 8 / 5; border-radius: 10px; border: 1px solid var(--line); background: #000; }
 .video-card h2 { font-size: 1.35rem; margin: 0 0 .3em; }
 .video-card .no { display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; margin-right: 8px; font-size: .95rem;
   background: var(--accent); color: #fff; vertical-align: 2px; }

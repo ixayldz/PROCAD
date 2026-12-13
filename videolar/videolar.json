@@ -5,20 +5,33 @@
     "aciklama": "Arazide alınan ölçü noktalarından siyah arazi modelini (üçgen model) kurmak, düzeltmek, eş yükselti eğrilerini geçirmek ve modeli denetlemek.",
     "dosya": "01-arazi-modeli.mp4",
     "kapak": "01-arazi-modeli.jpg",
-    "saniye": 115,
-    "boyut": 3475084,
+    "saniye": 111,
+    "boyut": 3307530,
     "adimlar": [
-      "ProCAD boş bir çizim sayfasıyla açılır. Arazide alınan ölçüyü yüklemek için Arazi Modeli sekmesindeki Siyah arazi düğmesine basın.",
-      "Ölçü hangi biçimdeyse onu seçin: Netcad NCZ (hazır üçgenleriyle ya da yalnız noktalarından), NCN / TXT nokta dosyası, AutoCAD halihazır DWG / DXF ya da hazır KSE kesitleri.",
-      "Örnekte NCZ'nin ölçü noktalarından ProCAD modeli kuruldu: noktalar ve kırık hatlar okunur, üçgen model saniyeler içinde hazır olur. Pencere başlığında dosyanın adı görünür.",
-      "Yakından bakış: beyaz çizgiler kırık hatlar (şev üstü, şev dibi, dere akarı), mavi yazılar nokta kotları. Kırmızı × ile işaretli noktalar modele alınmadı; Nokta sil (dışla) aracıyla tek tek alınıp çıkarılabilir.",
-      "Üçgen oluştur: en uzun ve en kısa üçgen kenarı, kot aralığı, kota duyarlı üçgenleme ve dış sınır temizliği. Tamam'a basınca model yeniden kurulur; Ctrl+Z geri alır.",
-      "Model Düzelt araçları: nokta ekle, nokta dışla, üçgen sil ya da döndür, kırık hat çiz / sil, model sınırı ve delik. Her düzeltme anında modele ve kesitlere yansır.",
-      "Örnek: Kırık hat çiz seçilince planda şev üstü ya da dere akarı boyunca noktalar tıklanır; üçgenler bu çizgiyi kesmeyecek biçimde yeniden kurulur.",
-      "Eğri geçir: eş yükselti aralığı ve ana eğri sıklığı. Aralık 0 verilirse modelin kot farkına göre seçilir.",
-      "Eş yükselti eğrileri (örnekte 0,5 m aralık) planda kendi katmanında çizilir; ana eğriler kalındır, yakınlaşınca kotları yazılır. Arazi modeli DXF'ine de yazılır.",
-      "Model karnesi: üst üste binen üçgen, kırık hat çelişkisi, sivri / çukur nokta, dik ve sivri üçgen sayıları; altta yapılacaklar listesi.",
-      "Araçlar → 3B görünüm: model üç boyutlu döndürülüp incelenir; renkler kota göre."
+      "Arazi Modeli sekmesinde Siyah Arazi’yi açın. İşe, arazide topladığınız ölçüleri yükleyerek başlayın.",
+      "Elinizdeki dosya türünü seçin. Hazır üçgenler varsa, noktaları yeniden üçgenlemeden de modeli açabilirsiniz.",
+      "Örneğimizde ölçü noktalarını kullandık. Modelin sınırını görmek için çizimin tamamına yaklaşın.",
+      "Şev başı ve dere yatağı boyunca uzanan beyaz çizgilere bakın. Üçgen kenarları bu kırık hatları kesmemeli.",
+      "Üçgen Oluştur penceresinde kenar uzunluklarını ölçü sıklığına göre ayarlayın. Ayrı alım bölgelerini birbirine bağlamayın.",
+      "Hatalı bir bağlantı görürseniz Model Düzelt araçlarından uygun olanı seçin. Değişen üçgenleri yakından inceleyin.",
+      "Kırık hat çizmek için ölçü noktalarını sırayla seçin. Hattı tamamlamak için sağ tıklayın.",
+      "Eğri Geçir komutunda kot aralığını ve kaç eğride bir ana eğri çizileceğini belirleyin.",
+      "Bu örnekte eğriler yarım metre aralıkla çizildi. Ani kırılmaların olduğu yerleri ölçü noktalarıyla karşılaştırın.",
+      "Model Karnesi’ni açın. Üst üste binen üçgenleri ve kırık hat çelişkilerini inceleyin.",
+      "Son olarak üç boyutlu görünümde modeli döndürün. Renk geçişleri, beklenmeyen kot sıçramalarını fark etmenizi kolaylaştırır."
+    ],
+    "zamanlar": [
+      7.6,
+      17.0,
+      27.2,
+      36.8,
+      46.6,
+      56.8,
+      66.8,
+      75.2,
+      82.2,
+      92.2,
+      100.6
     ]
   },
   {
@@ -27,16 +40,25 @@
     "aciklama": "Projeksiyonu tanımlamak, çevrimiçi uydu / harita altlığını seçmek, koordinatlı ortofoto ya da görüntü eklemek ve koordinatsız görüntüyü yerine oturtmak.",
     "dosya": "02-altlik.mp4",
     "kapak": "02-altlik.jpg",
-    "saniye": 79,
-    "boyut": 2297913,
+    "saniye": 77,
+    "boyut": 2356508,
     "adimlar": [
-      "Harita ve görüntü altlıkları Görünüm sekmesinin Altlık grubundadır: uydu altlığı, ortofoto, HBB canlı altlık, görüntü ekleme ve altlık ayarları.",
-      "Önce projeksiyon tanımlanır: datum (ITRF96 / ED50), TM 3° ya da UTM 6° ve dilim orta meridyeni. ProCAD projenin koordinatlarından dilimi önerir; bilgi proje dosyasına yazılır.",
-      "Çevrimiçi altlık sağlayıcısı seçilir: ücretsiz Sentinel-2 uydu, Google (kendi anahtarınızla), Esri, OpenStreetMap ya da kurumunuzun XYZ / WMTS / WMS sunucusu. Uydu Altlığı düğmesi altlığı açar, kapatır.",
-      "Görüntü Ekle: koordinatlı ortofoto ya da harita (GeoTIFF, JPG + JGW, ECW, JP2 …) çizimin altına oturur; sol paneldeki Referanslar'da açılıp kapatılır. Örnekte arazi modelinden üretilmiş gölgeli bir görüntü kullanıldı.",
-      "Altlığın üstünde güzergâh, kurplar ve kesit çizgileri birlikte görünür; ölçü ve çizim katmanları ayrıca açılıp kapatılabilir.",
-      "Koordinatsız görüntü (taranmış pafta, fotoğraf): Yerine Oturt ile görüntüde ve planda kontrol noktaları işaretlenir; dünya dosyası yazılır, görüntü altlığa eklenir.",
-      "Netcad ya da AutoCAD çizimleri (halihazır, kadastro, proje paftası) Araçlar → Altlık çizgileri al ile çizime, Görünüm → Referanslar ile dış referans olarak eklenir."
+      "Görünüm sekmesinde Altlık grubunu bulun. Buradan çevrimiçi harita veya yerel bir görüntü seçebilirsiniz.",
+      "Önce projenizin koordinat sistemini tanımlayın. Datum ve dilim bilgilerini ölçü dosyanızla karşılaştırın.",
+      "Çevrimiçi görüntü için sağlayıcı seçin. Bazı servislerde kendi erişim anahtarınızı girmeniz gerekir.",
+      "Koordinatlı bir ortofotonuz varsa Görüntü Ekle’yi seçin. Varsa konum dosyasını görüntüyle aynı klasörde tutun.",
+      "Eksen ve kesit çizgilerini görüntüyle karşılaştırın. Birbirinden uzak iki bilinen noktada konumu kontrol edin.",
+      "Taranmış bir pafta için Yerine Oturt’u kullanın. Görüntüdeki noktaları plandaki karşılıklarıyla aynı sırada eşleştirin.",
+      "Mevcut çizimleri de altlık olarak açabilirsiniz. Ölçüye başlamadan önce birimi ve koordinat uyumunu doğrulayın."
+    ],
+    "zamanlar": [
+      8.6,
+      18.2,
+      27.6,
+      37.4,
+      47.4,
+      57.0,
+      67.0
     ]
   },
   {
@@ -45,17 +67,27 @@
     "aciklama": "Dere eksenini planda çizmek ya da Netcad KTB / LandXML'den okumak; şöme tablosu, güzergâh tablosu, güzergâh uzmanı ve denetim.",
     "dosya": "03-guzergah.mp4",
     "kapak": "03-guzergah.jpg",
-    "saniye": 81,
-    "boyut": 2471345,
+    "saniye": 78,
+    "boyut": 2186268,
     "adimlar": [
-      "Arazi modeli ve altlık hazır. Güzergâh iki yoldan girilir: planda Eksen çiz ile kırık noktaları tıklanır ya da Netcad KTB / LandXML / proje DWG'si okunur.",
-      "Eksen çiz: ilk kırık noktası (km 0 ucu) tıklanır ya da Y,X yazılır; sonra sıradaki noktalar. Nokta yakalama ve koordinat araçları şeritte açılır, sağ tık bitirir.",
-      "Güzergâh okunduğunda eksen, kurplar, km etiketleri ve kesit çizgileri planda çizilir.",
-      "Yakından: kırık noktaları (S5, S6 …) ve her kurpun yarıçapı R, sapma açısı Δ, teğet boyu T ve kurp boyu L planda yazılıdır.",
-      "Şöme tablosu: kırık noktalarının koordinatları, yarıçap, teğet, kurp boyu, TO / TF km'leri ve aliymanlar. Excel'e de yazılır.",
-      "Güzergâh tablosu: kırık noktaları ve düşey noktalar sayısal olarak düzenlenir; değişiklik kesitlere ve kübaja anında yansır.",
-      "Güzergâh uzmanı mevcut ekseni yatağa uyum ve tahmini kazı ölçütleriyle seçeneklerle karşılaştırır; seçilen seçenek planda önizlenir, Uygula ile projeye alınır.",
-      "Güzergâh denetimi: en küçük kurp yarıçapı ve eğim sınırları km km denetlenir; sınırlar Genel Ayarlar'dan değiştirilir."
+      "Bir güzergâh dosyanız varsa içeri alın. Sıfırdan çizmek için Eksen Çiz komutunu seçin.",
+      "İlk noktayı kilometrenin başladığı uçta gösterin. Sonraki kırık noktalarını güzergâh yönünde işaretleyin.",
+      "Çizim tamamlandığında başlangıç ve bitiş kilometrelerini kontrol edin. Kesitlerin yönünü eksen belirler.",
+      "Bir kurba yaklaşın. Kırık noktasının adını ve yarıçapını proje verileriyle karşılaştırın.",
+      "Some tablosunda koordinatları, teğet uzunluklarını ve kurp giriş çıkış kilometrelerini birlikte okuyabilirsiniz.",
+      "Güzergâh tablosunda değiştireceğiniz satırı seçin. Düzenlemeden sonra komşu kurpları da kontrol edin.",
+      "Güzergâh uzmanının önerilerini incelerken araziye uyumu ve tahmini kazıyı birlikte değerlendirin.",
+      "Güzergâh denetiminde sınırı aşan satırları inceleyin. Onaydan önce ilgili kilometreye dönüp planı kontrol edin."
+    ],
+    "zamanlar": [
+      7.0,
+      15.6,
+      25.0,
+      34.4,
+      42.8,
+      51.4,
+      60.6,
+      68.6
     ]
   },
   {
@@ -64,19 +96,31 @@
     "aciklama": "Güzergâh boyunca siyah arazi kesitlerini almak: kesit aralığı ve genişliği, Görsel Enkesit ekranı, kesitler arasında gezinme, km listesi.",
     "dosya": "04-siyah-kesitler.mp4",
     "kapak": "04-siyah-kesitler.jpg",
-    "saniye": 93,
-    "boyut": 2724684,
+    "saniye": 101,
+    "boyut": 2466913,
     "adimlar": [
-      "Kesitler güzergâh boyunca kendiliğinden alınır. Aralık, genişlik ve kurp başı / sonu kesitleri Güzergâh / Kesit sekmesinden ayarlanır.",
-      "Kesit aralığı: düzenli aralık, ör. 10 m. 0 verilirse yalnız km listesindeki ve sabit km'lerde kesit alınır.",
-      "Kesit genişliği: eksenden sola ve sağa siyah kesitin genişliği (bütün kesitler).",
-      "Planda kesit çizgileri; seçili kesit mavi çizilir. Kesit plana, boy profile ya da kübaj tablosuna tıklanarak seçilir.",
-      "Görsel Enkesit: seçili kesitte siyah arazi çizgisi. Tip kesit henüz atanmadığı için kesit uyarılı (⚠). Soldaki Kesitler listesinden, kaydırıcıdan ya da PgUp / PgDn ile gezilir.",
-      "Görünüm seçenekleri: Rehber çizgileri, Kotlar, Mesafeler, Noktalar ve Eğim kesitte açılıp kapatılır.",
-      "Dosyalar sekmesi: kesitte gösterilen yüzeyler (siyah arazi, kazı sonrası, ek ölçüler) ve hangisinin hesaba girdiği.",
-      "Süzgeç sekmesi: km aralığı verilir (ör. 0+500 – 0+900); gezinme ve liste yalnız süzülen kesitlerde yapılır.",
-      "Km listesi: menfez, köprü, tip kesit değişimi gibi özel km'ler yere bağlı tutulur; güzergâh değişince arazideki yerinde kalır. Netcad LIS dosyası da okunur.",
-      "Seçili kesitin noktaları: ofset ve kot listesi. Bütün siyah kesitler Netcad KSE olarak da yazılır."
+      "Önce doğru eksenin ve siyah arazi modelinin etkin olduğunu kontrol edin.",
+      "Düzenli kesitler için aralığı metre olarak girin. Özel bir listeyle çalışıyorsanız sonuçtaki kilometreleri listeyle karşılaştırın.",
+      "Sol ve sağ genişlikleri ayrı ayrı belirleyin. Kesit, şevlerin araziye bağlandığı noktaların ötesine uzanmalı.",
+      "Planda bir kesit çizgisi seçin. Mavi çizgi, hangi kilometreyi incelediğinizi gösterir.",
+      "Görsel Enkesit’te siyah çizgi mevcut araziyi gösterir. Eksende ve iki yanda veri boşluğu olup olmadığına bakın.",
+      "Kotları ve mesafeleri açın. Sık noktalarda daha rahat okumak için diğer gösterimleri kapatabilirsiniz.",
+      "Dosyalar bölümünde hangi yüzeylerin göründüğünü kontrol edin. Benzer isimli ölçüleri karıştırmayın.",
+      "Süzgeç ile yalnızca inceleyeceğiniz kilometre aralığını gösterin. Böylece kesitlerin arasında daha hızlı gezebilirsiniz.",
+      "Düşü, menfez ve tip değişimlerinde özel kilometre listenizi kullanın. Yapının giriş ve çıkış kesitlerini tek tek doğrulayın.",
+      "Son kontrolü ofset ve kot listesinden yapın. Özellikle eksenin iki yanındaki son ölçü noktalarını inceleyin."
+    ],
+    "zamanlar": [
+      6.8,
+      13.4,
+      24.0,
+      34.0,
+      42.4,
+      52.4,
+      62.0,
+      71.0,
+      81.4,
+      91.8
     ]
   },
   {
@@ -86,16 +130,26 @@
     "dosya": "05-boy-profil.mp4",
     "kapak": "05-boy-profil.jpg",
     "saniye": 81,
-    "boyut": 2466316,
+    "boyut": 2435721,
     "adimlar": [
-      "Boy profil, kesitlerin eksendeki siyah kotlarından kendiliğinden çizilir: beyaz çizgi siyah arazi, kırmızı çizgi proje kotu (düşey); eğimler yüzde olarak yazılı.",
-      "Plan, boy profil, enkesit ve kübaj tablosu birbirine bağlıdır: profilde tıklanan km planda ve kesitte de seçilir.",
-      "Düşey noktalar: km, kot ve düşey kurp. Düşey KTB'den okunur ya da boy profilde sağ tıkla nokta eklenip sürüklenir.",
-      "Tip kesitler de girilmiş projede durum çubuğu toplam kazıyı gösterir. Şimdi km 0+396'daki düşey noktası 2 m yukarı alınacak…",
-      "… düşey noktası taşınınca kırmızı kot, bütün kesitler ve kübaj anında yeniden hesaplanır (toplam kazı azaldı); Ctrl+Z geri alır.",
-      "Düşey Güzergâh / Kesit sekmesinden düzenlenir; Düşey kırıklarında kesit seçeneği eğimin değiştiği km'lere ayrıca kesit koyar.",
-      "Düşey profil uzmanı: debi, kanal ölçüleri ve ölçütler (hız, eğim, düşü, hava payı) girilir; önerilen düşey boy profilde önizlenir, Uygula ile projeye alınır.",
-      "Boy profil paftası: Kübaj / Çıktı → Boy profil paftaları ile A3, yatay 1/1000, düşey 1/100 PDF ya da DXF / DWG olarak yazılır."
+      "Siyah profil eksendeki arazi kotlarından oluşur. Profilin başlangıç ve bitişini planla karşılaştırın.",
+      "Profil üzerinde bir kilometre seçin. Planda ve enkesitte aynı konuma geçtiğinizi kontrol edin.",
+      "Düşey noktalar tablosunda kilometre, kot ve kurp uzunluğunu inceleyin. Değerleri proje kayıtlarına göre düzenleyin.",
+      "Bir değişiklik yapmadan önce toplam kazı değerini ve seçili kesitin kırmızı kotunu not alın.",
+      "Düşey noktayı taşıdığınızda kırmızı çizgi değişir. Yeni kesitleri ve hacim farkını önceki değerlerle karşılaştırın.",
+      "Düşey kırıklarda kesit alıyorsanız yeni kilometrelerin kesit listesine girdiğini doğrulayın.",
+      "Düşey profil uzmanında debiyi ve kanal ölçülerini kontrol edin. Öneriyi uygulamadan önce eğim ve hız sınırlarını inceleyin.",
+      "Boy profil paftalarını açın. Yatay ve düşey ölçekleri ayrı ayrı kontrol ederek çıktı önizlemesine geçin."
+    ],
+    "zamanlar": [
+      8.4,
+      17.8,
+      26.6,
+      36.4,
+      43.8,
+      53.6,
+      61.0,
+      71.2
     ]
   },
   {
@@ -104,16 +158,25 @@
     "aciklama": "Tip kesiti editörde tanımlamak ya da Netcad PLX'ten okumak, km aralıklarına atamak, bütün dosyalarla tek seferde proje kurmak.",
     "dosya": "06-tip-kesit.mp4",
     "kapak": "06-tip-kesit.jpg",
-    "saniye": 75,
-    "boyut": 2229785,
+    "saniye": 72,
+    "boyut": 2155175,
     "adimlar": [
-      "Proje kazı kesiti (tip kesit) iki yoldan girilir: Tip kesit editöründe tanımlanır ya da Netcad PLX / proje DWG'sinden okunur.",
-      "Tip kesit editörü: sol ve sağ yan için eksenden başlangıç, kırmızı kota göre derinlik ve dışa doğru adımlar (yatay, düşey). Son adım araziye uzatılır; sağda önizleme.",
-      "Alttaki tabloda km aralıkları: her aralığa bir tip kesit atanır. Aralık dışında kalan kesitler varsayılan tip kesiti kullanır ve uyarı verir.",
-      "Dosyalar ProCAD menüsü → Ekle'den de okunur: güzergâh, tip kesitler (PLX), km listesi (LIS), altlık çizgileri ve görüntüler.",
-      "Hepsi bir arada: ProCAD menüsü → Proje Düzenle → Dosyalardan yeni proje. Güzergâh, siyah arazi, tip kesit ve km listesi seçilir, Projeyi kur'a basılır.",
-      "Tip kesit okununca her kesitte proje çizgisi (kırmızı) siyah arazinin üstüne oturur; kazı alanı taranır, alanlar kesitin üstünde yazılı.",
-      "Betonarme kanal gerekiyorsa Hidrolik → Kanal boyutlandır: debi, eğim ve pürüzlülükten aday kesitler, duvar ölçüleri ve stabilite; seçilen kesit Uygula ile tip kesit olur."
+      "Hazır tip kesit dosyanızı yükleyebilir veya Tip Kesit Editörü’nde yeni bir kesit tanımlayabilirsiniz.",
+      "Sol ve sağ tarafı eksenden dışarı doğru düzenleyin. Taban genişliğini ve şev oranını önizlemede kontrol edin.",
+      "Alt tablodan başlangıç ve bitiş kilometrelerini girin. Ardışık tiplerin arasında boşluk veya çakışma bırakmayın.",
+      "Hazır dosyalarla çalışıyorsanız Ekle menüsünden güzergâhı ve tip kesitleri projeye alın.",
+      "Yeni proje penceresinde güzergâh, arazi, tip kesit ve kilometre listesini aynı revizyondan seçin.",
+      "Kırmızı proje çizgisinin iki uçta da siyah araziye ulaştığını kontrol edin. Açık kalan uçlar alan hesabını etkiler.",
+      "Kanal boyutlandırma ekranında hidrolik girdileri ayrıca inceleyin. Hesaplanan kesiti uygulamadan önce projeyle karşılaştırın."
+    ],
+    "zamanlar": [
+      7.4,
+      15.4,
+      25.2,
+      35.0,
+      42.6,
+      50.8,
+      61.0
     ]
   },
   {
@@ -122,16 +185,25 @@
     "aciklama": "Siyah arazi ile tip kesitin her kesitte birlikte görülmesi: alanlar, kotlar, siyaha uzatma, uyarılı kesitler, kazı sonrası ve 3B koridor.",
     "dosya": "07-kesit-ust-uste.mp4",
     "kapak": "07-kesit-ust-uste.jpg",
-    "saniye": 70,
-    "boyut": 2115278,
+    "saniye": 71,
+    "boyut": 1982293,
     "adimlar": [
-      "Plan + Enkesit düzeni: planda seçilen kesit sağda açılır; siyah arazi (beyaz) ile proje çizgisi (kırmızı) üst üste.",
-      "Kesitte kırmızı kot, tip kesit adı, kazı ve dolgu alanları yazılıdır; kırık noktalarının kotları ve taban genişliği çizim üstünde.",
-      "Başka bir km: proje çizgisi her kesitte siyahı keser; taralı kazı alanı ortalama alanlar yöntemiyle hacme girer.",
-      "Siyaha uzat: proje çizgisi siyahı kesmeyen kesitlerde son eğimiyle siyaha uzatılır; seçili kesite ya da bütün kesitlere uygulanır. Bu projede bütün kesitler siyahı zaten kesiyor (alt satır: 0 kesit değişti).",
-      "Durum çubuğunda toplam kazı / dolgu ve uyarılı kesit sayısı; uyarılı kesitler Kesitler listesinde ⚠ ile işaretlidir.",
-      "Kazı sonrası ölçüsü eklenince aynı kesitte yapılan iş ve hakedişe giren kesit de görünür (örnekte siyahın 0,8 m altında yapay bir yüzey kullanıldı).",
-      "Araçlar → Koridor modeli: arazi, proje yüzeyi, kazı hacmi ve yapı öğeleri 3B; kamera, uçuş, OBJ ve DXF çıktısı."
+      "Plan ve enkesiti yan yana açın. Planda seçtiğiniz kesitin kilometresi sağdaki görünümle eşleşmeli.",
+      "Kırmızı kotu, etkin tip kesiti ve kazı dolgu alanlarını doğrudan kesit üzerinden okuyun.",
+      "Komşu kilometreye geçin. Taralı alanın nasıl değiştiğine ve şevlerin araziyi nerede kestiğine bakın.",
+      "Siyaha Uzat komutunu kullanmadan önce son parçanın eğimini kontrol edin. Uzatılan ucu yeniden inceleyin.",
+      "Uyarılı kesitleri tek tek açın. Eksik ölçü bulunan kesitleri tamamlamadan genel toplama güvenmeyin.",
+      "Kazı sonrası ölçüyü ekleyin. Yapılan iş ile hakedişe giren miktarı aynı kesitte karşılaştırın.",
+      "Koridor modelinde araziyi ve proje yüzeyini farklı açılardan inceleyin. Şüpheli bir bölgede tekrar enkesite dönün."
+    ],
+    "zamanlar": [
+      6.8,
+      16.2,
+      23.6,
+      32.8,
+      42.4,
+      51.4,
+      60.6
     ]
   },
   {
@@ -140,18 +212,29 @@
     "aciklama": "Kübaj tablosu, kübaj cetveli, enkesit ve boy profil paftaları, çıktı şablonları, Netcad takımı, toplu çıktı ve Brükner diyagramı.",
     "dosya": "08-kubaj-cikti.mp4",
     "kapak": "08-kubaj-cikti.jpg",
-    "saniye": 90,
-    "boyut": 2785832,
+    "saniye": 91,
+    "boyut": 2607947,
     "adimlar": [
-      "Kübaj tablosu: her kesitin kırmızı kotu, kazı / dolgu alanı, ara mesafe, hacim ve kümülatif hacim (ortalama alanlar yöntemi).",
-      "Kübaj / Çıktı sekmesi: kübaj cetveli (Excel / PDF / CSV), enkesit ve boy profil paftaları, Netcad takımı ve toplu çıktı.",
-      "Kübaj cetveli (PDF, A3): km, alanlar, ara mesafe ve hacimler; antette proje adı ve hazırlayan. Aynı cetvel Excel ve CSV olarak da yazılır.",
-      "Enkesit paftası: her kesitte siyah arazi, proje çizgisi, alanlar ve kot / mesafe bantları. PDF, DXF ya da DWG.",
-      "Şablonlar: pafta kağıdı, ölçekler, satır × sütun düzeni, antet ve kübaj cetveli sütunları kaydedilir; önizleme gerçek projeden.",
-      "Netcad'e geri dönüş: ProCAD menüsü → Gönder → Netcad takımı aynı adla KTB, LIS, KSE (siyah), KSP (proje) ve PLX yazar.",
-      "Toplu çıktı: bütün eksenlerin kübaj cetveli, enkesit ve boy profil paftaları, aplikasyon dosyası, şöme tablosu ve HEC-RAS geometrisi tek seferde bir klasöre yazılır.",
-      "Brükner (kütle) diyagramı: kümülatif kazı – dolgu km boyunca; denge noktaları ve taşıma mesafeleri. Dere ıslahında kazının çoğu depoya gider.",
-      "Güzergâh, düşey ya da tip kesit değişince kesitler ve kübaj anında yenilenir. Proje bütün dosyalarıyla tek .procad dosyasına kaydedilir."
+      "Kübaj tablosunda iki ardışık kesiti seçin. Alanlar metrekare, aralıktaki hacim ise metreküp olarak gösterilir.",
+      "Kübaj ve Çıktı bölümünden cetveli veya paftaları seçin. Önce etkin ekseni ve kilometre aralığını doğrulayın.",
+      "Cetvel önizlemesinde ilk ve son kilometreyi, ara mesafeleri ve toplamları gözden geçirin.",
+      "Enkesit paftasında siyah çizgiyi, proje çizgisini ve alan etiketlerini kontrol edin.",
+      "Şablonda kâğıt boyutunu, ölçeği ve yerleşimi ayarlayın. Antette proje ve revizyon bilgilerini doğrulayın.",
+      "Netcad teslimi için Gönder menüsünden ilgili dosya takımını seçin. Her revizyonu ayrı bir klasöre kaydedin.",
+      "Toplu çıktıda hangi eksenlerin yer aldığını kontrol edin. Üretilen dosyaları teslimden önce yeniden açın.",
+      "Brükner diyagramı boyunca biriken kazı ve dolgu farkını izleyin. Denge noktalarını güzergâh üzerinde inceleyin.",
+      "Son revizyondan sonra cetveli yeniden üretin. Uyarıları ve kaynak kesitleri kontrol ederek teslimi tamamlayın."
+    ],
+    "zamanlar": [
+      7.4,
+      18.0,
+      27.6,
+      35.4,
+      42.8,
+      52.6,
+      62.4,
+      72.0,
+      81.6
     ]
   }
 ]

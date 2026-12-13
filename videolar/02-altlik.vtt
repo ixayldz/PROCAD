@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.520
+Bir haritayı çizimin altına yerleştirirken iki ortak noktada konum kontrolü yapacağız.
+
+00:00:08.600 --> 00:00:18.120
+Görünüm sekmesinde Altlık grubunu bulun. Buradan çevrimiçi harita veya yerel bir görüntü seçebilirsiniz.
+
+00:00:18.200 --> 00:00:27.520
+Önce projenizin koordinat sistemini tanımlayın. Datum ve dilim bilgilerini ölçü dosyanızla karşılaştırın.
+
+00:00:27.600 --> 00:00:37.320
+Çevrimiçi görüntü için sağlayıcı seçin. Bazı servislerde kendi erişim anahtarınızı girmeniz gerekir.
+
+00:00:37.400 --> 00:00:47.320
+Koordinatlı bir ortofotonuz varsa Görüntü Ekle’yi seçin. Varsa konum dosyasını görüntüyle aynı klasörde tutun.
+
+00:00:47.400 --> 00:00:56.920
+Eksen ve kesit çizgilerini görüntüyle karşılaştırın. Birbirinden uzak iki bilinen noktada konumu kontrol edin.
+
+00:00:57.000 --> 00:01:06.920
+Taranmış bir pafta için Yerine Oturt’u kullanın. Görüntüdeki noktaları plandaki karşılıklarıyla aynı sırada eşleştirin.
+
+00:01:07.000 --> 00:01:16.720
+Mevcut çizimleri de altlık olarak açabilirsiniz. Ölçüye başlamadan önce birimi ve koordinat uyumunu doğrulayın.

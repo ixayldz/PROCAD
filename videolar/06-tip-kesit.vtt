@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.320
+Şimdi kanalın kazı kesitini tanımlayıp doğru kilometre aralığına atayacağız.
+
+00:00:07.400 --> 00:00:15.320
+Hazır tip kesit dosyanızı yükleyebilir veya Tip Kesit Editörü’nde yeni bir kesit tanımlayabilirsiniz.
+
+00:00:15.400 --> 00:00:25.120
+Sol ve sağ tarafı eksenden dışarı doğru düzenleyin. Taban genişliğini ve şev oranını önizlemede kontrol edin.
+
+00:00:25.200 --> 00:00:34.920
+Alt tablodan başlangıç ve bitiş kilometrelerini girin. Ardışık tiplerin arasında boşluk veya çakışma bırakmayın.
+
+00:00:35.000 --> 00:00:42.520
+Hazır dosyalarla çalışıyorsanız Ekle menüsünden güzergâhı ve tip kesitleri projeye alın.
+
+00:00:42.600 --> 00:00:50.720
+Yeni proje penceresinde güzergâh, arazi, tip kesit ve kilometre listesini aynı revizyondan seçin.
+
+00:00:50.800 --> 00:01:00.920
+Kırmızı proje çizgisinin iki uçta da siyah araziye ulaştığını kontrol edin. Açık kalan uçlar alan hesabını etkiler.
+
+00:01:01.000 --> 00:01:11.520
+Kanal boyutlandırma ekranında hidrolik girdileri ayrıca inceleyin. Hesaplanan kesiti uygulamadan önce projeyle karşılaştırın.

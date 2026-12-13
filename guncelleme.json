@@ -1,13 +1,17 @@
 {
-  "surum": "0.99.22",
-  "tarih": "2026-12-12",
-  "ad": "ProCAD-0.99.22-kurulum.exe",
-  "boyut": 101224054,
-  "sha256": "F3A28C5D0F26BCE51D99EE28BEFEFEAD229533988DE32A394A55E9FD66F3FDDA",
-  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.22/ProCAD-0.99.22-kurulum.exe",
+  "surum": "0.99.23",
+  "tarih": "2026-12-13",
+  "ad": "ProCAD-0.99.23-kurulum.exe",
+  "boyut": 101224048,
+  "sha256": "9424BCCA6F279E94B518614552125CED550E1C88C8F2F274359D34BD242DC01D",
+  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.23/ProCAD-0.99.23-kurulum.exe",
   "notlar": [
-    "Şerit menüde çizim, arazi, kesit ve saha komutları için vektör simgeler kullanıldı. Dosya menüsündeki uzun açıklamalar artık alt satıra geçiyor.",
-    "Kullanım ve Yardım en sağa taşındı. Dar pencerelerde sekme sırası korunuyor. Şeride sığmayan araçlara fare tekerleğiyle ulaşabilirsiniz."
+    "İki noktadan dönüşümde önce iki kaynak, ardından iki hedef nokta seçilir. Farklı sayfalarda çalışırken ölçek ve dönüklük bu noktalardan hesaplanır.",
+    "Kopyala Kaydır sırasında Ctrl+Tab ile sayfa değiştirip Boşluk → YXZ ile nesneleri özgün koordinatlarında yerleştirebilirsiniz.",
+    "W ile alan seçimi, Shift ile seçimden çıkarma ve komut satırı yönlendirmeleri iyileştirildi.",
+    "Şev tarama aralığını belirleyebilir, şevli kotlu planda enkesit kilometrelerini gösterebilirsiniz.",
+    "Negatif kilometrelerin okunması ve birden fazla sözcük içeren komutlar düzeltildi.",
+    "Kontrol notu — Arşivdeki bir Netcad KUB karşılaştırmasında 538 kesitin 53’ünde alan farkı görüldü. Hakediş öncesinde km listesini, kesit revizyonlarını ve hesap ayarlarını karşılaştırın."
   ],
-  "imza": "MUdRvsskWgUbP9ml2wItTJVG2I2HUeGcnxB/5LtY8TVi3t9fMIXnoviQojwg7gZ0DF/J7sqJGKSBmM3BxXtwPA=="
+  "imza": "17vvDiJtQXKx/2QS3R8ViLopFvelaPUHDFmuKQG6mf8Pub+9FidB+/mXLEQ+UKm6MQCOcRU67R1d4tHRtz4uJA=="
 }
