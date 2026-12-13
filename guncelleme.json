@@ -1,17 +1,16 @@
 {
-  "surum": "0.99.23",
+  "surum": "0.99.24",
   "tarih": "2026-12-13",
-  "ad": "ProCAD-0.99.23-kurulum.exe",
-  "boyut": 101224048,
-  "sha256": "9424BCCA6F279E94B518614552125CED550E1C88C8F2F274359D34BD242DC01D",
-  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.23/ProCAD-0.99.23-kurulum.exe",
+  "ad": "ProCAD-0.99.24-kurulum.exe",
+  "boyut": 101503499,
+  "sha256": "3C70B64A2547573FFF8B40C691265ACC7193DE8FE24E658DE5125EAA49F354BE",
+  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.24/ProCAD-0.99.24-kurulum.exe",
   "notlar": [
-    "İki noktadan dönüşümde önce iki kaynak, ardından iki hedef nokta seçilir. Farklı sayfalarda çalışırken ölçek ve dönüklük bu noktalardan hesaplanır.",
-    "Kopyala Kaydır sırasında Ctrl+Tab ile sayfa değiştirip Boşluk → YXZ ile nesneleri özgün koordinatlarında yerleştirebilirsiniz.",
-    "W ile alan seçimi, Shift ile seçimden çıkarma ve komut satırı yönlendirmeleri iyileştirildi.",
-    "Şev tarama aralığını belirleyebilir, şevli kotlu planda enkesit kilometrelerini gösterebilirsiniz.",
-    "Negatif kilometrelerin okunması ve birden fazla sözcük içeren komutlar düzeltildi.",
-    "Kontrol notu — Arşivdeki bir Netcad KUB karşılaştırmasında 538 kesitin 53’ünde alan farkı görüldü. Hakediş öncesinde km listesini, kesit revizyonlarını ve hesap ayarlarını karşılaştırın."
+    "Aynı adlı farklı PLX tip kesitleri artık ayrı seçilebiliyor. 3B modelde seçtiğiniz kilometrede tip kesiti deneyebilirsiniz.",
+    "Km listesinde yapı ve tip kesit geçişleri için özel kilometre önerileri eklendi. Planda ve paftalarda her kesitin kendi sol ve sağ genişliği kullanılıyor.",
+    "KUB kontrolü kilometre sırasını ve kazı ile dolgu farklarını ayrı gösteriyor. Excel çıktısında kesit genişlikleri ve uyarılar da yer alıyor.",
+    "KTB okuma ve büyük çizimlerde yakın görünüm performansı iyileştirildi. Deneysel NCZ plan aktarımı, yazılamayan nesneleri kaydetmeden önce bildiriyor.",
+    "Kontrol notu — Arşiv karşılaştırmasında 538 kesitin 53’ünde Netcad KUB ile 0,01 m² üzerinde alan farkı bulundu. Hakediş öncesinde kesit geometrilerini, revizyonları ve hesap ayarlarını doğrulayın."
   ],
-  "imza": "17vvDiJtQXKx/2QS3R8ViLopFvelaPUHDFmuKQG6mf8Pub+9FidB+/mXLEQ+UKm6MQCOcRU67R1d4tHRtz4uJA=="
+  "imza": "TWPDlnUrpY/0j4Gkh/LZXb1lYiXQON9Ihw3og+D/17oY+NYtqBBnEqvAS/B9LgyJ+AO5igigjbjFgcfBN7JjMw=="
 }

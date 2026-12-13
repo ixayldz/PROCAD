@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.23" defer></script>
+<script src="../assets/js/config.js?v=0.99.24" defer></script>
 <script src="../assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.23</span>
+      <span class="ver" data-surum>0.99.24</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -270,14 +270,16 @@
 <h3 id="a6-tip-kesit">A6. Tip kesit<a class="anchor" href="#a6-tip-kesit" aria-label="Bu başlığa bağlantı">#</a></h3>
 <p>Üç yoldan biri:</p>
 <p><strong>a) Dosyadan:</strong> <strong>Güzergâh / Kesit → Enkesit → Tip kesit oku (PLX / DWG)…</strong> (Netcad PLX ya da proje paftasındaki tip kesit çizimi; paftada hidrolik tablodan kanal ölçüleri, çizimden kazı çizgisi ve taramalardan beton / taş öğeleri okunur).</p>
-<p><strong>b) Elle:</strong> <strong>Güzergâh / Kesit → Enkesit → Tip kesit editörü</strong>:</p>
+<p><strong>b) Elle tanımlamak için Netpro → Tip kesit editörü</strong> komutunu açın.</p>
 <ol>
-<li><strong>Yeni</strong> ile tip kesit açın, ad verin.</li>
-<li>Sol ve sağ yan için <strong>Eksenden başlangıç</strong> (yarım taban genişliği) ve <strong>Kırmızı kota göre</strong> değerini girin.</li>
-<li><strong>Adımlar</strong> tablosuna dışa doğru yatay / düşey adımları yazın (ör. şev için 1.5 / 1). Simetrikse <strong>Sağ = sol</strong>.</li>
-<li><strong>Yarma / Dolgu şev tablosu</strong>: ör. <code>3:1:2; 1.5</code> yazarsanız 3 m'ye kadar 1/1, 2 m seki, üstü 1.5/1 demektir.</li>
-<li>Altta <strong>Km aralıkları</strong> tablosunda her tip kesitin başlangıç ve bitiş km'sini verin. Aralık dışında kalan kesit uyarı verir.</li>
-<li><strong>Uygula</strong>.</li>
+<li><strong>Yeni</strong> veya <strong>Kopyala</strong> ile bir tanım oluşturun. Adını ve gerekiyorsa eksen kodunu girin.</li>
+<li><strong>Ofset</strong> eksenden dışa başlangıç mesafesidir. <strong>Kot farkı</strong> kırmızı kota göre başlangıç yüksekliğidir. Eksenden başlayan bir tabanda ofseti sıfır bırakın.</li>
+<li>Platform adımlarını eksenden dışa doğru sıralayın. <strong>+ Ekle</strong> seçili satırın altına yeni adım getirir. Yatay ve düşey ölçüleri metre olarak girin. Düşey fark yerine <strong>Eğim %</strong> yazabilirsiniz. Örneğin 3 m yatayda %2 eğim düşey farkı 0,06 m yapar. Yatay mesafeyi sonradan değiştirirseniz düşey fark korunur ve eğim yeniden hesaplanır.</li>
+<li><strong>Simetrik</strong> açıkken sağ platform solu izler. Bağımsız çalışmak için kapatın. <strong>Sol → Sağ</strong> veya <strong>Sağ → Sol</strong> ile adımları ve şev tanımlarını bir defa kopyalayabilirsiniz.</li>
+<li>Yarma ve dolgu şevlerinin yanındaki üç noktadan kritik yükseklikleri ve sekileri girin. Tanım görünümünde mavi noktaları sürükleyebilir, sağ tıklayarak sürüklemeyi iptal edebilirsiniz.</li>
+<li><strong>Arazide dene</strong> ile özel km listenizden bir kesit seçin. Yeşil çizgi araziyi, kırmızı çizgi denenen projeyi gösterir. Oklarla komşu kesitleri inceleyin. <strong>Tüm arazi</strong> iki yandaki ölçüleri de ekrana sığdırır. Deneme kalıcı atamaları değiştirmez.</li>
+<li>Solda <strong>+ Aralık</strong> ile başlangıç ve bitişi girin. Mevcut aralığı değiştirmek için önce aralığı, sonra tip kesiti seçip <strong>Seçilene ata</strong> düğmesine basın. Km listesinde tek kesite verilen tanım, aralık atamasından önceliklidir.</li>
+<li><strong>Uygula</strong> ile projeyi yeniden hesaplatın. Projeye döndükten sonra Ctrl+Z ile bu işlemi geri alabilirsiniz.</li>
 </ol>
 <p><strong>c) Debiden boyutlandırmak:</strong> <strong>Hidrolik → Proje tasarımı → Kanal boyutlandır</strong> (debi ve eğimden DSİ standart b × H ölçüsüyle kanal, beton ağırlık duvarı ya da betonarme U kesit; hava payı, hız, Froude kontrolüyle). Sonucu <strong>Uygula</strong> ile tip kesit olarak projeye yazarsınız.</p>
 <p><strong>Kısa yol – Projeci:</strong> Elinizde yalnız arazi modeli ve debi varsa <strong>Hidrolik → Proje tasarımı → Projeci</strong> güzergâh, kanal kesiti, düşey profil, tip kesitler ve kübajı tek seferde kurar (adımları ve gerekçeleri yazar). Sonuç bir öneridir; aşağıdaki araçlarla düzeltirsiniz.</p>
@@ -886,7 +888,7 @@
 <ol>
 <li><strong>Güzergâh / Kesit → Enkesit → Tip kesit editörü</strong>.</li>
 <li>Farklı kesit gereken aralık için <strong>Yeni</strong> ile ikinci tip kesit açın (ya da kopyalayıp düzenleyin).</li>
-<li>Altta <strong>Km aralıkları</strong> tablosunda her tip kesitin başlangıç ve bitiş km'sini verin (ör. &quot;Tip 1: 0+000 – 0+400&quot;, &quot;Tip 2: 0+400 – 1+000&quot;). Aralıklar güzergâhı boşluksuz örtmelidir; boşluk &quot;tip kesit aralıkları arasında boşluk&quot; uyarısı verir.</li>
+<li>Solda <strong>Km aralıkları</strong> tablosunda her tip kesitin başlangıç ve bitiş km'sini verin (ör. &quot;Tip 1: 0+000 – 0+400&quot;, &quot;Tip 2: 0+400 – 1+000&quot;). Aralıklar güzergâhı boşluksuz örtmelidir; boşluk &quot;tip kesit aralıkları arasında boşluk&quot; uyarısı verir.</li>
 <li>Kübaj tablosunun &quot;tip kesit&quot; bilgisi ve enkesit paftasındaki tip kesit adı o km'deki tip kesiti gösterir.</li>
 </ol>
 <blockquote>
