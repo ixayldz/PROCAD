@@ -1,16 +1,22 @@
 {
-  "surum": "0.99.24",
-  "tarih": "2026-12-13",
-  "ad": "ProCAD-0.99.24-kurulum.exe",
-  "boyut": 101503499,
-  "sha256": "3C70B64A2547573FFF8B40C691265ACC7193DE8FE24E658DE5125EAA49F354BE",
-  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.24/ProCAD-0.99.24-kurulum.exe",
+  "surum": "0.99.25",
+  "tarih": "2026-12-15",
+  "ad": "ProCAD-0.99.25-kurulum.exe",
+  "boyut": 101513931,
+  "sha256": "E1A0BD966BF1EF7A76D68972D67F736CB4D32DD391AB322319A0E464540B71DD",
+  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.25/ProCAD-0.99.25-kurulum.exe",
   "notlar": [
-    "Aynı adlı farklı PLX tip kesitleri artık ayrı seçilebiliyor. 3B modelde seçtiğiniz kilometrede tip kesiti deneyebilirsiniz.",
-    "Km listesinde yapı ve tip kesit geçişleri için özel kilometre önerileri eklendi. Planda ve paftalarda her kesitin kendi sol ve sağ genişliği kullanılıyor.",
-    "KUB kontrolü kilometre sırasını ve kazı ile dolgu farklarını ayrı gösteriyor. Excel çıktısında kesit genişlikleri ve uyarılar da yer alıyor.",
-    "KTB okuma ve büyük çizimlerde yakın görünüm performansı iyileştirildi. Deneysel NCZ plan aktarımı, yazılamayan nesneleri kaydetmeden önce bildiriyor.",
-    "Kontrol notu — Arşiv karşılaştırmasında 538 kesitin 53’ünde Netcad KUB ile 0,01 m² üzerinde alan farkı bulundu. Hakediş öncesinde kesit geometrilerini, revizyonları ve hesap ayarlarını doğrulayın."
+    "Kübaj tablosu yeniden okunur: dar panelde sütunlar birkaç piksele çöküyordu; artık tam genişlikte, yatay kaydırma çubuğuyla.",
+    "Geri dönen (katlanan) proje kesitinde son nokta en dışta değilse dış şerit alandan düşmüyor.",
+    "HİZALA yine ölçek soruyor (varsayılan hayır): ölçü noktalarındaki küçük fark çizimi sessizce ölçeklemiyor.",
+    "Boşluk tuşu yine son komutu tekrarlıyor ve çoklu seçimi bitiriyor; üst üste nesne menüsü Tab ile (tek nesne seçerken Boşluk ile de) açılıyor.",
+    "SEVTARAMASI yine modelden şev taraması; elle şev taraması SEVTARA.",
+    "Saha paketi yarıda kalırsa teslim klasöründe yarım kopya bırakmıyor.",
+    "Saha tablolarında \"Km / kalem\", \"Nokta / kenar\" gibi sütunlar boş görünmüyor.",
+    "Birim fiyat iki birimle geçen kalemde (m³ ve m²) her birim için ayrı girilebiliyor.",
+    "3B görünümde düşey kırık sürükleme yanlış kırığı değiştirmiyor; düşey yoksa çökmüyor.",
+    "Kayıtta revizyon üretimi lisans denetimine bağlı; güzergâh kalkınca her kayıtta hata vermiyor.",
+    "Ctrl+O seçili nesneleri kaybetmiyor; NCN dosyasında \"No Y X H\" gibi başlık satırları yine okunuyor; boy profil paftası model boşluğunda arazi uydurmuyor."
   ],
-  "imza": "TWPDlnUrpY/0j4Gkh/LZXb1lYiXQON9Ihw3og+D/17oY+NYtqBBnEqvAS/B9LgyJ+AO5igigjbjFgcfBN7JjMw=="
+  "imza": "fYKKwaH4OimLb+9lbtgBaD/Y08YkLxA7NrtyJXNDF6NANTu1f52S7rneecj/+A+OnWL+46vBiWh8dyTTasJhoQ=="
 }
