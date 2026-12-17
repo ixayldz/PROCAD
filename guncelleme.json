@@ -1,22 +1,14 @@
 {
-  "surum": "0.99.25",
-  "tarih": "2026-12-15",
-  "ad": "ProCAD-0.99.25-kurulum.exe",
-  "boyut": 101513931,
-  "sha256": "E1A0BD966BF1EF7A76D68972D67F736CB4D32DD391AB322319A0E464540B71DD",
-  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.25/ProCAD-0.99.25-kurulum.exe",
+  "surum": "0.99.26",
+  "tarih": "2026-12-17",
+  "ad": "ProCAD-0.99.26-kurulum.exe",
+  "boyut": 101510746,
+  "sha256": "09620D3F4F2452BE316C092F8F60E586FE8D6D0A1317ADD69C4AFAAC67FBB9A8",
+  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.26/ProCAD-0.99.26-kurulum.exe",
   "notlar": [
-    "Kübaj tablosu yeniden okunur: dar panelde sütunlar birkaç piksele çöküyordu; artık tam genişlikte, yatay kaydırma çubuğuyla.",
-    "Geri dönen (katlanan) proje kesitinde son nokta en dışta değilse dış şerit alandan düşmüyor.",
-    "HİZALA yine ölçek soruyor (varsayılan hayır): ölçü noktalarındaki küçük fark çizimi sessizce ölçeklemiyor.",
-    "Boşluk tuşu yine son komutu tekrarlıyor ve çoklu seçimi bitiriyor; üst üste nesne menüsü Tab ile (tek nesne seçerken Boşluk ile de) açılıyor.",
-    "SEVTARAMASI yine modelden şev taraması; elle şev taraması SEVTARA.",
-    "Saha paketi yarıda kalırsa teslim klasöründe yarım kopya bırakmıyor.",
-    "Saha tablolarında \"Km / kalem\", \"Nokta / kenar\" gibi sütunlar boş görünmüyor.",
-    "Birim fiyat iki birimle geçen kalemde (m³ ve m²) her birim için ayrı girilebiliyor.",
-    "3B görünümde düşey kırık sürükleme yanlış kırığı değiştirmiyor; düşey yoksa çökmüyor.",
-    "Kayıtta revizyon üretimi lisans denetimine bağlı; güzergâh kalkınca her kayıtta hata vermiyor.",
-    "Ctrl+O seçili nesneleri kaybetmiyor; NCN dosyasında \"No Y X H\" gibi başlık satırları yine okunuyor; boy profil paftası model boşluğunda arazi uydurmuyor."
+    "Tip kesit editörü: \"+ Aralık\" artık seçili km'den (yoksa aralığın ortasından) böler; bütün eksene tek tip kesit atanmış projede ikinci, üçüncü tip kesit km aralığına atanabiliyor (eskiden yeni aralık sıfır boyda açılıyordu).",
+    "Planda enkesit çizgilerinin ucunda km yazıyor (yakınlaştıkça her kesit, uzakta seyrek).",
+    "Yeni \"Kübaj aralığı…\" (Güzergâh / Kesit, komut KUBAJARALIK): kesit ve kübaj yalnız seçilen km'ler arasında hesaplanıyor."
   ],
-  "imza": "fYKKwaH4OimLb+9lbtgBaD/Y08YkLxA7NrtyJXNDF6NANTu1f52S7rneecj/+A+OnWL+46vBiWh8dyTTasJhoQ=="
+  "imza": "PU+kv63APWOnK8BcbR9Kihhrv1cSEr/5h1i02oKBXaFJ9BQQ/d6lP/agDerV99vf19stIkZ5EKUUdYQUYNqSzA=="
 }
