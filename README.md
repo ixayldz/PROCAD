@@ -2,7 +2,7 @@
 
 ProCAD, harita ve yapım işleri için geliştirilmiş bir Windows masaüstü uygulamasıdır. Arazi modelini, güzergâhı, boy profili, enkesitleri ve kübajı aynı projede bir arada tutar. Güzergâh değiştiğinde ona bağlı kesitler ve hacimler güncellenir.
 
-[ProCAD 0.99.24’ü indir](https://github.com/ixayldz/PROCAD/releases/download/v0.99.24/ProCAD-0.99.24-kurulum.exe) · [Türkçe sesli eğitim](https://procad-ai.com/kullanim.html) · [Web sitesi](https://procad-ai.com/) · [Kullanım rehberi](https://procad-ai.com/belgeler/) · [Sürüm notları](https://procad-ai.com/indir.html#surum-notlari) · [Soru-Cevap](https://procad-ai.com/soru-cevap.html)
+[ProCAD indir](https://procad-ai.com/indir.html) · [Türkçe sesli eğitim](https://procad-ai.com/kullanim.html) · [Web sitesi](https://procad-ai.com/) · [Kullanım rehberi](https://procad-ai.com/belgeler/) · [Sürüm notları](https://procad-ai.com/indir.html#surum-notlari) · [Soru-Cevap](https://procad-ai.com/soru-cevap.html)
 
 ![ProCAD’de güzergâh planı ve enkesit görünümü](assets/img/ekran/plan-enkesit.webp)
 
@@ -15,21 +15,11 @@ ProCAD, harita ve yapım işleri için geliştirilmiş bir Windows masaüstü uy
 
 ## Kurulum
 
-1. [Windows kurulum dosyasını](https://github.com/ixayldz/PROCAD/releases/download/v0.99.24/ProCAD-0.99.24-kurulum.exe) indirin.
-2. `ProCAD-0.99.24-kurulum.exe` dosyasını çalıştırın ve kurulum sihirbazını izleyin.
-3. Başlat menüsünden ProCAD’i açın. İlk açılışta 30 günlük deneme başlar.
+1. [İndirme sayfasından](https://procad-ai.com/indir.html) güncel Windows kurulum dosyasını veya taşınabilir ZIP paketini seçin.
+2. İndirdiğiniz dosyanın SHA-256 değerini aynı sayfadaki değerle karşılaştırın. Bu sürüm Windows yayıncı imzası taşımıyor.
+3. Kurulum sihirbazını izleyin veya ZIP dosyasını yeni bir klasöre çıkarıp `ProCAD.App.exe` dosyasını çalıştırın.
 
-Windows 10 (1809 veya sonrası) ya da Windows 11’in 64 bit sürümü gerekir. .NET çalışma zamanı pakete dahildir. Varsayılan kurulum için yönetici izni gerekmez.
-
-### Dosyayı doğrulama
-
-İndirdiğiniz dosyanın SHA-256 değerini PowerShell ile hesaplayabilirsiniz.
-
-```powershell
-Get-FileHash -LiteralPath .\ProCAD-0.99.24-kurulum.exe -Algorithm SHA256
-```
-
-`3C70B64A2547573FFF8B40C691265ACC7193DE8FE24E658DE5125EAA49F354BE`
+Windows 10 (1809 veya sonrası) ya da Windows 11’in 64 bit sürümü gerekir. .NET çalışma zamanı pakete dahildir. İlk açılışta 30 günlük deneme başlar.
 
 ## Lisans ve destek
 

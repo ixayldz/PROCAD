@@ -1,14 +1,17 @@
 {
-  "surum": "0.99.26",
-  "tarih": "2026-12-17",
-  "ad": "ProCAD-0.99.26-kurulum.exe",
-  "boyut": 101510746,
-  "sha256": "09620D3F4F2452BE316C092F8F60E586FE8D6D0A1317ADD69C4AFAAC67FBB9A8",
-  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.26/ProCAD-0.99.26-kurulum.exe",
+  "surum": "0.99.27",
+  "tarih": "2026-12-20",
+  "ad": "ProCAD-0.99.27-kurulum.exe",
+  "boyut": 101532054,
+  "sha256": "19CB39949715C7B2EDBDF083C3963224D802E8962B139542E19998C2B8382D9C",
+  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.27/ProCAD-0.99.27-kurulum.exe",
   "notlar": [
-    "Tip kesit editörü: \"+ Aralık\" artık seçili km'den (yoksa aralığın ortasından) böler; bütün eksene tek tip kesit atanmış projede ikinci, üçüncü tip kesit km aralığına atanabiliyor (eskiden yeni aralık sıfır boyda açılıyordu).",
-    "Planda enkesit çizgilerinin ucunda km yazıyor (yakınlaştıkça her kesit, uzakta seyrek).",
-    "Yeni \"Kübaj aralığı…\" (Güzergâh / Kesit, komut KUBAJARALIK): kesit ve kübaj yalnız seçilen km'ler arasında hesaplanıyor."
+    "Kübaj aralığı artık sabit kilometre listelerinde de seçtiğiniz başlangıç ve bitişi kullanıyor. Güzergâh dışındaki aralıklar reddediliyor.",
+    "Eksik aralıklar cetvelde “Kısmi hesap” olarak işaretleniyor. Tek kesitli ve eksik hesaplara onay verilemiyor.",
+    "Saha tablosu elle düzeltilen siyah kotları gösteriyor. Günlük alımda nokta kodu değiştiğinde üçgen modeli yenileniyor ve elle yapılan seçimler korunuyor.",
+    "Enkesitler dolu bir kilometreye veya etkin aralığın dışına taşınamıyor. Dar ekranda kot, alan ve taban genişliği ayrı bir başlıkta gösteriliyor.",
+    "Revizyon ve aplikasyon kontrollerinde sayısal yuvarlamanın yol açtığı hatalı farklar giderildi.",
+    "Kurtarılan proje, yeni otomatik kayıt doğrulanana, proje kaydedilene veya değişikliklerinizden vazgeçene kadar korunuyor."
   ],
-  "imza": "XvnGLUKBXFIdN38qTRz4eK9GMb5oGhyEeRUwELIqhIMZyI+8Gp/WL+4JWMRT7CBy2Peb4lYHWhRwTHIgVH/V7A=="
+  "imza": "VphPJ5F7TyT49Tk+Evjz1bAf4gxW85ejHCnDt0FplE8Hpd8d2Cvch0Mu+17EIC9bd2tnkWEAfZlmzVweIus2IQ=="
 }

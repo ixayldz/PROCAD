@@ -6,20 +6,20 @@
  * yeniden yüklemeniz yeterlidir; HTML'e dokunmanız gerekmez.
  *
  * İNDİRME: Barındırma (ör. GitHub Releases) belli olunca "#" yerine dosyanın tam adresini yazın:
- *   kurulum: "https://github.com/KULLANICI/DEPO/releases/download/v0.99.8/ProCAD-0.99.8-kurulum.exe"
+ *   kurulum: "https://github.com/KULLANICI/DEPO/releases/download/v{surum}/{ad}"
 
  * "#" kaldığı sürece indirme düğmeleri "Bağlantı yakında" olarak pasif görünür.
  *
  * İLETİŞİM: Boş bırakılan alanlar İletişim sayfasında gösterilmez.
  */
 window.PROCAD_CONFIG = {
-  surum: "0.99.26",
+  surum: "0.99.27",
 
   topluluk: { api: "https://procad-topluluk.procad-ai.workers.dev" },
 
   indirme: {
-    kurulum: "https://github.com/ixayldz/PROCAD/releases/download/v0.99.26/ProCAD-0.99.26-kurulum.exe",
-
+    kurulum: "https://github.com/ixayldz/PROCAD/releases/download/v0.99.27/ProCAD-0.99.27-kurulum.exe",
+    zip: "https://github.com/ixayldz/PROCAD/releases/download/v0.99.27/ProCAD-0.99.27.zip",
   },
 
   iletisim: {
