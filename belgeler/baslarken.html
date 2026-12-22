@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.29" defer></script>
+<script src="../assets/js/config.js?v=0.99.30" defer></script>
 <script src="../assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.29</span>
+      <span class="ver" data-surum>0.99.30</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -413,7 +413,7 @@
 <li>Proje <strong><code>.procad</code></strong> dosyasıdır. İçinde ölçü, güzergâh, düşey, tip kesitler, çizimler, onaylı kübajlar ve ayarlar durur. Kesitler ve kübaj dosyada saklanmaz; proje açılırken yeniden hesaplanır.</li>
 <li><strong>Ctrl+S</strong> kaydeder; <strong>ProCAD menüsü → Kaydet → Farklı kaydet…</strong> (Ctrl+Shift+S) kopya açar. <strong>ProCAD menüsü → Yeni</strong> ve <strong>ProCAD menüsü → Aç</strong> için kısayol yoktur (başlık çubuğundaki hızlı erişim düğmeleri de açar); komut satırında <code>YENI</code> ve <code>AC</code> yazabilirsiniz. <code>.procad</code> dosyasına çift tıklamak da projeyi açar.</li>
 <li><strong>ProCAD menüsü</strong>nün sağındaki <strong>Son Dosyalar</strong> son projeleri listeler; başlangıç ekranında da görünürler.</li>
-<li><strong>ProCAD menüsü → Aç</strong> ProCAD projesinin yanında <strong>Netcad çizimi (NCZ)</strong>, <strong>nokta dosyası (NCN / TXT)</strong> ve <strong>AutoCAD çizimi (DWG / DXF)</strong> de açar (Netcad / AutoCAD gibi). Açık pencerede proje ya da çizim varsa dosya <strong>yeni proje penceresinde</strong> açılır, açık proje yerinde kalır; pencere boş çizim sayfasıysa dosya orada açılır. NCZ'nin üçgen modeli (yoksa noktaları) siyah arazi, çizgi / yay / yazı / sembolleri çizim olur (Netcad katman adlarıyla); DWG / DXF çizim olarak gelir. Açılan dosya kaydedilmemiş proje sayılır: saklamak için <strong>Farklı kaydet</strong> (.procad). Bir dosyayı açık projeye <strong>eklemek</strong> için <strong>ProCAD menüsü → Ekle</strong> ya da <strong>Arazi Modeli → Siyah arazi</strong> kullanılır.</li>
+<li><strong>ProCAD menüsü → Aç</strong> ProCAD projesinin yanında <strong>Netcad çizimi (NCZ)</strong>, <strong>nokta dosyası (NCN / TXT)</strong> ve <strong>AutoCAD çizimi (DWG / DXF)</strong> de açar (Netcad / AutoCAD gibi). Açık pencerede proje ya da çizim varsa dosya <strong>yeni proje penceresinde</strong> açılır, açık proje yerinde kalır; pencere boş çizim sayfasıysa dosya orada açılır. NCZ'nin üçgen modeli (yoksa noktaları) siyah arazi, çizgi / yay / yazı / sembolleri çizim olur (Netcad katman adlarıyla); DWG / DXF çizim olarak gelir: çizgi, yay, elips, spline, yazı, nokta, blok, tarama, solid, 3B yüz, ölçü ve kılavuzlar dosyadaki katmanları ve katman renkleriyle; nokta ve yatay çizgiler kotuyla. Alınamayan nesne varsa türü ve sayısı notlarda yazar. Açılan dosya kaydedilmemiş proje sayılır: saklamak için <strong>Farklı kaydet</strong> (.procad). Bir dosyayı açık projeye <strong>eklemek</strong> için <strong>ProCAD menüsü → Ekle</strong> ya da <strong>Arazi Modeli → Siyah arazi</strong> kullanılır.</li>
 <li><strong>Birden fazla proje:</strong> <strong>ProCAD menüsü → Kapat → Yeni pencerede aç…</strong> dosyayı her zaman ayrı bir proje penceresinde açar, <strong>ProCAD menüsü → Kapat → Yeni proje penceresi</strong> ayrı pencerede boş çizim başlatır; açık proje yerinde kalır. İki ya da daha çok proje açıkken şeridin altında proje şeridi çıkar: her proje bir sekme, kaydedilmemişse adının yanında *; sekmeye tıklayınca o projeye, <strong>Ctrl+Tab</strong> / <strong>Ctrl+Shift+Tab</strong> (ya da <strong>Ctrl+F6</strong>) ile sıradakine geçilir, sekmedeki <strong>×</strong> o projeyi kapatır. Açık bir dosyayı yeniden açmak isterseniz onun penceresi öne gelir. Her pencere yalnız kendi projesinin kaydedilsin mi sorusunu sorar; son pencere kapanınca program kapanır. Ayarlar bütün pencerelerde ortaktır; otomatik yedek her proje için ayrı dosyaya yazılır.</li>
 <li><strong>Otomatik yedek:</strong> kaydedilmemiş değişiklik varsa program 2 dakikada bir <code>%LOCALAPPDATA%\ProCAD\otomatik-kayit</code> klasörüne yedek yazar. Çökme ya da elektrik kesintisinden sonra açılışta &quot;kurtarılsın mı?&quot; diye sorar.</li>
 <li><strong>Hata kaydı:</strong> beklenmeyen bir hatada ayrıntı <code>%LOCALAPPDATA%\ProCAD\hata-kayitlari</code> klasörüne yazılır; program açık kalır, hiçbir yere gönderilmez.</li>

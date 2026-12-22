@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.29" defer></script>
+<script src="../assets/js/config.js?v=0.99.30" defer></script>
 <script src="../assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.29</span>
+      <span class="ver" data-surum>0.99.30</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -269,7 +269,7 @@
 </ol>
 <h3 id="a6-tip-kesit">A6. Tip kesit<a class="anchor" href="#a6-tip-kesit" aria-label="Bu başlığa bağlantı">#</a></h3>
 <p>Üç yoldan biri:</p>
-<p><strong>a) Dosyadan:</strong> <strong>Güzergâh / Kesit → Enkesit → Tip kesit oku (PLX / DWG)…</strong> (Netcad PLX ya da proje paftasındaki tip kesit çizimi; paftada hidrolik tablodan kanal ölçüleri, çizimden kazı çizgisi ve taramalardan beton / taş öğeleri okunur).</p>
+<p><strong>a) Dosyadan:</strong> <strong>Güzergâh / Kesit → Enkesit → Tip kesit oku (PLX / DWG)…</strong> (Netcad PLX ya da proje paftasındaki tip kesit çizimi; paftada hidrolik tablodan kanal ölçüleri, çizimden kazı çizgisi ve taramalardan beton / taş öğeleri okunur). PLX'in <strong>Şevler</strong> ve <strong>Duvarlar</strong> sekmesinde tanım varsa okunmaz ve uyarı çıkar: o şevi ya da duvarı tip kesitte kendiniz girin.</p>
 <p><strong>b) Elle tanımlamak için Netpro → Tip kesit editörü</strong> komutunu açın.</p>
 <ol>
 <li><strong>Yeni</strong> veya <strong>Kopyala</strong> ile bir tanım oluşturun. Adını ve gerekiyorsa eksen kodunu girin.</li>
@@ -1010,7 +1010,7 @@
 </li>
 <li><strong>Parsel koridoru:</strong> eksenin soluna ve sağına genişlik verin (varsayılan 100 + 100 m); koridorla kesişen parselleri listeler (alan, yüzde, km aralığı, yan). <strong>Koridor sınırını çiz</strong> sınırı çizime ekler; <strong>Koridor dışındakileri sil</strong> gereksiz parselleri atar; <strong>Listeyi kopyala</strong> Excel'e yapışır.</li>
 <li><strong>Kadastro → Parsel işlemleri → Kamulaştırma</strong> (komut <code>KAMULASTIRMA</code>, <code>KAMU</code>): proje izinin (sol ve sağ şev uçları arası, istenirse emniyet şeridiyle) hangi parseli ne kadar aldığını tablolar: tapu alanı, alan, <strong>alınan</strong>, <strong>kalan</strong>, %, bölünüyor mu, km aralığı, yan. Üstte iz alanı, parselsiz kısım, tam ve kısmen alınan parsel sayısı özetlenir. <strong>Sınırı çiz</strong> (KAMULASTIRMA_SINIRI katmanı), <strong>Excel…</strong>, <strong>Listeyi kopyala</strong>. Sol / sağ emniyet şeridi ve km aralığı verilip <strong>Hesapla</strong>'ya basılır.</li>
-<li><strong>Parselleri sil</strong> (Kadastro → Parsel işlemleri) projedeki parselleri kaldırır.</li>
+<li><strong>Parselleri sil</strong> (Kadastro → Parsel işlemleri) projedeki parselleri ve ada/parsel yazılarını kaldırır. Aynı katmana elle çizdikleriniz silinmez.</li>
 </ol>
 <p>Dikkat: Parsel Sorgu verisi bilgilendirme amaçlıdır. Resmî kamulaştırma planı Kadastro Müdürlüğünün onaylı verisine dayanmalıdır; mülkiyet (malik) bilgisi bu veride yoktur.</p>
 <h3 id="f5-hidrolik-kanal-boyutlandirma-su-yuzu-taskin">F5. Hidrolik: kanal boyutlandırma, su yüzü, taşkın<a class="anchor" href="#f5-hidrolik-kanal-boyutlandirma-su-yuzu-taskin" aria-label="Bu başlığa bağlantı">#</a></h3>
@@ -1312,7 +1312,7 @@
 <li><strong>Giriş → Sorgu Araçları → Koordinat Hesap</strong> (<code>KHM</code>): kipsiz küçük pencere. Üstte son nokta ve imlecin koordinatı görünür. <strong>Nokta ver</strong> bölümünde dört satır vardır: <strong>Koordinat</strong> (Y, X), <strong>Fark</strong> (ΔY, ΔX), <strong>Mesafe – semt</strong> (yatay mesafe, semt grad), <strong>Mesafe – eğim</strong> (eğik mesafe, semt, eğim %). <strong>Noktayı ver</strong> sonucu nokta bekleyen komuta yazılmış gibi verir (ör. Çizgi'nin ikinci noktası). Komut yokken &quot;1. noktayı göster / 2. noktayı göster&quot; ile iki nokta arası ΔY, ΔX, mesafe, semt ve (kot bulunabiliyorsa) eğim hesaplanır.</li>
 <li><strong>Cetvel</strong> (uzaklık ölç; Giriş → Sorgu Araçları, <code>MESAFE</code>): noktalara tıklayın; toplam uzaklık, son parçanın semti (grad), ΔY, ΔX ve arazi kot farkı ve eğim komut satırına yazılır. Sağ tık, çift tık ya da Enter bitirir.</li>
 <li><strong>Alan Sor</strong> (<code>ALAN</code>, <code>ALANSOR</code>; Netcad gibi): &quot;kapalı alanın içinde bir nokta gösterin&quot; — içine tıklanan en küçük kapalı nesne (kapalı çoklu doğru, koridor, daire; dış referanslar dahil) vurgulanır, <strong>Alan Sor / Kaydet</strong> penceresi açılır: projeksiyon, alan (m², ha, dönüm), çevre, köşe, katman. <strong>Adı</strong> ve <strong>Taralı</strong> buradan kaydedilir; <strong>Kopyala</strong> alanı panoya alır. Komut tekrarlar, Esc biter. <strong>S</strong>: nesneyi sınırından seçin (Netcad F3 Seç); <strong>Ç</strong>: köşelere tıklayarak çevirin (Netcad F2 Çevir; sonuç komut satırında). Çevreleyen alan yoksa söylenir.</li>
-<li><strong>Alan taraması</strong> (Netcad &quot;Taralı&quot;): kapalı çoklu doğru katman rengiyle, yarı saydam doldurulur. Çoklu doğru bitince açılan <strong>Çoklu Doğru / Alan Özellikleri</strong> penceresinde, kapalı bir çoklu doğrunun <strong>Obje özellikleri</strong>'nde (Ctrl+O) ya da Alan Sor'da <strong>Taralı</strong> işaretlenir. <strong>Görünüm → Tarama → Alan Taramaları</strong> bütün dolguları gösterir / gizler (ayar saklanır). DWG / DXF çizim ya da dış referans açılınca taramaları (HATCH) taralı kapalı alan olarak gelir; plan DXF / DWG çıktısında taralı alanlar katman renginde dolu (SOLID) tarama olarak yazılır. Adı olan kapalı alanın adı <strong>Alan Adları</strong> açıkken ortasında yazılır.</li>
+<li><strong>Alan taraması</strong> (Netcad &quot;Taralı&quot;): kapalı çoklu doğru katman rengiyle, yarı saydam doldurulur. Çoklu doğru bitince açılan <strong>Çoklu Doğru / Alan Özellikleri</strong> penceresinde, kapalı bir çoklu doğrunun <strong>Obje özellikleri</strong>'nde (Ctrl+O) ya da Alan Sor'da <strong>Taralı</strong> işaretlenir. <strong>Görünüm → Tarama → Alan Taramaları</strong> bütün dolguları gösterir / gizler (ayar saklanır). DWG / DXF çizim ya da dış referans açılınca taramaları (HATCH) taralı kapalı alan olarak gelir; plan DXF / DWG çıktısında taralı alanlar katman renginde dolu (SOLID) tarama olarak yazılır. <strong>Pafta</strong> (<code>PAFTA</code>) çıktısında dolu alan açık tonda basılır; çizgi ve yazılar üstünde okunur. Adı olan kapalı alanın adı <strong>Alan Adları</strong> açıkken ortasında yazılır.</li>
 <li><strong>Obje özellikleri</strong> (Ctrl+O, <code>OZELLIK</code>): tür, katman, köşe sayısı, uzunluk, alan; yazı için <strong>Açı (grad)</strong> alanı. Blok, ölçü, tablo, nitelik tanımında kendi özellik penceresi açılır (çift tık da).</li>
 </ul>
 <h3 id="i6-olcu-dimension">I6. Ölçü (dimension)<a class="anchor" href="#i6-olcu-dimension" aria-label="Bu başlığa bağlantı">#</a></h3>

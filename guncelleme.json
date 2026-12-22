@@ -1,18 +1,18 @@
 {
-  "surum": "0.99.29",
-  "tarih": "2026-12-22",
-  "ad": "ProCAD-0.99.29-kurulum.exe",
-  "boyut": 102299406,
-  "sha256": "B0E4B20446EC980B8D084F6B0AAF3C5599ECDF48EFD2C74FE35494FAFF0F8191",
-  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.29/ProCAD-0.99.29-kurulum.exe",
+  "surum": "0.99.30",
+  "tarih": "2026-12-23",
+  "ad": "ProCAD-0.99.30-kurulum.exe",
+  "boyut": 102323039,
+  "sha256": "8A319524E8BDC66FC6E983E890C8F5A6C1280923EF3CF0D023DDC7432A49A958",
+  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.30/ProCAD-0.99.30-kurulum.exe",
   "notlar": [
-    "Netsurf / Netpro sekmesine geçince art arda açılan hata kutuları düzeltildi (0.99.28'de eklenen bir düğmenin simgesi eksikti).",
-    "Düşey profil uzmanı: hesap sürerken pencere kapatılınca yarım kalan öneri projeye yazılıyor ve kübaj değişiyordu. Artık proje olduğu gibi kalıyor.",
-    "Güzergâh uzmanı: hesap sürerken kapatılınca öneri çizgisi planda kalmıyor.",
-    "Ortofoto, parsel sorgu, rehber ve canlı harita pencereleri yüklenirken kapatılınca hata vermiyor.",
-    "\"Kaldır\" düğmeleri (model sınırı, delikler, kazı sonrası, geniş alan, altlık, koridor) kaldıracak bir şey yoksa bunu yazıyor.",
-    "ProCAD projesi olmayan ya da bozuk bir dosya seçilince ne yapılacağını söyleyen Türkçe ileti çıkıyor.",
-    "Aynı hata yinelenirse tek kutu gösteriliyor."
+    "DWG / DXF açılınca nokta, çizgi ve eğrilerin kotları korunuyor. Önceki sürümde noktalar kotsuz geliyordu.",
+    "DWG / DXF'teki ölçü, elips, spline, kılavuz, solid ve 3B yüzler artık çizime geliyor; katman renkleri de dosyadaki gibi.",
+    "DWG / DXF'ten alınamayan nesne varsa türü ve sayısı açılışta yazıyor.",
+    "Parsel al ve Parselleri sil, parsel katmanına elle çizdiklerinizi artık silmiyor.",
+    "Pafta (PDF, DXF ve önizleme): dolu taranmış alanlar açık tonda basılıyor. Önceden yalnız kenar çizgisi çıkıyordu.",
+    "Alan böl, birleştir, çıkart ve kesişim: sonuç alanı adını ve tarama desenini koruyor.",
+    "Netcad PLX: Şevler ya da Duvarlar sekmesinde okunmayan tanım varsa uyarı çıkıyor."
   ],
-  "imza": "44aFZ2jTTzrht64wIf9uHD2GeLAvq0MLUs5cZAyfDKFNTOaMtynFdlntH1bwiyv4EpZD/hYaDGEIZo4pxRvYdw=="
+  "imza": "dXKuXcUpD31/N74kpcrdoeJ5kemizdS8trQ6BM5+nVZ9kfiQhGVcUgERahHkGpXsJxHHIpo2Gru4IhfoMpFVCw=="
 }
