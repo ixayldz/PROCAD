@@ -621,7 +621,7 @@
 <p>Sınırlar:</p>
 <ul>
 <li>Eksi ölçek yoktur (aynalama bloğun içeriğini ters çevirir).</li>
-<li>Açısal ölçü yoktur (hizalı, yatay, düşey).</li>
+<li>Açı ölçüsü <code>ACIOLCU</code> komutuyla ayrıca çizilir (grad); çizgiler değişince kendiliğinden güncellenmez.</li>
 <li>Pafta görüntü penceresi önizlemede sürüklenerek ya da değer yazılarak ayarlanır.</li>
 <li>Dış referans yerleştirilirken önizleme yoktur; <strong>yeniden yükleme geri alınmaz</strong> (dosyadaki değişiklik çizim düzenlemesi sayılmaz).</li>
 </ul>
@@ -1578,7 +1578,7 @@
 <li>Koridor, eksenin her parçasının iki yanındaki dikdörtgenlerle kırık noktalarındaki dolgu üçgenlerinin birleşimidir: kurpta dış yan açılmaz, iç yan iki kez sayılmaz, uçlar eksene dik kesilir. Örnek bir eksende (4.241 m, 508 örnek parsel) koridor 84,4 ha çıkar.</li>
 </ul>
 </li>
-<li><strong>Sınırlar.</strong> Mülkiyet (kamu / özel, malik) bu veride yoktur; nitelik yalnız cinsi gösterir. Parsel Sorgu verisi bilgilendirme amaçlıdır: kamulaştırma planı ve aplikasyonda Kadastro Müdürlüğünün onaylı verisi esastır. Shape (.shp) okunmaz; QGIS'te GeoJSON'a çevirin.</li>
+<li><strong>Sınırlar.</strong> Mülkiyet (kamu / özel, malik) bu veride yoktur; nitelik yalnız cinsi gösterir. Parsel Sorgu verisi bilgilendirme amaçlıdır: kamulaştırma planı ve aplikasyonda Kadastro Müdürlüğünün onaylı verisi esastır. Shape (.shp) <code>SHPOKU</code> komutuyla çizim ya da kot olarak alınır; parsel tablosu için QGIS'te GeoJSON'a çevirin.</li>
 </ul>
 <h3 id="genis-alan-yuzeyi-arazi-modeli-veri-genis-alan">Geniş alan yüzeyi (Arazi Modeli → Veri → Geniş alan ▾)<a class="anchor" href="#genis-alan-yuzeyi-arazi-modeli-veri-genis-alan" aria-label="Bu başlığa bağlantı">#</a></h3>
 <p>Ölçü alanının dışını kaba bir yüzeyle kaplar; güzergâh uzmanı, talvegden öneri ve düşey profil uzmanı ölçü bitince körleşmez. <strong>Kesit ve kübaj her zaman yalnızca ölçüden (siyah) alınır</strong>: ölçü dışındaki kesit &quot;siyah kesit yok&quot; uyarısı verir.</p>
@@ -1904,7 +1904,7 @@
 </li>
 <li><p><strong>Projeyi Asistan ile yürütme.</strong> <strong>Görevler</strong> işlem sonuçlarını ve güncellenecek teslim dosyalarını kaydeder. <strong>Parametrik bağlar</strong>, <strong>Şartname kuralları</strong>, <strong>Tasarım seçenekleri</strong>, <strong>Saha ölçüsü</strong> ve <strong>Proje referansları</strong> ayrıntıları için Rehber’de <strong>Asistanla bir işi yürütme</strong> bölümüne bakın.</p>
 </li>
-<li><p><strong>Model ayarları.</strong> Varsayılan hizmet Anthropic'tir. Kendi sunucunuz için Anthropic Messages uyumlu adres ve model adı kullanın. Gerekli anahtar Windows şifrelemesiyle saklanır. Sohbet, asistanın okuduğu belge içeriği ve kullandığı araç sonuçları paneldeki hizmete gider.</p>
+<li><p><strong>Model ayarları.</strong> Varsayılan hizmet OpenRouter üzerinden Qwen4'tür. <strong>Kendi sunucum</strong> için OpenAI uyumlu, <strong>Anthropic / uyumlu</strong> için Anthropic Messages uyumlu adres ve model adı kullanın. Gerekli anahtar Windows şifrelemesiyle saklanır. Sohbet, asistanın okuduğu belge içeriği ve kullandığı araç sonuçları paneldeki hizmete gider.</p>
 </li>
 <li><p><strong>Sesle yazdırma.</strong> <strong>Sesle</strong> düğmesi Windows dikte özelliğini (Win+H) açar. Türkçe için Windows'ta Türkçe konuşma paketi gerekir.</p>
 </li>

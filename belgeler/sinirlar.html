@@ -99,7 +99,7 @@
 <ul>
 <li><strong>NCZ yazma deneyseldir:</strong> &quot;Netcad NCZ — deneysel&quot; çıktısı Netcad'de açılarak doğrulanmalıdır. Yazılar, yaylar ve bloklar NCZ'ye yazılmaz. Yalnız <strong>Plan</strong> ve <strong>Arazi modeli</strong> çıktılarında vardır.</li>
 <li><strong>DWG yazma AutoCAD 2004 sürümüdür.</strong> Daha eski ya da daha yeni sürüm yoktur (AutoCAD 2007 sürümü yazılamaz). DXF'te AutoCAD 2000 ve 2010 vardır; Netcad AutoCAD 2018 DXF'ini açmaz.</li>
-<li><strong>Shape (.shp) okunmaz.</strong> Parseller GeoJSON ya da KML olmalıdır (QGIS'te çevrilir).</li>
+<li><strong>Shape (.shp) parsel tablosuna girmez.</strong> <code>SHPOKU</code> komutu onu çizim ya da kot olarak alır; parseller GeoJSON ya da KML olmalıdır (QGIS'te çevrilir).</li>
 <li><strong>ECW, MrSID</strong> için şimdilik bilgisayarda QGIS gerekir (JPEG 2000 ve öteki GDAL biçimleri QGIS'siz açılır). Dönük (dönme terimli) dünya dosyaları okunur; dönük GeoTIFF (ModelTransformation) okunmaz.</li>
 <li><strong>Uydu altlığı</strong> yalnız ekranda gösterilir; pafta, PDF ve DWG / DXF çıktılarına girmez. Google ve Esri karoları sunucunun izin verdiği süreden uzun saklanmaz (internetsizken görünmeyebilir). Yakınlık en çok 22 (Google), 20 (Esri), 19 (OSM). WMS yalnız EPSG:3857 istekle çalışır.</li>
 <li><strong>DXF'e ölçü gerçek <code>DIMENSION</code> olarak yazılmaz</strong> (çizgi, ok ve yazı bloğu); dış referans DXF'te bağlı xref değil düz nesne olarak yazılır; tablo çizgi ve yazı olarak yazılır.</li>
@@ -109,7 +109,7 @@
 </ul>
 <h2 id="cizim-ve-cad">Çizim ve CAD<a class="anchor" href="#cizim-ve-cad" aria-label="Bu başlığa bağlantı">#</a></h2>
 <ul>
-<li><strong>Açısal ölçü yoktur</strong> (hizalı, yatay, düşey vardır).</li>
+<li><strong>Açı ölçüsü</strong> (<code>ACIOLCU</code>) grad olarak, yay ve yazı biçiminde çizilir; çizgiler sonradan değişirse kendiliğinden güncellenmez.</li>
 <li><strong>Eksi ölçek yoktur</strong> (aynalama bloğun içeriğini ters çevirir).</li>
 <li><strong>Dış referans</strong> yerleştirilirken önizleme yoktur; <strong>yeniden yükleme geri alınmaz</strong>.</li>
 <li><strong>Önceki Pencere</strong> en çok 30 adımdır.</li>
@@ -148,7 +148,7 @@
 </ul>
 <h2 id="genel">Genel<a class="anchor" href="#genel" aria-label="Bu başlığa bağlantı">#</a></h2>
 <ul>
-<li><strong>Yapay zekâ sohbeti</strong> yapılandırılmış model sunucusuna erişim gerektirir. Kendi hizmetiniz için Anthropic Messages desteği gerekir. Eski <code>.doc</code> dosyalarını Word'de <code>.docx</code> olarak kaydedip ekleyin.</li>
+<li><strong>Yapay zekâ sohbeti</strong> yapılandırılmış model sunucusuna erişim gerektirir. Kendi hizmetiniz için OpenAI uyumlu ya da Anthropic Messages uyumlu bir adres gerekir. Eski <code>.doc</code> dosyalarını Word'de <code>.docx</code> olarak kaydedip ekleyin.</li>
 <li><strong>Raporlar öneridir.</strong> Güzergâh uzmanı, düşey profil uzmanı, Projeci ve Kanal boyutlandır sonuç üretir; uyarılı kesitler ve bant dışı km'ler listelenir, düzeltme sizindir.</li>
 <li><strong>Hakediş evrakı</strong> (metraj cetveli, yeşil defter, fiyat farkı, iş programı) ProCAD'de yoktur; ProCAD yalnız kübaj, hakediş kazısı ve kesit çıktılarını üretir.</li>
 <li>Program, gereken .NET bileşenlerini içinde taşır; ayrıca .NET kurmak gerekmez (Windows 10 / 11, 64 bit). Şerit, ProCAD menüsü ve durum çubuğu Netcad gibi açık renklidir; iletişim pencereleri koyu temalıdır. Çizim alanlarının zemini <strong>Görünüm → Çizim Yöntemi → Arka Plan Rengini Seç</strong> ile siyah, beyaz, koyu gri ya da özel renk yapılır.</li>

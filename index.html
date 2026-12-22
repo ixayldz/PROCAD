@@ -283,7 +283,7 @@
             <tr><td>Excel / CSV</td><td>Cetveller, debi tabloları</td><td class="yes">Evet</td><td class="yes">Evet</td><td>Kübaj cetveli, şöme tablosu, metrajlar, aplikasyon.</td></tr>
             <tr><td>LAS / LAZ</td><td>Nokta bulutu</td><td class="yes">Evet</td><td class="no">—</td><td>Nokta bulutu projeyle kaydedilmez.</td></tr>
             <tr><td>GeoTIFF, JPG / PNG + dünya dosyası</td><td>Ortofoto, DEM</td><td class="yes">Evet</td><td class="no">—</td><td>ECW / MrSID / JPEG 2000 için bilgisayarda QGIS gerekir.</td></tr>
-            <tr><td>GeoJSON / KML</td><td>Kadastro parselleri</td><td class="yes">Evet</td><td class="no">—</td><td>Shape (.shp) okunmaz.</td></tr>
+            <tr><td>GeoJSON / KML</td><td>Kadastro parselleri</td><td class="yes">Evet</td><td class="no">—</td><td>Shape (.shp) <code>SHPOKU</code> komutuyla çizim ya da kot olarak alınır; parsel tablosuna girmez.</td></tr>
             <tr><td>HEC-RAS .g01</td><td>Geometri dosyası</td><td class="no">—</td><td class="yes">Evet</td><td>HEC-RAS'ta açılarak henüz denenmedi; ilk kullanımda kesitleri kontrol edin.</td></tr>
             <tr><td>OBJ, DXF 3B</td><td>3B koridor modeli</td><td class="no">—</td><td class="yes">Evet</td><td>Blender, CloudCompare, SketchUp açar.</td></tr>
           </tbody>
@@ -316,7 +316,7 @@
       <div class="section-head">
         <span class="kicker">Lisans</span>
         <h2 id="lisans-baslik">Önce deneyin, sonra bir kez alın</h2>
-        <p>Deneme sürümü tam sürümdür. Lisans etkinleştirmesi internetsiz yapılır; program hiçbir sunucuya bağlanmaz.</p>
+        <p>Deneme sürümü tam sürümdür. Lisans etkinleştirmesi internetsiz yapılır; program bir lisans sunucusuna bağlanmaz.</p>
       </div>
       <div class="stats">
         <div class="stat"><div class="big">30 gün</div><div class="lbl">Ücretsiz deneme</div><p>İlk açılışta başlar; kayıt, e-posta ya da internet gerekmez.</p></div>
@@ -345,7 +345,7 @@
         </details>
         <details>
           <summary>İnternet bağlantısı gerekiyor mu?</summary>
-          <div><p>Hayır. Program, deneme ve lisans etkinleştirmesi internetsiz çalışır. Yalnızca siz açarsanız internet kullanan iki isteğe bağlı özellik vardır: kendi API anahtarınızla çalışan yapay zekâ asistanı ve program içinde açılan TKGM Parsel Sorgu sitesi. Ayrıntı <a href="gizlilik.html">Gizlilik</a> sayfasında.</p></div>
+          <div><p>Hayır. Program, deneme ve lisans etkinleştirmesi internetsiz çalışır. İnternet varsa program günde en çok bir kez yeni sürüm olup olmadığına bakar; bunu ayarlardan kapatabilirsiniz. Yapay zekâ asistanı, uydu ve harita altlıkları ile TKGM Parsel Sorgu sitesi yalnızca siz açarsanız internet kullanır. Ayrıntı <a href="gizlilik.html">Gizlilik</a> sayfasında.</p></div>
         </details>
         <details>
           <summary>Deneme süresi bitince ne olur?</summary>

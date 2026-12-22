@@ -62,7 +62,7 @@
   <div class="page-head">
     <div class="container">
       <h1>Gizlilik</h1>
-      <p>Kısaca: bu site sizi izlemez, program da sizin haberiniz olmadan hiçbir yere veri göndermez.</p>
+      <p>Kısaca: bu site sizi izlemez. Program proje verinizi kendiliğinden hiçbir yere göndermez; hangi özelliğin nereye bağlandığı aşağıda yazılıdır.</p>
     </div>
   </div>
 
@@ -80,20 +80,34 @@
       <h2>ProCAD programı</h2>
       <ul>
         <li><strong>Telemetri yoktur.</strong> Program kullanım istatistiği, hata raporu ya da proje verisi göndermez.</li>
-        <li><strong>Lisans internetsizdir.</strong> Deneme ve etkinleştirme bilgisayarınızda yapılır; program bir lisans sunucusuna bağlanmaz. Etkinleştirme için gönderdiğiniz istek kodunda yalnızca ürün anahtarı, bilgisayar adı ve donanım özetleri bulunur; bunu siz e-posta ya da WhatsApp ile kendiniz gönderirsiniz.</li>
+        <li><strong>Lisans internetsizdir.</strong> Deneme ve etkinleştirme bilgisayarınızda yapılır; program bir lisans sunucusuna bağlanmaz. Yalnızca bilgisayar saati geri alınmış görünürse doğru saati öğrenmek için procad-ai.com'a, ulaşılamazsa github.com'a boş bir istek yapılır; lisans ya da proje bilgisi gönderilmez. Etkinleştirme için gönderdiğiniz istek kodunda yalnızca ürün anahtarı, bilgisayar adı ve donanım özetleri bulunur; bunu siz e-posta ya da WhatsApp ile kendiniz gönderirsiniz.</li>
         <li><strong>Hata kayıtları yereldir.</strong> Beklenmeyen bir hatanın ayrıntısı <code>%LOCALAPPDATA%\ProCAD\hata-kayitlari</code> klasörüne yazılır ve kendiliğinden hiçbir yere gönderilmez. Otomatik yedekler <code>%LOCALAPPDATA%\ProCAD\otomatik-kayit</code> klasöründedir.</li>
+        <li><strong>Güncelleme denetimi.</strong> Program açılışta, günde en çok bir kez procad-ai.com'daki güncelleme bilgisini okur. İstekte yalnızca ProCAD sürümü bulunur. Kapatmak için <strong>Yardım → Genel Ayarlar</strong> içindeki <strong>Açılışta güncellemeleri denetle</strong> seçeneğini kaldırın. Yeni sürüm siz onaylarsanız indirilir.</li>
         <li>Proje dosyalarınız (<code>.procad</code>) ve çıktılarınız yalnızca sizin seçtiğiniz klasörlerde durur.</li>
       </ul>
 
       <h2>İnternet kullanan isteğe bağlı özellikler</h2>
-      <p>Aşağıdakiler yalnızca siz açtığınızda çalışır; kullanmazsanız program internete hiç çıkmaz.</p>
+      <p>Aşağıdakiler yalnızca siz açtığınızda çalışır. Bunları kullanmaz ve güncelleme denetimini kapatırsanız program, yukarıdaki saat denetimi dışında internete çıkmaz.</p>
       <div class="table-wrap">
         <table>
           <thead><tr><th scope="col">Özellik</th><th scope="col">Ne olur</th></tr></thead>
           <tbody>
             <tr>
               <td><strong>Yapay zekâ asistanı</strong><br><span class="tag">Deneysel</span></td>
-              <td>Yalnızca <strong>Yardım → Genel Ayarlar</strong> içine kendi Anthropic API anahtarınızı girerseniz çalışır. Asistana yazdığınız istek, eklediğiniz belgeler (şartname vb.) ve asistanın soruyu yanıtlamak için okuduğu proje bilgileri (ör. güzergâh, kesit, kot ve kübaj değerleri) Anthropic'in sunucularına gönderilir ve Anthropic'in koşullarına tabidir. API anahtarı bu bilgisayarda Windows şifrelemesiyle saklanır. Hakediş, fiyat ya da kişisel bilgi içeren belgeleri eklemeyin. Rehberdeki senaryoların hiçbiri asistana ihtiyaç duymaz.</td>
+              <td>
+                <p>Yalnızca <strong>Yardım → Genel Ayarlar</strong> içinde bir model bağlantısı kurarsanız çalışır. Veri, seçtiğiniz bağlantıya gider ve o hizmetin koşullarına tabidir:</p>
+                <ul>
+                  <li><strong>OpenRouter (varsayılan):</strong> kendi OpenRouter anahtarınızla Qwen modeli. İstekler openrouter.ai üzerinden modeli çalıştıran sağlayıcıya iletilir. ProCAD her istekte, kullanıcı verisi toplayan sağlayıcıların kullanılmamasını ister.</li>
+                  <li><strong>Kendi sunucum:</strong> adresini sizin yazdığınız sunucu.</li>
+                  <li><strong>Anthropic / uyumlu:</strong> kendi Anthropic anahtarınızla Anthropic ya da adresini yazdığınız uyumlu bir hizmet.</li>
+                  <li><strong>Kapalı:</strong> hiçbir modele istek yapılmaz; yerel araçlar çalışır.</li>
+                </ul>
+                <p>Gönderilenler: yazdığınız istek, asistanın okuduğu belgeler ve sayfa görüntüleri (şartname, AutoKTB paftası vb.), plan görüntüsü ve soruyu yanıtlamak için okunan proje bilgileri (ör. güzergâh, kesit, kot ve kübaj değerleri). Etkin hizmetin adı asistan panelinde görünür. Anahtarlar bu bilgisayarda Windows şifrelemesiyle saklanır. Hakediş, fiyat ya da kişisel bilgi içeren belgeleri eklemeyin.</p>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Uydu ve harita altlığı</strong></td>
+              <td>Açtığınız altlığın sağlayıcısından (Sentinel-2 için Terrascope, OpenStreetMap, Google, Esri, HBB ya da yazdığınız sunucu) ekranda görünen bölgenin karoları istenir. Sağlayıcı bu isteklerden baktığınız yeri ve IP adresinizi görür. 3B görünümde uydu yüksekliğini açarsanız yükseklik verisi Copernicus DEM'in açık veri deposundan indirilir. Çiziminiz ve proje dosyanız gönderilmez.</td>
             </tr>
             <tr>
               <td><strong>Parsel Sorgu penceresi</strong></td>
@@ -109,7 +123,7 @@
 
       <h2>Sorular</h2>
       <p>Gizlilikle ilgili sorularınız için <a href="iletisim.html">İletişim</a> sayfasındaki kanalları kullanın.</p>
-      <p class="muted" style="font-size:.9rem">Son güncelleme: 28 Kasım 2026</p>
+      <p class="muted" style="font-size:.9rem">Son güncelleme: 22 Aralık 2026</p>
     </div>
   </section>
 </main>
