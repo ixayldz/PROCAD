@@ -24,7 +24,7 @@ window.PROCAD_CONFIG = {
 
   iletisim: {
     firma: "PROCAD CAD çözümleri",
-    eposta: "ixayldz@gmail.com",
+    eposta: "destek@procad-ai.com",
     telefon: "",    // ör. "+90 5xx xxx xx xx"
     whatsapp: "",   // yalnız rakam, ülke koduyla: ör. "905xxxxxxxxx"
     adres: "",      // posta adresi (isteğe bağlı)
