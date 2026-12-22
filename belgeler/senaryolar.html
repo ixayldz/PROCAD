@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.27" defer></script>
+<script src="../assets/js/config.js?v=0.99.28" defer></script>
 <script src="../assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.27</span>
+      <span class="ver" data-surum>0.99.28</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -76,7 +76,7 @@
 <li><a href="index.html">Giriş</a></li>
 <li><a href="baslarken.html">Başlarken</a></li>
 <li><a href="senaryolar.html" aria-current="page">Senaryolar</a>
-<ul><li><a href="#senaryo-a-netcad-dosyalarindan-yeni-dere-islahi-projesi">Senaryo A: Netcad dosyalarından yeni dere ıslahı projesi</a></li><li><a href="#senaryo-b-siyah-alimdan-kendi-modelinizi-kurmak">Senaryo B: Siyah alımdan kendi modelinizi kurmak</a></li><li><a href="#senaryo-c-hakedis-kubaji-kazi-sonrasi-olcu">Senaryo C: Hakediş kübajı (kazı sonrası ölçü)</a></li><li><a href="#senaryo-d-duvar-arkasi-tas-dolgu-gibi-ozel-kalemler">Senaryo D: Duvar arkası taş dolgu gibi özel kalemler</a></li><li><a href="#senaryo-e-coklu-eksen-yan-dere-kol">Senaryo E: Çoklu eksen (yan dere, kol)</a></li><li><a href="#senaryo-f-sanat-yapilari-zemin-siniflari-bruckner-kamulastir">Senaryo F: Sanat yapıları, zemin sınıfları, Brückner, kamulaştırma, hidrolik</a></li><li><a href="#senaryo-g-aplikasyon-araziye-cakilacak-noktalar">Senaryo G: Aplikasyon (araziye çakılacak noktalar)</a></li><li><a href="#senaryo-h-drone-nokta-bulutu-las-laz">Senaryo H: Drone / nokta bulutu (LAS, LAZ)</a></li><li><a href="#senaryo-i-cad-cizim-ve-duzenleme">Senaryo I: CAD çizim ve düzenleme</a></li><li><a href="#senaryo-j-pafta-duzeni-ve-cikti">Senaryo J: Pafta düzeni ve çıktı</a></li><li><a href="#senaryo-k-3b-koridor-gorunumu">Senaryo K: 3B koridor görünümü</a></li></ul></li>
+<ul><li><a href="#senaryo-a-netcad-dosyalarindan-yeni-dere-islahi-projesi">Senaryo A: Netcad dosyalarından yeni dere ıslahı projesi</a></li><li><a href="#senaryo-b-siyah-alimdan-kendi-modelinizi-kurmak">Senaryo B: Siyah alımdan kendi modelinizi kurmak</a></li><li><a href="#senaryo-c-hakedis-kubaji-kazi-sonrasi-olcu">Senaryo C: Hakediş kübajı (kazı sonrası ölçü)</a></li><li><a href="#senaryo-d-duvar-arkasi-tas-dolgu-gibi-ozel-kalemler">Senaryo D: Duvar arkası taş dolgu gibi özel kalemler</a></li><li><a href="#senaryo-e-coklu-eksen-yan-dere-kol">Senaryo E: Çoklu eksen (yan dere, kol)</a></li><li><a href="#senaryo-f-sanat-yapilari-zemin-siniflari-bruckner-kamulastir">Senaryo F: Sanat yapıları, zemin sınıfları, Brückner, kamulaştırma, hidrolik</a></li><li><a href="#senaryo-g-aplikasyon-araziye-cakilacak-noktalar">Senaryo G: Aplikasyon (araziye çakılacak noktalar)</a></li><li><a href="#senaryo-h-drone-nokta-bulutu-las-laz">Senaryo H: Drone / nokta bulutu (LAS, LAZ)</a></li><li><a href="#senaryo-i-cad-cizim-ve-duzenleme">Senaryo I: CAD çizim ve düzenleme</a></li><li><a href="#senaryo-j-pafta-duzeni-ve-cikti">Senaryo J: Pafta düzeni ve çıktı</a></li><li><a href="#senaryo-k-3b-koridor-gorunumu">Senaryo K: 3B koridor görünümü</a></li><li><a href="#senaryo-l-netcad-den-tanidik-ek-komutlar">Senaryo L: Netcad'den tanıdık ek komutlar</a></li></ul></li>
 <li><a href="komut-listesi.html">Komut listesi</a></li>
 <li><a href="kisayollar.html">Kısayollar</a></li>
 <li><a href="sorun-giderme.html">Sorun giderme ve sık sorulanlar</a></li>
@@ -1568,6 +1568,178 @@
 <tr>
 <td>Koridor modelinde kesit kesit basamak</td>
 <td>Giderildi: öğe ardışık kesitlerde tek kabuk; kurpsuz kırıkta kesit açıortayda. Kalan basamaklar düşey profildeki gerçek düşülerdir</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="senaryo-l-netcad-den-tanidik-ek-komutlar">Senaryo L: Netcad'den tanıdık ek komutlar<a class="anchor" href="#senaryo-l-netcad-den-tanidik-ek-komutlar" aria-label="Bu başlığa bağlantı">#</a></h2>
+<p>Bu komutların hepsi şeritte durur ve komut satırına adıyla yazılabilir. Çizimi ya da modeli değiştirenler <strong>Ctrl+Z</strong> ile geri alınır.</p>
+<h3 id="l1-olcu-hesaplari-hesap-olcu-hesaplari">L1. Ölçü hesapları (Hesap → Ölçü Hesapları)<a class="anchor" href="#l1-olcu-hesaplari-hesap-olcu-hesaplari" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>Hepsi aynı pencerede açılır (<code>OLCUHESAP</code>). Bilinen noktaları adıyla ya da <strong>Plandan</strong> ile alın, okumaları tabloya yazın; sonuç satırda belirir. <strong>Sonucu listeye ekle</strong> deyip <strong>Kaydet</strong> ile noktaları çizime ya da ölçüye yazın.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>İş</th>
+<th>Komut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dört noktadan kesişim, iki noktadan mesafeyle nokta</td>
+<td><code>KESISIM4</code>, <code>KESISIM2</code></td>
+</tr>
+<tr>
+<td>Boy ve dikle nokta, çizgide sürekli dik alma</td>
+<td><code>YANNOKTA</code>, <code>PRIZMA</code></td>
+</tr>
+<tr>
+<td>Takeometri, eğik mesafe ve zenit, yatay mesafe ve kot farkı</td>
+<td><code>TAKEOMETRI</code>, <code>EGIKDUSEY</code>, <code>YATAYKOT</code>, <code>YATAYDUSEY</code></td>
+</tr>
+<tr>
+<td>Prizmatik alım (AB ve BP kontrolüyle)</td>
+<td><code>PRIZMATIK</code></td>
+</tr>
+<tr>
+<td>Mesafe indirgeme, geriden ve ileriden kestirme</td>
+<td><code>INDIRGEME</code>, <code>GERIDEN</code>, <code>ILERIDEN</code></td>
+</tr>
+<tr>
+<td>Uygulama değerleri: kutupsal, prizmatik</td>
+<td><code>KUTUPSALAPL</code>, <code>PRIZMAAPL</code></td>
+</tr>
+<tr>
+<td>Raporlar: koordinat özeti, alan, kutupsal, prizmatik</td>
+<td><code>KOORDINEOZET</code>, <code>ALANCIKTI</code>, <code>KUTUPSALRAPOR</code>, <code>PRIZMATIKRAPOR</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>Açılar graddır.</p>
+<h3 id="l2-arazi-modeli-arazi-modeli">L2. Arazi modeli (Arazi Modeli)<a class="anchor" href="#l2-arazi-modeli-arazi-modeli" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>Modeli değiştiren araçlar uygulamadan önce eski ve yeni üçgenleri yan yana gösterir, kaç m³ yükselip alçaldığını yazar. <strong>Yeni modeli uygula</strong> demeden hiçbir şey değişmez; uygulayınca kesitler ve kübaj yeniden hesaplanır. <strong>Üçgen ekle</strong> ön izleme göstermez, üçüncü köşede uygular.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>İş</th>
+<th>Komut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kapalı alanın içini ya da dışını kesip atmak</td>
+<td><code>MODELKES</code></td>
+</tr>
+<tr>
+<td>İkinci yüzeyi eklemek (ortak yerde siyah kalır), iç boşlukları doldurmak</td>
+<td><code>MODELBIRLESTIR</code>, <code>BOSLUKDOLDUR</code></td>
+</tr>
+<tr>
+<td>Komşularına uymayan kotları bulmak, çıkarmak ya da düzeltmek</td>
+<td><code>HATALIKOT</code></td>
+</tr>
+<tr>
+<td>Bütün modeli ya da bir alanı kaydırmak</td>
+<td><code>KOTKAYDIR</code></td>
+</tr>
+<tr>
+<td>Düz ya da eğimli platform (kazı ve dolgu şeviyle)</td>
+<td><code>PLATFORMEKLE</code></td>
+</tr>
+<tr>
+<td>Tek üçgen, toplu nokta eklemek</td>
+<td><code>UCGENEKLE</code>, <code>COKLUNOKTAEKLE</code></td>
+</tr>
+<tr>
+<td>Taban kotuna göre hacim, eğimli yüzey alanı, iki yüzeyin kot farkı</td>
+<td><code>TABANHACIM</code>, <code>YUZEYALAN</code>, <code>KOTFARK</code></td>
+</tr>
+<tr>
+<td>Eğri kot – alan – hacim tablosu (gölet)</td>
+<td><code>EGRIALAN</code></td>
+</tr>
+<tr>
+<td>Yükseklik rasterı (GeoTIFF, ASC, XYZ, IMG, HGT), shapefile ve E00</td>
+<td><code>RASTERKOT</code>, <code>SHPOKU</code></td>
+</tr>
+<tr>
+<td>Kotlu eğrilerden model</td>
+<td><code>EGRIDENUCGEN</code></td>
+</tr>
+<tr>
+<td>Nokta yoğunluğu ve noktasız alanlar</td>
+<td><code>YOGUNLUK</code></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Hatalı kot</strong> hiçbir noktayı kendiliğinden değiştirmez: listeyi inceleyin, işaretlediklerinizi düzeltin. Duvar, bent ya da kaya gibi gerçek basamaklar da listeye girebilir.</li>
+<li><strong>Eğriden üçgen</strong> tepe ve çukur gibi düz kalan yerleri listeler. Orada arazinin biçimi bilinmez; kot noktası ekleyip yeniden kurun.</li>
+<li>Raster ve shapefile'da koordinat sistemi dosyada yazmıyorsa sorulur, tahmin edilmez.</li>
+</ul>
+<h3 id="l3-guzergah-ve-kubaj-guzergah-kesit-kubaj-cikti">L3. Güzergâh ve kübaj (Güzergâh / Kesit, Kübaj / Çıktı)<a class="anchor" href="#l3-guzergah-ve-kubaj-guzergah-kesit-kubaj-cikti" aria-label="Bu başlığa bağlantı">#</a></h3>
+<ul>
+<li><strong>Özel aralık</strong> (<code>OZELARALIK</code>): köprü, tünel, viyadük gibi km aralıkları. <strong>Kübaja katma</strong> işaretlenirse o aralığın kazı ve dolgusu 0 alınır. Sınır iki kesitin arasına düşerse alan ara değerle bulunur. Km'ler sabittir; güzergâhı değiştirirseniz aralıkları denetleyin.</li>
+<li><strong>Hacim yöntemi</strong> (<code>HACIMYONTEMI</code>): varsayılan <strong>Ortalama alan</strong> (DSİ ve Netcad'deki yöntem). <strong>Köklü</strong> yöntem hacmi (A1 + A2 + √(A1·A2)) · L / 3 ile bulur ve sonucu değiştirir. İdare açıkça istemedikçe ortalama alanda kalın. Köklü yöntem ya da özel aralık içeren proje eski ProCAD sürümlerinde açılmaz; CKS ve Netcad dosyaları bu bilgileri taşıyamaz.</li>
+<li><strong>Alan seçimi</strong> (<code>ALANSECIMI</code>) kesit alanlarını eksenin soluna ve sağına ayırır; <strong>Kapalı alanlar</strong> (<code>KAPALIALAN</code>) seçili kesitteki kazı ve dolgu parçalarını tek tek gösterir. İkisi de kübajı değiştirmez.</li>
+<li><strong>Plana yaz</strong>: kurp değerleri (<code>KURPDEGERYAZ</code>), yatay ve düşey kroki (<code>YATAYKROKI</code>, <code>DUSEYKROKI</code>), plankote (<code>PLANKOTE</code>), km'ye bağlı notlar (<code>GUZERGAHNOTU</code>). Komutu yineleyince eskisi silinir, yenisi yazılır. Güzergâh değişince bunlar kendiliğinden yenilenmez.</li>
+<li><strong>Sorgu</strong>: km ⇄ koordinat (<code>KMKOORDINAT</code>), herhangi bir hat boyunca profil (<code>HIZLIPROFIL</code>), çizgiye dik kesit (<code>ENKESITAL</code>), noktaları profilde gösterme (<code>NOKTAPROFIL</code>), eğim ölçme (<code>EGIMOLC</code>), 3B eksen DXF'i (<code>EKSEN3B</code>).</li>
+</ul>
+<h3 id="l4-cizim-duzenleme-ve-detay">L4. Çizim, düzenleme ve detay<a class="anchor" href="#l4-cizim-duzenleme-ve-detay" aria-label="Bu başlığa bağlantı">#</a></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>İş</th>
+<th>Komut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Teğet daireler</td>
+<td><code>DAIRE1T2N</code>, <code>DAIRE2T1N</code>, <code>DAIRE1T1NR</code>, <code>DAIRE2TR</code>, <code>DAIRE3T</code></td>
+</tr>
+<tr>
+<td>Çizimin çok dışına düşmüş nesneleri bulmak</td>
+<td><code>HATALIKOORDINAT</code></td>
+</tr>
+<tr>
+<td>Yazı ve nokta adında bul / değiştir, toplu özellik değiştirme</td>
+<td><code>BULDEGISTIR</code>, <code>TOPLUDEGISTIR</code></td>
+</tr>
+<tr>
+<td>İki nokta arasını kesmek, ayrı katsayıyla ölçek</td>
+<td><code>SERBESTKES</code>, <code>OLCEKLEXY</code></td>
+</tr>
+<tr>
+<td>Yayı çoklu doğruya ya da daireye çevirmek, dik çizgi</td>
+<td><code>COKLUDOGRUYACEVIR</code>, <code>YAYDAIRE</code>, <code>PARALELEDIK</code></td>
+</tr>
+<tr>
+<td>Çizgiye noktalardan kot vermek</td>
+<td><code>CIZGIKOTAL</code></td>
+</tr>
+<tr>
+<td>Tabakayı nesneye tıklayarak kapatmak, kilitlemek, geçerli yapmak</td>
+<td><code>TABAKAKAPATSEC</code>, <code>TABAKAKILITLESEC</code>, <code>TABAKAAKTIFSEC</code>, <code>TABAKASADECE</code>, <code>TABAKAHEPSIAC</code></td>
+</tr>
+<tr>
+<td>Koordinat karelajı, çizgi boyunca dizi, toplu etiket</td>
+<td><code>KARELAJ</code>, <code>OBJEDIZI</code>, <code>ETIKETURET</code></td>
+</tr>
+<tr>
+<td>Cephe ve kenar uzunlukları, açı, yarıçap ve yay ölçüsü</td>
+<td><code>CEPHEYAZ</code>, <code>UZUNLUKYAZ</code>, <code>ACIOLCU</code>, <code>YARICAPOLCU</code>, <code>YAYOLCU</code></td>
+</tr>
+<tr>
+<td>Röleve: dik düşme, ara mesafe, kutur bağlama, poligon hattı</td>
+<td><code>DIKDUS</code>, <code>ARAMESAFE</code>, <code>KUTURBAGLA</code>, <code>POLIGONHATTI</code>, <code>POLIGONKAYDIR</code></td>
+</tr>
+<tr>
+<td>Bina, merdiven, höyük taraması</td>
+<td><code>BINATARA</code>, <code>BINAKENARTARA</code>, <code>MERDIVENTARA</code>, <code>HOYUKTARA</code></td>
+</tr>
+<tr>
+<td>Ölçülen köşelerden bina, dördüncü köşe</td>
+<td><code>BINAOLUSTUR</code>, <code>DORDUNCUKOSE</code></td>
 </tr>
 </tbody>
 </table></div>

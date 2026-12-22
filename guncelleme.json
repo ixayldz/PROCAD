@@ -1,17 +1,19 @@
 {
-  "surum": "0.99.27",
-  "tarih": "2026-12-20",
-  "ad": "ProCAD-0.99.27-kurulum.exe",
-  "boyut": 101532054,
-  "sha256": "19CB39949715C7B2EDBDF083C3963224D802E8962B139542E19998C2B8382D9C",
-  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.27/ProCAD-0.99.27-kurulum.exe",
+  "surum": "0.99.28",
+  "tarih": "2026-12-22",
+  "ad": "ProCAD-0.99.28-kurulum.exe",
+  "boyut": 102297892,
+  "sha256": "CC457DB1DDD6FFD4F7F7CEC06F55A874B315C5F2804D7F88D9CDF491E5A762F1",
+  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.28/ProCAD-0.99.28-kurulum.exe",
   "notlar": [
-    "Kübaj aralığı artık sabit kilometre listelerinde de seçtiğiniz başlangıç ve bitişi kullanıyor. Güzergâh dışındaki aralıklar reddediliyor.",
-    "Eksik aralıklar cetvelde “Kısmi hesap” olarak işaretleniyor. Tek kesitli ve eksik hesaplara onay verilemiyor.",
-    "Saha tablosu elle düzeltilen siyah kotları gösteriyor. Günlük alımda nokta kodu değiştiğinde üçgen modeli yenileniyor ve elle yapılan seçimler korunuyor.",
-    "Enkesitler dolu bir kilometreye veya etkin aralığın dışına taşınamıyor. Dar ekranda kot, alan ve taban genişliği ayrı bir başlıkta gösteriliyor.",
-    "Revizyon ve aplikasyon kontrollerinde sayısal yuvarlamanın yol açtığı hatalı farklar giderildi.",
-    "Kurtarılan proje, yeni otomatik kayıt doğrulanana, proje kaydedilene veya değişikliklerinizden vazgeçene kadar korunuyor."
+    "Netcad'deki alışkanlıklarınız için 100'e yakın yeni komut eklendi. İş iş listesi kullanım rehberinin Senaryo L bölümünde.",
+    "Hesap: kesişim, yan nokta, takeometri, prizmatik alım, geriden ve ileriden kestirme, mesafe indirgeme ve aplikasyon değerleri tek pencerede.",
+    "Arazi modeli: model kesme ve birleştirme, boşluk doldurma, platform ekleme, hatalı kot arama, taban kotuna göre hacim. Değişiklik uygulanmadan önce eski ve yeni model gösteriliyor.",
+    "Arazi modeli: GeoTIFF, ASC, XYZ ve HGT yükseklik dosyalarından, shapefile ve E00'dan, kotlu eğrilerden model kurulabiliyor.",
+    "Kübaj: köprü ve tünel gibi km aralıkları kübajın dışında tutulabiliyor. Varsayılan hacim yöntemi ortalama alan olarak kaldı; köklü yöntem seçilebiliyor.",
+    "Güzergâh: kurp değerleri, yatay ve düşey kroki, plankote ve km'ye bağlı notlar plana yazılıyor.",
+    "Çizim ve detay: teğet daireler, bul / değiştir, karelaj, cephe ve açı ölçüleri, röleve, bina, merdiven ve höyük taraması eklendi.",
+    "Köklü yöntem ya da özel km aralığı içeren projeler eski ProCAD sürümlerinde açılmaz."
   ],
-  "imza": "VphPJ5F7TyT49Tk+Evjz1bAf4gxW85ejHCnDt0FplE8Hpd8d2Cvch0Mu+17EIC9bd2tnkWEAfZlmzVweIus2IQ=="
+  "imza": "hK65VMyHkNbbhOrW6BIWFIhiWrKwAJguJjH6l7CIbdn+hfm2BSm8eN8UvItY0sEFL7zh1NPenoDKki1uWfYzXA=="
 }
