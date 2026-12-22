@@ -1,19 +1,18 @@
 {
-  "surum": "0.99.28",
+  "surum": "0.99.29",
   "tarih": "2026-12-22",
-  "ad": "ProCAD-0.99.28-kurulum.exe",
-  "boyut": 102297892,
-  "sha256": "CC457DB1DDD6FFD4F7F7CEC06F55A874B315C5F2804D7F88D9CDF491E5A762F1",
-  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.28/ProCAD-0.99.28-kurulum.exe",
+  "ad": "ProCAD-0.99.29-kurulum.exe",
+  "boyut": 102299406,
+  "sha256": "B0E4B20446EC980B8D084F6B0AAF3C5599ECDF48EFD2C74FE35494FAFF0F8191",
+  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.29/ProCAD-0.99.29-kurulum.exe",
   "notlar": [
-    "Netcad'deki alışkanlıklarınız için 100'e yakın yeni komut eklendi. İş iş listesi kullanım rehberinin Senaryo L bölümünde.",
-    "Hesap: kesişim, yan nokta, takeometri, prizmatik alım, geriden ve ileriden kestirme, mesafe indirgeme ve aplikasyon değerleri tek pencerede.",
-    "Arazi modeli: model kesme ve birleştirme, boşluk doldurma, platform ekleme, hatalı kot arama, taban kotuna göre hacim. Değişiklik uygulanmadan önce eski ve yeni model gösteriliyor.",
-    "Arazi modeli: GeoTIFF, ASC, XYZ ve HGT yükseklik dosyalarından, shapefile ve E00'dan, kotlu eğrilerden model kurulabiliyor.",
-    "Kübaj: köprü ve tünel gibi km aralıkları kübajın dışında tutulabiliyor. Varsayılan hacim yöntemi ortalama alan olarak kaldı; köklü yöntem seçilebiliyor.",
-    "Güzergâh: kurp değerleri, yatay ve düşey kroki, plankote ve km'ye bağlı notlar plana yazılıyor.",
-    "Çizim ve detay: teğet daireler, bul / değiştir, karelaj, cephe ve açı ölçüleri, röleve, bina, merdiven ve höyük taraması eklendi.",
-    "Köklü yöntem ya da özel km aralığı içeren projeler eski ProCAD sürümlerinde açılmaz."
+    "Netsurf / Netpro sekmesine geçince art arda açılan hata kutuları düzeltildi (0.99.28'de eklenen bir düğmenin simgesi eksikti).",
+    "Düşey profil uzmanı: hesap sürerken pencere kapatılınca yarım kalan öneri projeye yazılıyor ve kübaj değişiyordu. Artık proje olduğu gibi kalıyor.",
+    "Güzergâh uzmanı: hesap sürerken kapatılınca öneri çizgisi planda kalmıyor.",
+    "Ortofoto, parsel sorgu, rehber ve canlı harita pencereleri yüklenirken kapatılınca hata vermiyor.",
+    "\"Kaldır\" düğmeleri (model sınırı, delikler, kazı sonrası, geniş alan, altlık, koridor) kaldıracak bir şey yoksa bunu yazıyor.",
+    "ProCAD projesi olmayan ya da bozuk bir dosya seçilince ne yapılacağını söyleyen Türkçe ileti çıkıyor.",
+    "Aynı hata yinelenirse tek kutu gösteriliyor."
   ],
-  "imza": "hK65VMyHkNbbhOrW6BIWFIhiWrKwAJguJjH6l7CIbdn+hfm2BSm8eN8UvItY0sEFL7zh1NPenoDKki1uWfYzXA=="
+  "imza": "44aFZ2jTTzrht64wIf9uHD2GeLAvq0MLUs5cZAyfDKFNTOaMtynFdlntH1bwiyv4EpZD/hYaDGEIZo4pxRvYdw=="
 }
