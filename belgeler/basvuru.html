@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.32" defer></script>
+<script src="../assets/js/config.js?v=0.99.33" defer></script>
 <script src="../assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.32</span>
+      <span class="ver" data-surum>0.99.33</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -278,7 +278,7 @@
 <p><strong>Tıklama kuralı (Netcad gibi).</strong> YAKALA açık ve en az bir mod seçiliyken nokta isteyen her adımda (çizim, düzenleme komutlarının nokta adımları, tutamak, ölçme, ölçü, Eksen çiz, Yazı, Nokta) imlecin yakalama kutusunda aday <strong>yoksa tık reddedilir</strong>: nokta eklenmez, komut aynı adımda kalır, komut satırında &quot;Yakalanacak nesne yok — yakalama: Nokta, Uç … açık. F3 ile kapatın ya da uygun noktayı gösterin.&quot; yazar ve kısa bir ses çıkar. Aday yokken imleçte soluk bir kare (yakalama kutusu) görünür. Boş yere çizmek için F3 ile <strong>Serbest</strong>'e geçin (ya da bütün modları kapatın). Yazılan nokta (<code>Y,X</code>, mesafe, <code>@semt,mesafe</code>, Koordinat hesap makinesinin &quot;Noktayı ver&quot;i) hiçbir zaman reddedilmez. Nesne seçme adımları (Uzat-Kes'te çizgi seçmek, Paralel, seçim tıkları) yakalamadan etkilenmez; Nokta dışla, Kırık hat çiz gibi model araçları kendi ölçü noktası kuralıyla çalışır. Tutamak aday olmayan yere bırakılırsa imleci izlemeyi sürdürür; geçerli bir yere tıklayınca bırakılır.</p>
 <p>Birden çok aday imlecin yakınındaysa öncelik şöyledir: <strong>Nokta &gt; Son nokta &gt; Orta &gt; Kesişim &gt; Merkez &gt; Çeyrek &gt; Dik &gt; En yakın</strong> (ilk üçü Netcad belgesindeki sıra; gerisinin Netcad sırası belgede yok); aynı türde yakın olan kazanır. Modlar <strong>Genel Ayarlar → Yakalama</strong>'dan da seçilir. F3 – F11 komut satırındayken de çalışır.</p>
 <p><strong>Genel Ayarlar → Yakalama</strong>'daki ek ayarlar: <strong>Yakalama kutusu (piksel)</strong> (varsayılan 10, 4–30: imlecin çevresinde aday aranan kare), <strong>Yakalanamayınca uyar (ses)</strong> (varsayılan açık), <strong>Kotu modelden oku</strong> (varsayılan açık: yakalanan noktanın kotu yoksa ya da Serbest / yazılan noktada kot arazi üçgen modelinden), <strong>Çokludoğru penceresi gösterilsin</strong> (varsayılan açık).</p>
-<p><strong>Kot.</strong> Yakalanan ölçü noktasının, kotlu çizim noktasının ya da tek kotlu çizginin (eş yükselti eğrisi gibi) kotu alınır; çizgi üstünde yakalanan noktada iki uç kotlu ise enterpolasyon yapılır. Kot nesneye yalnız nesnenin tek kotu olarak yazılır: noktada her zaman, çizgi ve çoklu doğruda bütün köşelerin kotu aynıysa (köşe başına kot tutulmaz). Daire, yay ve düzenleme komutlarının noktaları kot taşımaz.</p>
+<p><strong>Kot.</strong> Yakalanan ölçü noktasının, kotlu çizim noktasının ya da kotlu çizginin kotu alınır; çizgi üstünde yakalanan noktada iki uç kotlu ise enterpolasyon yapılır. Çizgi ve çoklu doğruda her köşe kendi kotunu taşır: bütün köşeler aynı kottaysa çizginin tek kotu olur (eş yükselti eğrisi), kotsuz yerden geçen köşe kotsuz kalır. Köşe kotlarını görmek ve değiştirmek için <code>KOSEKOT</code> ya da Obje Özellikleri → <strong>Köşe kotları…</strong> Daire ve yay köşe köşe kot taşımaz.</p>
 <p><strong>Yazarak nokta girişi.</strong> Bir nokta beklenirken (çizim, düzenleme, ölçme) komut satırına yazılır, Enter verir:</p>
 <div class="table-wrap"><table>
 <thead>
@@ -719,22 +719,44 @@
 <li>Projede <strong>dolgu yoksa</strong> eğri yalnız yükselir; bütün kazı depoya gider ve döngü çıkmaz.</li>
 </ul>
 <h3 id="kamulastirma-tablosu-kadastro-parsel-islemleri-kamulastirma">Kamulaştırma tablosu (Kadastro → Parsel işlemleri → Kamulaştırma, komut: KAMULASTIRMA)<a class="anchor" href="#kamulastirma-tablosu-kadastro-parsel-islemleri-kamulastirma" aria-label="Bu başlığa bağlantı">#</a></h3>
-<p>Etkin eksenin proje izi hangi parselleri ne kadar alıyor? Parseller projede olmalıdır (<strong>Parsel al</strong> ya da <strong>Parsel Sorgu</strong>, bkz. &quot;Kadastro parselleri&quot;); parsel yoksa pencere bunu söyler, iz alanı yine de hesaplanır.</p>
+<p>Etkin eksenin proje izi hangi parselleri ne kadar alıyor? Parseller projede olmalıdır (<strong>Parsel al</strong>, <strong>Parsel Sorgu</strong> ya da <strong>Çizgilerden parsel</strong>, bkz. &quot;Kadastro parselleri&quot;); parsel yoksa pencere bunu söyler, iz alanı yine de hesaplanır.</p>
 <ul>
 <li><strong>Proje izi:</strong> ardışık kesitlerin sol ve sağ <strong>şev uçlarından</strong> (proje çizgisinin araziye bağlandığı yer) kurulan dörtgenlerin birleşimidir. İstenirse <strong>sol / sağ emniyet şeridi</strong> (m) şev ucundan dışa eklenir. <strong>Km aralığı</strong> seçilebilir (varsayılan: bütün kesitler). Pencere açılınca hesaplar; değer değişince <strong>Hesapla</strong>.</li>
-<li><strong>Tablo</strong> (her parsel için): mahalle, ada, parsel, nitelik, <strong>tapu alanı</strong> (dosyadaki), <strong>alan</strong> (geometriden), <strong>alınan</strong>, <strong>kalan</strong>, % (alınan / alan), <strong>bölünüyor mu</strong> (kalan parça sayısı parantezde), alınan kısmın km aralığı ve eksene göre <strong>yan</strong> (sol, sağ, eksen).</li>
+<li><strong>Tablo</strong> (her parsel için): mahalle, ada, parsel, nitelik, <strong>tapu alanı</strong> (dosyadaki), <strong>alan</strong> (geometriden), kalan alanın eksenin <strong>solunda</strong> kalan kısmı, <strong>alınan</strong>, <strong>sağında</strong> kalan kısmı, % (alınan / alan), <strong>bölünüyor mu</strong> (kalan parça sayısı parantezde), alınan kısmın km aralığı ve eksene göre <strong>yan</strong> (sol, sağ, eksen).</li>
 <li><strong>Özet:</strong> iz alanı (m² ve ha), parsellerle örtülü ve <strong>parselsiz</strong> kısım (tescil harici yer ya da henüz alınmamış parsel), tam ve kısmen alınan parsel sayısı, bölünen parsel sayısı, kamulaştırılacak toplam.</li>
-<li><strong>Sınırı çiz:</strong> iz sınırını <code>KAMULASTIRMA_SINIRI</code> katmanına ekler (öncekinin yerine geçer; plan DXF'ine yazılır). <strong>Excel…</strong> ve <strong>Listeyi kopyala</strong> tabloyu verir.</li>
+<li><strong>Malik ve hisse</strong> sekmesi: her malike bir satır; hissesi, hissesine düşen parsel alanı ve kamulaştırma alanı. Maliki girilmemiş ya da hisse toplamı 1 etmeyen parsel notta yazar.</li>
+<li><strong>Sınırı çiz:</strong> iz sınırını <code>KAMULASTIRMA_SINIRI</code> katmanına ekler (öncekinin yerine geçer; plan DXF'ine yazılır). <strong>Excel…</strong> iki cetveli iki sayfa olarak yazar; <strong>Listeyi kopyala</strong> açık sekmenin listesini verir.</li>
 </ul>
 <p>Kurallar:</p>
 <ul>
 <li>Alınan alan %99,5 ve üstündeyse parsel <strong>tam</strong> sayılır.</li>
 <li>Kalan parçalardan 1 m²'den küçükler (sınır yuvarlaması) parça sayılmaz.</li>
 <li>Yalnız kenarına değen parsel (alınan alan 0,01 m² altı) listelenmez.</li>
+<li>Sol ve sağ eksene göredir; izin önünde ya da arkasında kalan yer eksenin düz uzantısıyla ayrılır. Sol + alınan + sağ, parselin alanıdır.</li>
 <li>İz kesitler arası düz bağlanır: kesit aralığı küçüldükçe sınır inceleşir (Güzergâh / Kesit → Enkesit → Kesit aralığı).</li>
 <li>Proje çizgisi olmayan kesit ize katılmaz; şevi araziye ulaşmayan kesitte proje çizgisinin ucu kullanılır. İkisi de uyarıda sayılır.</li>
 </ul>
-<p><strong>Uyarı:</strong> Parsel Sorgu verisi bilgilendirme amaçlıdır; resmî kamulaştırma planı Kadastro Müdürlüğü verisine dayanmalıdır; mülkiyet bilgisi bu veride yoktur.</p>
+<p><strong>Uyarı:</strong> Parsel Sorgu verisi bilgilendirme amaçlıdır; resmî kamulaştırma planı Kadastro Müdürlüğü verisine dayanmalıdır; mülkiyet bilgisi bu veride yoktur (elle girilir ya da listeden alınır). Kurumunuzun cetvel düzeni farklıysa Excel çıktısını ona göre düzenleyin.</p>
+<h3 id="cizgilerden-parsel-kadastro-parsel-islemleri-cizgilerden-par">Çizgilerden parsel (Kadastro → Parsel işlemleri → Çizgilerden parsel, komut: CIZGIPARSEL)<a class="anchor" href="#cizgilerden-parsel-kadastro-parsel-islemleri-cizgilerden-par" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>Kadastro paftası çizim olarak gelmişse (NCZ / DWG / DXF) sınır çizgilerinin kapattığı her alan, içindeki numara yazısıyla parsel olur. Önce sınırları ve yazıları seçerseniz yalnız onlara, seçmezseniz görünen bütün çizime bakılır.</p>
+<p>Pencere açılınca katmanlar ve yazılar çizime göre önerilir, parseller hemen aranır. Öneri uymuyorsa soldan değiştirip <strong>Parselleri bul</strong>'a basın.</p>
+<ul>
+<li><strong>Parsel sınırının katmanı:</strong> yalnız parsel sınırları işaretli olmalı. Bina katmanını işaretlemeyin: sınıra yaslanan bina parselin alanını küçültür. Parselin içinde duran numarasız bina ise alanı eksiltmez, parsele dahil sayılır ve notta yazar.</li>
+<li><strong>Numara:</strong> <code>125/48</code> ada ve parsel, <code>48</code> yalnız parsel numarasıdır.</li>
+<li><strong>Ada no yazısı:</strong> ada numarası paftada ayrı yazıysa katmanıyla ve yazı boyuyla seçilir (ada numarası çoğunlukla aynı katmanda, daha büyük yazılır). Ada yazılarının katmanı kapalıysa pencereyi açmadan önce katmanı açın: yalnız görünen nesnelere bakılır. Ada numarası parselin kendi içindeyse ondan alınır; değilse ortak sınırlı parsellerin tümü, aralarındaki tek ada numarasını alır. Bitişik parsellerde iki ayrı ada numarası varsa içinde ada yazısı olmayan parselin adası tahmin edilmez, boş kalır ve notta yazar.</li>
+<li><strong>Adası bulunamayan parseller:</strong> listede bir parseli seçip <strong>Bitişiklerini seç</strong> deyin, ada numarasını yazıp <strong>Seçilenlere yaz</strong>'a basın. Ada ve parsel hücresine doğrudan da yazılabilir. Bütün pafta tek adaysa soldaki <strong>Ada no</strong> kutusu yeter; mahalle, ilçe ve il de oradan verilir.</li>
+<li><strong>Aynı ada ve parsel numarası birden çok alanda çıkarsa</strong> satırlar ayrı kalır ve notta yazar: yolun böldüğü tek parsel de olabilir, başka mahallenin parseli de. Tek parselin parçalarıysa satırları seçip <strong>Tek parsel yap</strong> deyin.</li>
+<li>Komşu parselin ortak sınırı bir kez çizilmiş olabilir; uçları <strong>açık uç payı</strong> (varsayılan 1 cm) kadar değmeyen çizgiler birleşir. Parselin içindeki numaralı parsel delik sayılır.</li>
+<li><strong>Alınmayanlar</strong> sekmesi: içinde numara olmayan ya da birden çok numara olan alanlar ve sınırı kapanmayan parsellerin numaraları. Hangisinin doğru olduğu tahmin edilmez; satıra çift tıklayınca plan oraya gider.</li>
+<li><strong>Projeye ekle</strong> parselleri <code>KADASTRO_PARSEL</code> katmanına ekler; çizginiz yerinde kalır. Aynı numaralı parsel varsa sınırı yenilenir, malikleri kalır. Ada ve parsel numarası başka bir satırla aynı olanlar (adası yazılmamış ya da birleştirilmemiş iki &quot;5&quot; gibi) eklenmez; önce sorulur.</li>
+</ul>
+<h3 id="malik-ve-hisse-kadastro-parsel-islemleri-malik-ve-hisse-komu">Malik ve hisse (Kadastro → Parsel işlemleri → Malik ve hisse, komut: MALIK)<a class="anchor" href="#malik-ve-hisse-kadastro-parsel-islemleri-malik-ve-hisse-komu" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>Solda parseller, sağda seçilen parselin malikleri: ad, baba adı, pay, payda, açıklama; üstte tapu alanı ve nitelik. Bilgiler parselle birlikte proje dosyasında saklanır.</p>
+<ul>
+<li><strong>Excel'den al…:</strong> başlık satırında en az <em>Parsel</em> ve <em>Malik</em> geçen liste (Ada, Baba adı, Hisse ya da Pay ile Payda, Mahalle sütunları da okunur). Boş bırakılan ada ve parsel üst satırdan alınır. Eşleşmeyen parsel ve okunamayan satır bildirilir.</li>
+<li>Excel <code>1/4</code> yazısını tarihe çevirebilir: pay ile paydayı ayrı sütunlara yazın. <strong>Boş liste kaydet…</strong> bu düzende, parselleri yazılı bir liste verir.</li>
+<li>Hisse toplamı 1 etmeyen parsel listede toplamıyla yazar.</li>
+</ul>
 <h3 id="toplu-cikti-kubaj-cikti-ciktilar-toplu-cikti-komut-toplu">Toplu çıktı (Kübaj / Çıktı → Çıktılar → Toplu çıktı, komut: TOPLU)<a class="anchor" href="#toplu-cikti-kubaj-cikti-ciktilar-toplu-cikti-komut-toplu" aria-label="Bu başlığa bağlantı">#</a></h3>
 <p>Güzergâhı olan bütün eksenlerin çıktıları tek tıkla bir klasöre. <strong>Seç…</strong> ile klasör seçilir (başlangıçta proje dosyasının yanındaki <code>&lt;proje&gt;_ciktilar</code>, proje kaydedilmemişse Belgelerim altında; oturumda son klasör hatırlanır), istenen çıktılar işaretlenir, <strong>Yaz</strong> basılır. Tek eksenli projede de çalışır. Pencerede yazılacak dosyalar önceden listelenir.</p>
 <div class="table-wrap"><table>
@@ -1113,6 +1135,10 @@
 <td>Türe göre seç, çizgiye köşe ekle, noktanın koordinatını yaz</td>
 </tr>
 <tr>
+<td>KOSEKOT (KOSEKOTLARI, 3BCIZGI)</td>
+<td>Çizginin köşe kotları tablosu: elle ver, modelden al, arasını hesapla</td>
+</tr>
+<tr>
 <td><code>RASTERSAYDAM 60</code></td>
 <td>Ortofoto ve altlık görüntülerin görünürlüğü %</td>
 </tr>
@@ -1237,8 +1263,16 @@
 <td>Brükner (kütle) diyagramı</td>
 </tr>
 <tr>
+<td>CIZGIPARSEL (TOPLUPARSEL)</td>
+<td>Çizgilerin kapattığı alanlardan toplu parsel</td>
+</tr>
+<tr>
+<td>MALIK (MALIKHISSE)</td>
+<td>Parsellerin malik, hisse, tapu alanı ve niteliği; Excel'den al</td>
+</tr>
+<tr>
 <td>KAMULASTIRMA (KAMU)</td>
-<td>Kamulaştırma tablosu</td>
+<td>Kamulaştırma tablosu: sol, alınan, sağ alan; malik ve hisse cetveli</td>
 </tr>
 <tr>
 <td>KORIDOR3B (K3B)</td>
@@ -1360,12 +1394,20 @@
 <li><strong>Hesap → Rasat ve Poligon</strong> içinde Excel raporu hem koordinat sonuçlarını hem de rasat karnesini içerir. Kanava yenilenirken kullanıcı çizimleri ve üretim işareti olmayan eski kayıtlar korunur.</li>
 </ul>
 <h3 id="autoktb-ile-guzergah-olusturma">AutoKTB ile güzergâh oluşturma<a class="anchor" href="#autoktb-ile-guzergah-olusturma" aria-label="Bu başlığa bağlantı">#</a></h3>
-<p><strong>Netpro → Proje → AutoKTB oluştur (klasik sekmeler kapalıysa Güzergâh / Kesit)</strong> (<code>AUTOKTB</code>) penceresinde yatay some tablosunu ve düşey boy profili ayrı ayrı seçin. Birden fazla paftayı aynı seçimde açabilirsiniz. Kaynak olarak PDF, DWG, DXF, NCZ, LandXML, KTB ve başlıklı CSV kullanılabilir. Civil 3D’nin canlı nesneleri için LandXML, çizilmiş tablolar için patlatılmış pafta kullanın.</p>
+<p><strong>Netpro → Proje → AutoKTB oluştur (klasik sekmeler kapalıysa Güzergâh / Kesit)</strong> (<code>AUTOKTB</code>) penceresinde yatay some tablosunu ve düşey boy profili ayrı ayrı seçin. Birden fazla paftayı aynı seçimde açabilirsiniz. Kaynak olarak PDF, DWG, DXF, NCZ, LandXML, KTB ve başlıklı CSV kullanılabilir. Civil 3D’nin canlı nesneleri için LandXML, çizilmiş tablolar için patlatılmış pafta kullanın. Netcad Netpro'nun kendi çizdirdiği plan ve boy profil (NCZ ya da DWG / DXF'e çevrilmişi) tablo olmadan da okunur: aşağıdaki &quot;Netcad paftasından okuma&quot;.</p>
 <ul>
 <li><strong>Yatay some tablosu</strong> nokta adını, Y doğu, X kuzey, R ve varsa kaynak TO/TF bilgilerini gösterir. Eksik PB/PS için plan geometrisi veya uç kurbun teğet bilgileri kullanılabilir. Belirsiz yönü seçebilir veya uç koordinatını ekleyebilirsiniz.</li>
 <li><strong>Düşey km ve kot</strong> paftadaki kırmızı kotlardan, doğrulanabilen boy profil çizgisinden veya düşey geometri bandından bulunur. Ölçek ve kot işaretleri otomatik eşleşmediyse <strong>Boy profil çizgisini kalibre et</strong> ile çizgiyi ve iki km ile iki kot referansını seçin.</li>
 <li><strong>Yapay zekâ ile oku</strong> alternatif tablo okumasıdır. Seçilen PDF veya çizimden çıkarılan ilgili tablo metni Asistan’da yapılandırılmış modele gönderilir. Gelen satırları paftayla karşılaştırın.</li>
 <li><strong>Önizle ve denetle</strong> hesaplanan TO/TF’yi ve yatay-düşey km farkını gösterir. <strong>KTB kaydet</strong> iki güzergâhı tek dosyaya yazar. Farklı revizyonlardan gelen kaynaklarda önce farkları denetim tablosunda çözün.</li>
+</ul>
+<h4 id="netcad-paftasindan-okuma">Netcad paftasından okuma<a class="anchor" href="#netcad-paftasindan-okuma" aria-label="Bu başlığa bağlantı">#</a></h4>
+<p>Netpro'nun çizdirdiği plan ve boy profil katmanlarından güzergâh ve düşey geri kurulur; AutoKTB, <strong>Proje tanıt</strong>, güzergâhı dosyadan değiştirme ve Asistan aynı okuyucuyu kullanır.</p>
+<ul>
+<li><strong>Yatay:</strong> <code>PL_ALİNMAN</code> çizgileri ve <code>PL_KURP</code> yayları. Yön ve km <code>PL_TOTFKM</code> yazısından (PB / PS), o yoksa <code>PL_KM</code> km çizgilerinden alınır. Eksenin boyu ile yazılı km'ler tutmuyorsa eksen alınmaz, nedeni yazılır.</li>
+<li><strong>Düşey:</strong> <code>PR_ALINMAN</code> çizgileri. Kot <code>PR_KIYAS</code> çizgileri ile yanlarındaki kot yazılarından, yatay ölçek yazılı eğimlerden (%), km plandaki eksenden ya da km yazılarından bulunur. &quot;KM= / KOT=&quot; yazıları varsa sağlama yapılır.</li>
+<li><strong>Pafta kaydırılmış ya da ölçeklenmişse</strong> koordinatlar, çizimdeki koordinat ağından (<code>GRID</code> ve yanındaki değerler) geri çevrilir. Ağ yazılı değilse eksenin şekli ve boyu doğrudur ama yeri bilinmez: <strong>DİKKAT</strong> notu düşer.</li>
+<li>Çizimde birden çok eksen varsa boy profili olan, yoksa en uzun eksen alınır; ötekiler notta sayılır.</li>
 </ul>
 <h3 id="koridor-hedefleri-dever-ve-proje-referanslari">Koridor hedefleri, dever ve proje referansları<a class="anchor" href="#koridor-hedefleri-dever-ve-proje-referanslari" aria-label="Bu başlığa bağlantı">#</a></h3>
 <p><strong>Güzergâh / Kesit → Koridor Hedefleri</strong> (<code>KORIDORHEDEF</code>) için genişliği belirleyecek bir plan çizgisi seçin. Tip kesitin sol veya sağ adımını seçin ve gerekirse kot hedefi için bir boy profil belirtin. Program çizginin enkesitle kesiştiği noktadan genişliği, hedef eksene izdüşümünden kotu hesaplar. Bağlı çizgi değişince kesitler ve kübaj yeniden hesaplanır. Kesişmeyen ve eksik hedefler enkesit uyarılarında görülür.</p>
@@ -1856,7 +1898,7 @@
 <li>Gerçek API anahtarıyla henüz denenmedi.</li>
 </ul>
 </li>
-<li><strong>Asistan → Dosya ekle</strong> üzerinden işin idari, teknik ve özel şartnamelerini, hidroloji raporunu ve Excel cetvellerini ekleyin. Mevcut projeye kalıcı belge eklemek için <strong>Proje belgeleri</strong>ni açın.
+<li><strong>Asistan → Dosya ekle</strong> üzerinden proje paftanızı (DWG, DXF, NCZ) ekleyip &quot;bu paftadan güzergâhı ve düşeyi çıkar&quot; diyebilirsiniz: dosya bilgisayarınızda okunur, modele yalnız sonuç (km, kot, yarıçap) gider. <strong>Uygula</strong>'dan sonra KTB'yi Güzergâh / Kesit → <strong>KTB kaydet</strong> ile yazın. Aynı yerden işin idari, teknik ve özel şartnamelerini, hidroloji raporunu ve Excel cetvellerini ekleyin. Mevcut projeye kalıcı belge eklemek için <strong>Proje belgeleri</strong>ni açın.
 <ul>
 <li>Proje dosyasında saklanır (önce proje kaydedilmeli); Farklı kaydet'te yeni dosyaya da geçer.</li>
 <li>Metinli PDF sayfa sayfa okunur. Taranmış PDF için model hizmeti PDF okuma desteği sunmalıdır. İstek başına en fazla 100 sayfa ve oturum başına 20 MB taranmış belge gönderilir.</li>
@@ -1977,7 +2019,7 @@
 </li>
 <li><p><strong>Projeyi Asistan ile yürütme.</strong> <strong>Görevler</strong> işlem sonuçlarını ve güncellenecek teslim dosyalarını kaydeder. <strong>Parametrik bağlar</strong>, <strong>Şartname kuralları</strong>, <strong>Tasarım seçenekleri</strong>, <strong>Saha ölçüsü</strong> ve <strong>Proje referansları</strong> ayrıntıları için Rehber’de <strong>Asistanla bir işi yürütme</strong> bölümüne bakın.</p>
 </li>
-<li><p><strong>Model ayarları.</strong> Varsayılan hizmet OpenRouter üzerinden Qwen4'tür. <strong>Kendi sunucum</strong> için OpenAI uyumlu, <strong>Anthropic / uyumlu</strong> için Anthropic Messages uyumlu adres ve model adı kullanın. Gerekli anahtar Windows şifrelemesiyle saklanır. Sohbet, asistanın okuduğu belge içeriği ve kullandığı araç sonuçları paneldeki hizmete gider.</p>
+<li><p><strong>Model ayarları.</strong> Varsayılan hizmet OpenRouter üzerinden Qwen4'tür; aynı yerde DeepSeek V4.1 Flash da seçilebilir. <strong>DeepSeek (kendi API'si)</strong> kendi DeepSeek anahtarınızla doğrudan DeepSeek'e bağlanır ve en yeni Flash sürümünü kullanır. <strong>Kendi sunucum</strong> için OpenAI uyumlu, <strong>Anthropic / uyumlu</strong> için Anthropic Messages uyumlu adres ve model adı kullanın. Gerekli anahtar Windows şifrelemesiyle saklanır. Sohbet, asistanın okuduğu belge içeriği ve kullandığı araç sonuçları paneldeki hizmete gider.</p>
 </li>
 <li><p><strong>Sesle yazdırma.</strong> <strong>Sesle</strong> düğmesi Windows dikte özelliğini (Win+H) açar. Türkçe için Windows'ta Türkçe konuşma paketi gerekir.</p>
 </li>
@@ -2039,7 +2081,7 @@
 </tr>
 <tr>
 <td><strong>Kadastro</strong></td>
-<td><strong>İmar / kadastro koridoru</strong> (Koridor al, Koridor çiz, Koridoru kaldır) · <strong>Parsel işlemleri</strong> (Parsel Sorgu, Parsel al, Parsel koridoru, Kamulaştırma, Parselleri sil)</td>
+<td><strong>İmar / kadastro koridoru</strong> (Koridor al, Koridor çiz, Koridoru kaldır) · <strong>Parsel işlemleri</strong> (Parsel Sorgu, Parsel al, Çizgilerden parsel, Malik ve hisse, Parsel koridoru, Kamulaştırma, Parselleri sil)</td>
 </tr>
 <tr>
 <td><strong>Yardım</strong></td>
@@ -2200,12 +2242,12 @@
 <tbody>
 <tr>
 <td>Yatay güzergâh</td>
-<td>KTB &gt; LandXML &gt; plan-profil paftasındaki şöme tablosu &gt; paftanın planı (Civil 3D örnek çizgileri + yatay geometri bandı). Hiçbiri yoksa km'ler çizilmiş kesitlerden (planda eksen gerçek yerinde olmaz; kübaj yine doğru).</td>
+<td>KTB &gt; LandXML &gt; plan-profil paftasındaki şöme tablosu &gt; paftanın planı (Civil 3D örnek çizgileri + yatay geometri bandı) &gt; Netcad'in çizdirdiği plan. Hiçbiri yoksa km'ler çizilmiş kesitlerden (planda eksen gerçek yerinde olmaz; kübaj yine doğru).</td>
 <td></td>
 </tr>
 <tr>
 <td>Düşey güzergâh</td>
-<td>Pafta bandı (Civil 3D boy profil görünümü: &quot;DÜŞEY GEOMETRİ&quot; bandındaki Eğim / L) &gt; plan-profil paftası &gt; KTB / LandXML. KTB'nin düşeyi paftadan farklıysa <strong>DİKKAT</strong> notu (bir projede: KTB'nin düşeyi eskiydi, km 1–49'da 0.50 m fark).</td>
+<td>Pafta bandı (Civil 3D boy profil görünümü: &quot;DÜŞEY GEOMETRİ&quot; bandındaki Eğim / L) &gt; plan-profil paftası &gt; Netcad'in çizdirdiği boy profil (km aralığı güzergâhı tutuyorsa) &gt; KTB / LandXML. Hiçbirinde yoksa geçici düşey konur ve <strong>DİKKAT</strong> diye yazılır. KTB'nin düşeyi paftadan farklıysa <strong>DİKKAT</strong> notu (bir projede: KTB'nin düşeyi eskiydi, km 1–49'da 0.50 m fark).</td>
 <td></td>
 </tr>
 <tr>
@@ -2220,7 +2262,7 @@
 </tr>
 <tr>
 <td>Siyah</td>
-<td>Ölçü (NCZ, NCN, halihazır DWG; çizimdeki kotlu 3B yüzler üçgen model olarak) &gt; KSE &gt; paftadaki siyah kesitler.</td>
+<td>Ölçü (NCZ, NCN, halihazır DWG; çizimdeki kotlu 3B yüzler üçgen model olarak) &gt; KSE &gt; paftadaki siyah kesitler. Hiçbiri yoksa güzergâh, düşey ve tip kesit yine kurulur; kübaj &quot;hesaplanmadı&quot; diye bildirilir, siyah sonra <strong>Arazi Modeli → Siyah arazi</strong> ile eklenir.</td>
 <td></td>
 </tr>
 <tr>

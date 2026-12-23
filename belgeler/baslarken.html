@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.32" defer></script>
+<script src="../assets/js/config.js?v=0.99.33" defer></script>
 <script src="../assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.32</span>
+      <span class="ver" data-surum>0.99.33</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -445,7 +445,7 @@
 <li><strong>Taslak.</strong> Yeni ve düzenlenen nesneler pembe, eski konum ve silinen nesneler turuncu gösterilir. <strong>Taslağa git</strong> ile önizlemeye yakınlaşın. <strong>Uygula</strong> ile projeye alıp Ctrl+Z ile geri alabilirsiniz. <strong>Vazgeç</strong> taslağı bırakır.</li>
 <li><strong>Dosya ekle.</strong> NCZ, NCN, DWG, DXF ve Netcad proje takımını, DOCX, XLSX/XLS, PDF ve metin belgeleriyle birlikte seçin. <strong>Dosyaları incele</strong> ile belgelere dayanan yanıt isteyin. PDF sayfası, Excel sayfası veya Word madde başlığı mevcutsa kaynak olarak kullanılır. DOCX metni Word sayfalamasına bağlı değildir.</li>
 <li><strong>Proje taslağı kur.</strong> Ekli CAD ve ölçü dosyaları yerelde tanınır. Tanıma raporunda arazi, güzergâh, profil ve tip kesit kaynaklarını ve eksikleri kontrol edin. Elverişli veriyle tam taslak, eksik veriyle arazi veya çizim taslağı çıkar. <strong>Uygula</strong> ayrı proje penceresi açar. Eklenen belgeler yeni proje ilk kez kaydedilirken <code>.procad</code> dosyasına yazılır.</li>
-<li><strong>Model ayarları.</strong> <strong>Yardım → Genel Ayarlar</strong> içinde bağlantıyı seçin: <strong>OpenRouter · Qwen4</strong> (varsayılan, kendi OpenRouter anahtarınızla), <strong>Kendi sunucum</strong> (OpenAI uyumlu adres), <strong>Anthropic / uyumlu</strong> (kendi Anthropic anahtarınızla ya da Anthropic Messages uyumlu bir adresle) veya <strong>Kapalı</strong>. Sohbet, istenen belge içeriği ve araç sonuçları panelde gösterilen hizmete gider. Yerel taslak kurma için model bağlantısı gerekmez.</li>
+<li><strong>Model ayarları.</strong> <strong>Yardım → Genel Ayarlar</strong> içinde bağlantıyı seçin: <strong>OpenRouter</strong> (varsayılan, kendi OpenRouter anahtarınızla; model olarak Qwen4 ya da DeepSeek V4.1 Flash), <strong>DeepSeek (kendi API'si)</strong> (platform.deepseek.com'dan alınan kendi DeepSeek anahtarınızla; bakiyeniz oradan düşer), <strong>Kendi sunucum</strong> (OpenAI uyumlu adres), <strong>Anthropic / uyumlu</strong> (kendi Anthropic anahtarınızla ya da Anthropic Messages uyumlu bir adresle) veya <strong>Kapalı</strong>. Anahtarı yazdıktan sonra <strong>Çizim ve AutoKTB testi</strong> bağlantıyı örnek veriyle dener. Sohbet, istenen belge içeriği ve araç sonuçları panelde gösterilen hizmete gider. DeepSeek'in kendi API'sinde veriler Çin'deki sunucularda işlenir ve saklanır: hakediş, fiyat ve kişisel bilgi içeren belge eklemeyin. Yerel taslak kurma için model bağlantısı gerekmez.</li>
 <li><strong>Nokta işaretle.</strong> Planda seçilen konumlar N1, N2 gibi adlarla görünür. Nesne yakalama ayarları ve komut satırından <code>Y,X</code> girişi geçerlidir. “N1–N2 arasına çizgi çiz” veya “N1, N2 ve N3'ten yeni eksen kur” diyebilirsiniz. Seçili çizgiyi “N3 tarafına 2 metre paralelle” komutuyla da kullanabilirsiniz.</li>
 <li><strong>Saha paketi.</strong> Varsayılan paket etkin eksenin kübaj cetvelini, aplikasyon noktalarını, enkesit ve boy profil paftalarını ve imalat metrajını içerir. Sohbetten tüm eksenleri veya belirli çıktıları isteyebilirsiniz. Pencerede hedef klasör, biçimler ve dosya adları görülür. <strong>Yaz</strong> ile üretilir. Bekleyen taslağı önce uygulayın. Kaynak geometrisinde kalıp tanımı eksikse eksik aralıklar cetvelde belirtilir. Brüt menfez gövde kazısı ayrı satırdır.</li>
 <li><strong>Proje kararları.</strong> Debi, beton sınıfı ve ölçüm kuralı gibi kararları belge ve kaynak konumuyla onaylayın. <strong>Kaydet</strong> ile kararlar ve referans verilen ekli belge proje dosyasına yazılır. Yeni belgelerle karşılaştırırken eski kaynağa bağlı kararlar inceleme için listelenir.</li>

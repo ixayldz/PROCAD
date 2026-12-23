@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.32" defer></script>
+<script src="../assets/js/config.js?v=0.99.33" defer></script>
 <script src="../assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.32</span>
+      <span class="ver" data-surum>0.99.33</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -104,7 +104,7 @@
 <li><strong>Uydu altlığı</strong> yalnız ekranda gösterilir; pafta, PDF ve DWG / DXF çıktılarına girmez. Google ve Esri karoları sunucunun izin verdiği süreden uzun saklanmaz (internetsizken görünmeyebilir). Yakınlık en çok 22 (Google), 20 (Esri), 19 (OSM). WMS yalnız EPSG:3857 istekle çalışır.</li>
 <li><strong>DXF'e ölçü gerçek <code>DIMENSION</code> olarak yazılmaz</strong> (çizgi, ok ve yazı bloğu); dış referans DXF'te bağlı xref değil düz nesne olarak yazılır; tablo çizgi ve yazı olarak yazılır.</li>
 <li><strong>PLX'e</strong> yapı öğeleri, şev tablosunun ikinci bandı ve toplam yüksekliğe göre şev yazılmaz. Netcad PLX'inin <strong>Şevler</strong> ve <strong>Duvarlar</strong> sekmesi okunmaz; doluysa uyarı çıkar.</li>
-<li><strong>DWG / DXF açarken</strong> görüntü, OLE nesnesi, çoklu kılavuz, 3B katı ve blok içindeki tarama alınmaz; kaç tane atlandığı notlarda yazar. Çizim çizgisi tek kot taşır: uçları ayrı kotta çizgi kotsuz gelir. Arazi modelini <strong>Siyah arazi</strong> ile kurarsanız köşe kotları korunur.</li>
+<li><strong>DWG / DXF açarken</strong> görüntü, OLE nesnesi, çoklu kılavuz, 3B katı ve blok içindeki tarama alınmaz; kaç tane atlandığı notlarda yazar. 3B çizgi ve çoklu çizgi köşe köşe kotuyla gelir (kotu 0 olan köşe kotsuz sayılır).</li>
 <li><strong>HEC-RAS geometri dosyası</strong> HEC-RAS'ta açılarak henüz denenmedi; ilk kullanımda kesitleri HEC-RAS'ta kontrol edin. Debi ve sınır koşulları HEC-RAS'ta girilir.</li>
 <li><strong>Geçiş eğrisi (klotoid)</strong> KTB alanlarının anlamı spiralsiz örneklerden çıkarıldı; spiralli gerçek bir Netcad KTB ile doğrulanmalıdır.</li>
 </ul>
@@ -115,7 +115,7 @@
 <li><strong>Dış referans</strong> yerleştirilirken önizleme yoktur; <strong>yeniden yükleme geri alınmaz</strong>.</li>
 <li><strong>Önceki Pencere</strong> en çok 30 adımdır.</li>
 <li><strong>TABLO</strong> komutu güzergâh tablosudur; çizim tablosu <code>CIZELGE</code>'dir.</li>
-<li>Çizim araçlarında kot yalnız noktaya (ve tek kotlu çizgiye) yazılır; daire, yay ve düzenleme komutlarının noktaları kot taşımaz.</li>
+<li>Çizgi ve çoklu doğru köşe köşe kot taşır; daire ve yayın tek kotu vardır.</li>
 </ul>
 <h2 id="arazi-modeli">Arazi modeli<a class="anchor" href="#arazi-modeli" aria-label="Bu başlığa bağlantı">#</a></h2>
 <ul>

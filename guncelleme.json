@@ -1,22 +1,23 @@
 {
-  "surum": "0.99.32",
+  "surum": "0.99.33",
   "tarih": "2026-12-23",
-  "ad": "ProCAD-0.99.32-kurulum.exe",
-  "boyut": 102678021,
-  "sha256": "30D9E685EFF9C39B7FA0FA304E3F809162AEE4F89241D8636AB387730990CEA5",
-  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.32/ProCAD-0.99.32-kurulum.exe",
+  "ad": "ProCAD-0.99.33-kurulum.exe",
+  "boyut": 102866719,
+  "sha256": "CFC922C180576A6D40507691E8C49F92D832FC7F90C46D620953D78848A391A4",
+  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.33/ProCAD-0.99.33-kurulum.exe",
   "notlar": [
-    "Kazı tip kesitinin üstüne aynı km'lerde duvar, taban betonu ve dolgular çizilebiliyor (USTTIPKESIT). Temel altı dolgu kendiliğinden hesaplanıyor; dolgular isteğe bağlı.",
-    "Duvar arkası dolgunun üstü çizilen bir çizgi ya da sahadaki dolgu sonrası alım olabiliyor.",
-    "Müteahhidin ve kontrolün kazı sonrası alımları aynı km'lerde üst üste geliyor, farkları km km yazılıyor, Excel'e çıkıyor (KESITKARSILASTIR).",
-    "Ödeme esası seçiliyor: proje kazısıyla sınırlı ya da siyah ile kazı sonrası ölçü arasının tamamı.",
-    "Araya kesit eklemek kolaylaştı: km yazarak, iki km arasına aralıkla ya da planda göstererek. Tip kesit aralığının içine başka tip kesit konabiliyor.",
-    "Excel, CSV ya da TXT'den sütun seçerek nokta alma (EXCELNOKTA); yalnız seçileni kaydetme (SECILENIKAYDET).",
-    "Katman birleştirme, boş katmanları silme, katmanı öne ya da arkaya alma.",
-    "Nesne türüne göre seçme (TURESEC), çizgiye köşe ekleme (KOSEEKLE), koordinat etiketi (KOORDINATETIKETI), ortofoto saydamlığı (RASTERSAYDAM).",
-    "Çizim DXF ya da DWG olarak kaydedilince nokta ve çizgilerin kotu da yazılıyor (eskiden 0 yazılıyordu).",
-    "Windows'ta ondalık simgesi noktaya çevrilmişse büyük sayılar artık 19,157.11 diye yazılıyor (eskiden 19.157.11 görünüyordu).",
-    "Yeni seçenekleri kullanmadığınız sürece eski projelerin kübajı değişmez."
+    "Çizginin her köşesi ayrı kot taşıyabiliyor (3B çizgi). Kotlar tabloda görülür, elle yazılır, modelden alınır ya da aradan hesaplanır (KOSEKOT).",
+    "Kesme, uzatma, kırma, birleştirme, köşe ekleme ve paralel gibi düzenlemeler köşe kotlarını koruyor; nokta kotuna yakalanarak çizilen çizgi kotlu oluyor.",
+    "DWG, DXF ve NCZ'deki 3B çizgiler köşe kotlarıyla geliyor; DXF ve DWG'ye de kotlu yazılıyor. Kotlu çizgi üçgenlemede kırık çizgi olabiliyor.",
+    "Çizgiyi modele yapıştırma (CIZGIYAPISTIR) sonucu artık çizimde de kalabiliyor: \"Çizgileri kotlu yap\".",
+    "Kadastro paftasındaki çizgi ve numaralardan toplu parsel (CIZGIPARSEL). Sınır katmanı ve ada numaraları kendiliğinden önerilir; belirsiz yerler tahmin edilmez, listelenir.",
+    "Kamulaştırma tablosunda kalan alan eksenin solu ve sağı diye ayrı yazıyor.",
+    "Parsellere malik, hisse ve tapu alanı girilebiliyor ya da Excel'den alınıyor (MALIK); kamulaştırma tablosu her hisseye düşen alanı da veriyor.",
+    "Netcad Netpro'nun çizdirdiği plan ve boy profilden (NCZ, DWG, DXF) güzergâh ve düşey okunuyor; pafta ölçeklenip kaydırılmışsa koordinat ağından geri çevriliyor (AutoKTB, Proje tanıt, Asistan).",
+    "Yalnız proje paftası verildiğinde de proje kuruluyor: güzergâh, düşey ve tip kesit gelir, siyah arazi sonra eklenir.",
+    "Asistan: \"0+100 ile 0+300 arasını 20 cm indir\" artık tam o aralığı indiriyor, dışarısı değişmiyor; çizgilerin ekseni hangi km'de kestiğini kesin söylüyor.",
+    "Asistan artık DeepSeek ile de çalışıyor: kendi DeepSeek anahtarınızla doğrudan ya da OpenRouter üzerinden (Yardım, Genel Ayarlar).",
+    "Eski projelerin kübajı değişmez."
   ],
-  "imza": "u+oYBLphzLSvnDhOlACmffsyYwn6+94vAE27alsnAsdJT3/xd6n+AxPMSyXvyRtgMu9Tkr1+HFxZQlsHn9Wsxw=="
+  "imza": "OPmDQ5co7PoQsvZs023G3UaqcZew7xz3yYoQNhvO3nSyP2x1OAL06dHDt0/Sph4M6rfu/xDbFihvxr81RS4hgA=="
 }

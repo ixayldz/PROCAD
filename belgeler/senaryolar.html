@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.32" defer></script>
+<script src="../assets/js/config.js?v=0.99.33" defer></script>
 <script src="../assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.32</span>
+      <span class="ver" data-surum>0.99.33</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -1046,13 +1046,15 @@
 <li><strong>Parsel Sorgu:</strong> TKGM Parsel Sorgu sitesini ProCAD içinde, hattın geçtiği yerde açar. <strong>Km</strong> kutusu ve ◄ ► ile siteyi eksen boyunca yürütürsünüz; parsele tıklayıp sitenin <strong>İndir</strong> → KML ya da GeoJSON düğmesiyle indirin, parsel kendiliğinden projeye alınır. Program siteye kendisi tıklamaz. Windows'ta Microsoft Edge WebView2 Runtime gerekir.</li>
 <li><strong>Parselleri KML kaydet</strong> ile projeye alınmış parselleri seçip tek KML dosyasına yazın. Bu düğme Kadastro sekmesinde ve Parsel Sorgu penceresinde bulunur. Ctrl, Shift ya da <strong>Tümünü seç</strong> ile birden çok parsel seçebilirsiniz. KML koordinatları proje projeksiyonundan WGS84'e dönüştürülür.</li>
 <li>Kadastro Müdürlüğünden aldığınız sayısal veri (NCZ / DXF / DWG) <strong>Araçlar → Yardımcı İşlemler → Altlık çizgileri al</strong> ile gelir; katman adı KADASTRO / PARSEL ise rolü kendiliğinden parsel olur. Shape (.shp) <code>SHPOKU</code> komutuyla çizim ya da kot olarak alınır; parsel tablosu için QGIS'te GeoJSON'a çevirin.</li>
+<li><strong>Çizgilerden parsel</strong> (komut <code>CIZGIPARSEL</code>): çizim olarak gelen kadastro paftasında sınırların kapattığı her alan, içindeki numarayla parsel olur (<code>125/48</code> ya da yalnız <code>48</code>). Sınır katmanı ve ada yazısı (paftada çoğunlukla parselden büyük yazılır) kendiliğinden önerilir. Adası bulunamayan parsellerde birini seçip <strong>Bitişiklerini seç</strong> deyin, ada numarasını bir kez yazın. Numarası olmayan ya da birden çok olan alanlar <strong>Alınmayanlar</strong> sekmesinde kalır; çift tıklayınca planda gösterilir.</li>
+<li><strong>Malik ve hisse</strong> (komut <code>MALIK</code>): malikleri elle yazın ya da <strong>Excel'den al…</strong> ile getirin (<em>Ada, Parsel, Malik, Baba adı, Hisse</em> ya da <em>Pay, Payda</em> başlıklı). <strong>Boş liste kaydet…</strong> parselleri yazılı doldurulacak listeyi verir.</li>
 </ul>
 </li>
 <li><strong>Parsel koridoru:</strong> eksenin soluna ve sağına genişlik verin (varsayılan 100 + 100 m); koridorla kesişen parselleri listeler (alan, yüzde, km aralığı, yan). <strong>Koridor sınırını çiz</strong> sınırı çizime ekler; <strong>Koridor dışındakileri sil</strong> gereksiz parselleri atar; <strong>Listeyi kopyala</strong> Excel'e yapışır.</li>
-<li><strong>Kadastro → Parsel işlemleri → Kamulaştırma</strong> (komut <code>KAMULASTIRMA</code>, <code>KAMU</code>): proje izinin (sol ve sağ şev uçları arası, istenirse emniyet şeridiyle) hangi parseli ne kadar aldığını tablolar: tapu alanı, alan, <strong>alınan</strong>, <strong>kalan</strong>, %, bölünüyor mu, km aralığı, yan. Üstte iz alanı, parselsiz kısım, tam ve kısmen alınan parsel sayısı özetlenir. <strong>Sınırı çiz</strong> (KAMULASTIRMA_SINIRI katmanı), <strong>Excel…</strong>, <strong>Listeyi kopyala</strong>. Sol / sağ emniyet şeridi ve km aralığı verilip <strong>Hesapla</strong>'ya basılır.</li>
+<li><strong>Kadastro → Parsel işlemleri → Kamulaştırma</strong> (komut <code>KAMULASTIRMA</code>, <code>KAMU</code>): proje izinin (sol ve sağ şev uçları arası, istenirse emniyet şeridiyle) hangi parseli ne kadar aldığını tablolar: tapu alanı, alan, eksenin <strong>solunda kalan</strong>, <strong>alınan</strong>, <strong>sağında kalan</strong>, %, bölünüyor mu, km aralığı, yan. İkinci sekme <strong>malik ve hisse</strong> cetvelidir: her malikin hissesine düşen kamulaştırma alanı. Üstte iz alanı, parselsiz kısım, tam ve kısmen alınan parsel sayısı özetlenir. <strong>Sınırı çiz</strong> (KAMULASTIRMA_SINIRI katmanı), <strong>Excel…</strong>, <strong>Listeyi kopyala</strong>. Sol / sağ emniyet şeridi ve km aralığı verilip <strong>Hesapla</strong>'ya basılır.</li>
 <li><strong>Parselleri sil</strong> (Kadastro → Parsel işlemleri) projedeki parselleri ve ada/parsel yazılarını kaldırır. Aynı katmana elle çizdikleriniz silinmez.</li>
 </ol>
-<p>Dikkat: Parsel Sorgu verisi bilgilendirme amaçlıdır. Resmî kamulaştırma planı Kadastro Müdürlüğünün onaylı verisine dayanmalıdır; mülkiyet (malik) bilgisi bu veride yoktur.</p>
+<p>Dikkat: Parsel Sorgu verisi bilgilendirme amaçlıdır. Resmî kamulaştırma planı Kadastro Müdürlüğünün onaylı verisine dayanmalıdır; mülkiyet (malik) bilgisi bu veride yoktur, tapudan alınan listeyle girilir.</p>
 <h3 id="f5-hidrolik-kanal-boyutlandirma-su-yuzu-taskin">F5. Hidrolik: kanal boyutlandırma, su yüzü, taşkın<a class="anchor" href="#f5-hidrolik-kanal-boyutlandirma-su-yuzu-taskin" aria-label="Bu başlığa bağlantı">#</a></h3>
 <ul>
 <li><strong>Kanal boyutlandır</strong> (Hidrolik → Proje tasarımı): <strong>Debi dosyasından al…</strong> düğmesiyle hidroloji tablosunu (Excel / CSV / PDF) okutabilirsiniz; Q2…Q10000 sütunları tanınır. Eğim ve duvar yüksekliği için en az / en çok sınır verip aday kesitleri (b, H, h100, h500, V, hava payı, Fr, beton ve taş metrajı, durum) karşılaştırırsınız. Hava payı DSİ şartnamesindeki ∆h = 0.60 + 0.036·V·h^⅓ bağıntısıyla hesaplanır. <strong>Uygula</strong> tip kesidi bütün güzergâha yazar. Bu bir ön tasarımdır.</li>
@@ -1761,6 +1763,10 @@
 <tr>
 <td>Çizgiye noktalardan kot vermek</td>
 <td><code>CIZGIKOTAL</code></td>
+</tr>
+<tr>
+<td>Çizginin köşe kotlarını görmek, değiştirmek, modelden almak (3B çizgi)</td>
+<td><code>KOSEKOT</code></td>
 </tr>
 <tr>
 <td>Excel, CSV ya da TXT'den nokta almak (sütunları seçerek)</td>

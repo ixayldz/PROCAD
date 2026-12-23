@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
 <link rel="stylesheet" href="assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="assets/js/config.js?v=0.99.32" defer></script>
+<script src="assets/js/config.js?v=0.99.33" defer></script>
 <script src="assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="index.html" aria-label="ProCAD ana sayfa">
       <img src="assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.32</span>
+      <span class="ver" data-surum>0.99.33</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -97,7 +97,8 @@
               <td>
                 <p>Yalnızca <strong>Yardım → Genel Ayarlar</strong> içinde bir model bağlantısı kurarsanız çalışır. Veri, seçtiğiniz bağlantıya gider ve o hizmetin koşullarına tabidir:</p>
                 <ul>
-                  <li><strong>OpenRouter (varsayılan):</strong> kendi OpenRouter anahtarınızla Qwen modeli. İstekler openrouter.ai üzerinden modeli çalıştıran sağlayıcıya iletilir. ProCAD her istekte, kullanıcı verisi toplayan sağlayıcıların kullanılmamasını ister.</li>
+                  <li><strong>OpenRouter (varsayılan):</strong> kendi OpenRouter anahtarınızla Qwen ya da DeepSeek modeli. İstekler openrouter.ai üzerinden modeli çalıştıran sağlayıcıya iletilir. ProCAD her istekte, kullanıcı verisi toplayan sağlayıcıların kullanılmamasını ister.</li>
+                  <li><strong>DeepSeek (kendi API'si):</strong> kendi DeepSeek anahtarınızla. İstekler doğrudan DeepSeek'e (api.deepseek.com) gider; DeepSeek, verileri Çin'de işleyip sakladığını bildirir ve girdilerin geliştirmede kullanılmayacağını açıkça belirtmez.</li>
                   <li><strong>Kendi sunucum:</strong> adresini sizin yazdığınız sunucu.</li>
                   <li><strong>Anthropic / uyumlu:</strong> kendi Anthropic anahtarınızla Anthropic ya da adresini yazdığınız uyumlu bir hizmet.</li>
                   <li><strong>Kapalı:</strong> hiçbir modele istek yapılmaz; yerel araçlar çalışır.</li>
@@ -123,7 +124,7 @@
 
       <h2>Sorular</h2>
       <p>Gizlilikle ilgili sorularınız için <a href="iletisim.html">İletişim</a> sayfasındaki kanalları kullanın.</p>
-      <p class="muted" style="font-size:.9rem">Son güncelleme: 22 Aralık 2026</p>
+      <p class="muted" style="font-size:.9rem">Son güncelleme: 23 Aralık 2026</p>
     </div>
   </section>
 </main>
