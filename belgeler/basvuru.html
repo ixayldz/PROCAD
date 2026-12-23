@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.31" defer></script>
+<script src="../assets/js/config.js?v=0.99.32" defer></script>
 <script src="../assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.31</span>
+      <span class="ver" data-surum>0.99.32</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -649,7 +649,24 @@
 <ul>
 <li><strong>Enkesitte</strong> her yüzey kendi renginde çizgi olarak çıkar, yanında <strong>lejant</strong> durur; lejanttaki yüzeye <strong>sağ tık ile gizlenir / gösterilir</strong>.</li>
 <li><strong>Netcad çıktısında</strong> her ek yüzey <strong>ayrı bir KSE</strong> dosyası olur.</li>
-<li>Ek yüzeyler dolgu bölgelerinde alt veya üst sınır olarak kullanılabilir (aşağıda).</li>
+<li>Ek yüzeyler dolgu bölgelerinde alt veya üst sınır, duvar arkası dolguda üst sınır olarak kullanılabilir (aşağıda).</li>
+</ul>
+<h3 id="alimlari-karsilastirma-ve-odeme-esasi-kubaj-cikti-alimlari-k">Alımları karşılaştırma ve ödeme esası (Kübaj / Çıktı → Alımları karşılaştır, komut: KESITKARSILASTIR)<a class="anchor" href="#alimlari-karsilastirma-ve-odeme-esasi-kubaj-cikti-alimlari-k" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>Müteahhidin kazı sonrası, kontrolün kazı sonrası ve dolgu sonrası alımları aynı güzergâhta, aynı km'lerde kesitlenir. Kaynak üçgen model (NCZ), nokta (NCN / TXT), DWG / DXF ya da hazır enkesit (KSE) olabilir.</p>
+<ul>
+<li><strong>Özet:</strong> her alımın yapılan kazısı, proje içinde kalanı, proje dışına taşanı, kalan kazı.</li>
+<li><strong>İki kesitin arası:</strong> siyah, proje kazısı ve alımlardan seçilen ikisinin km km alanı, hacmi ve eksendeki kot farkı. Hacim projenin hacim yöntemiyle hesaplanır; bir alımın örtmediği aralık hacme katılmaz ve yazılır.</li>
+<li><strong>Ödeme esası:</strong> hakedişin hangi alımdan ve nasıl ödeneceği. Varsayılan proje kazısıyla sınırlıdır; istenirse siyah ile kazı sonrası ölçü arasının tamamı ödenir. İkincisi cetvelin hesap yazısında görünür.</li>
+<li><strong>Excel:</strong> karşılaştırma ve alımların özeti ayrı sayfalarda.</li>
+</ul>
+<h3 id="ust-tip-kesit-duvar-taban-betonu-dolgular-guzergah-kesit-ust">Üst tip kesit: duvar, taban betonu, dolgular (Güzergâh / Kesit → Üstüne duvar / taş dolgu, komut: USTTIPKESIT)<a class="anchor" href="#ust-tip-kesit-duvar-taban-betonu-dolgular-guzergah-kesit-ust" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>Kazı tip kesitinin üstüne, aynı km'lerde istediğiniz kadar tip çizilir. Proje kazısı ve dolgusu değişmez; her tip ayrı metraj kalemidir.</p>
+<ul>
+<li><strong>Kapalı şekil:</strong> duvar, taban betonu, istifli taş. Ölçüyle ya da kesitte tıklayarak girilir.</li>
+<li><strong>Temel altı dolgu:</strong> çizilmez. Duvar ve taban şekillerinin altı ile kazı çizgisi arasından kendiliğinden hesaplanır.</li>
+<li><strong>Dolgu üst çizgisi (duvar arkası dolgu):</strong> yalnız dolgunun üstü verilir; içte duvara, dışta kazı şevine uzar. Üst sınır sahada ölçülen dolgu sonrası alım da olabilir.</li>
+<li><strong>Alt sınır:</strong> proje kazı çizgisi ya da kazı sonrası ölçü.</li>
+<li>Dolguların hepsi isteğe bağlıdır; projede yoksa eklenmez. Çakışan yer iki kez sayılmasın diye <strong>Duvarla çakışan kısmı kes</strong> seçilir; seçilmezse uyarı çıkar.</li>
 </ul>
 <h3 id="dolgu-bolgeleri-kubaj-grubu-dolgu-bolgeleri-komut-dolgubolge">Dolgu bölgeleri (Kübaj grubu → Dolgu bölgeleri, komut: DOLGUBOLGE)<a class="anchor" href="#dolgu-bolgeleri-kubaj-grubu-dolgu-bolgeleri-komut-dolgubolge" aria-label="Bu başlığa bağlantı">#</a></h3>
 <p>Duvar arkası taş dolgu gibi, tip kesitte olmayan ama ayrı metraj gerektiren bölgeleri tanımlar. Her bölgenin <strong>adı, rengi, km aralığı ve tarafı</strong> (sol / sağ) vardır; sınırları dört yönden verilir:</p>
@@ -1084,6 +1101,22 @@
 <td>Katman değiştir, tıklanan çizimi sil</td>
 </tr>
 <tr>
+<td>KATMANBIRLESTIR, BOSKATMANSIL, KATMANONE, KATMANARKAYA</td>
+<td>Katmanları birleştir, boş katmanları sil, katmanı öne ya da arkaya al</td>
+</tr>
+<tr>
+<td>EXCELNOKTA (NOKTAAKTAR), SECILENIKAYDET</td>
+<td>Excel / metinden sütun seçerek nokta al; yalnız seçileni kaydet</td>
+</tr>
+<tr>
+<td>TURESEC (SECIMSUZGECI), KOSEEKLE, KOORDINATETIKETI (KOORDINATYAZ)</td>
+<td>Türe göre seç, çizgiye köşe ekle, noktanın koordinatını yaz</td>
+</tr>
+<tr>
+<td><code>RASTERSAYDAM 60</code></td>
+<td>Ortofoto ve altlık görüntülerin görünürlüğü %</td>
+</tr>
+<tr>
 <td>MESAFE (UZAKLIK, DI), ALAN (AA, ALANSOR), OZELLIK (OZ, OBJEOZELLIKLERI)</td>
 <td>Ölçme araçları, obje özellikleri</td>
 </tr>
@@ -1134,6 +1167,22 @@
 <tr>
 <td><code>ARALIK 10</code></td>
 <td>Kesit aralığını 10 m yap (değersiz: pencereyi açar)</td>
+</tr>
+<tr>
+<td><code>KESITEKLE 0+125</code></td>
+<td>Araya kesit ekle (değersiz: pencereyi açar; liste ya da iki km arası)</td>
+</tr>
+<tr>
+<td><code>KESITGOSTER</code></td>
+<td>Planda gösterilen yere kesit ekle</td>
+</tr>
+<tr>
+<td>USTTIPKESIT (DUVARTIPI, TASDOLGU)</td>
+<td>Kazı tip kesitinin üstüne duvar, taban betonu, temel altı ve duvar arkası dolgu</td>
+</tr>
+<tr>
+<td>KESITKARSILASTIR (ALIMKARSILASTIR, KONTROLALIMI, ODEMEESASI)</td>
+<td>Alımları karşılaştır, ödeme esasını seç</td>
 </tr>
 <tr>
 <td><code>KURPARALIK 10</code></td>
@@ -2132,7 +2181,7 @@
 <li><strong>yapılan</strong> kazı (siyah–kazı sonrası)</li>
 <li><strong>kalan</strong> kazı (kazı sonrası yüzeyi proje kotunun üstünde)</li>
 <li><strong>aşırı</strong> kazı (kazı sonrası yüzeyi proje kotunun altında)</li>
-<li><strong>hakedişe giren</strong> kazı: proje çizgisinin içinde yapılan kazı. Proje çizgisi proje tabanı ve tip kesitteki kazı şevinden oluşur (arazide açılan şev için Kübaj / Çıktı → Kübaj → Arazi şevi). Proje tabanından geniş ya da derin açılan kısım girmez.</li>
+<li><strong>hakedişe giren</strong> kazı: proje çizgisinin içinde yapılan kazı (ödeme esası ölçülen kazının tamamı seçildiyse yapılanın hepsi). Proje çizgisi proje tabanı ve tip kesitteki kazı şevinden oluşur (arazide açılan şev için Kübaj / Çıktı → Kübaj → Arazi şevi). Proje tabanından geniş ya da derin açılan kısım girmez.</li>
 </ul>
 </li>
 <li>Onaylanan kübaja da girer. &quot;Yapılan iş&quot; onayı ve kübaj cetveli hakedişe giren kazıyı gösterir.</li>

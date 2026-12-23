@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.31" defer></script>
+<script src="../assets/js/config.js?v=0.99.32" defer></script>
 <script src="../assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.31</span>
+      <span class="ver" data-surum>0.99.32</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -275,6 +275,18 @@
 <td><code>GIT Y X</code></td>
 <td>Planı koordinata götür ve arazi kotunu yaz</td>
 </tr>
+<tr>
+<td><code>EXCELNOKTA</code> (<code>NOKTAAKTAR</code>)</td>
+<td>Excel, CSV ya da TXT'den nokta al: başlangıç satırı ve sütunlar seçilir</td>
+</tr>
+<tr>
+<td><code>SECILENIKAYDET</code> (<code>SECILENKAYDET</code>)</td>
+<td>Yalnız seçilen nesneleri dosyaya yaz</td>
+</tr>
+<tr>
+<td><code>KOORDINATETIKETI</code> (<code>KOORDINATYAZ</code>)</td>
+<td>Gösterilen noktanın adını, Y, X ve kotunu kılavuz çizgisiyle yaz</td>
+</tr>
 </tbody>
 </table></div>
 <h2 id="duzenle-ve-yakalama">Düzenle ve yakalama<a class="anchor" href="#duzenle-ve-yakalama" aria-label="Bu başlığa bağlantı">#</a></h2>
@@ -305,6 +317,26 @@
 <tr>
 <td><code>KATMAN</code> (<code>TABAKA</code>, <code>KATMANDEGISTIR</code>, <code>TABAKADEGISTIR</code>)</td>
 <td>Seçilen nesnelerin katmanını değiştir</td>
+</tr>
+<tr>
+<td><code>TURESEC</code> (<code>SECIMSUZGECI</code>)</td>
+<td>Nesne türüne ve tabakaya göre seç; <code>TURESEC KAPAT</code> süzgeci kaldırır</td>
+</tr>
+<tr>
+<td><code>KATMANBIRLESTIR</code> (<code>TABAKABIRLESTIR</code>)</td>
+<td>Seçilen katmanları tek katmanda birleştir</td>
+</tr>
+<tr>
+<td><code>BOSKATMANSIL</code> (<code>BOSTABAKASIL</code>)</td>
+<td>Nesnesi olmayan katmanları sil</td>
+</tr>
+<tr>
+<td><code>KATMANONE</code> (<code>TABAKAONE</code>), <code>KATMANARKAYA</code> (<code>TABAKAARKAYA</code>)</td>
+<td>Seçilen nesnelerin katmanını en öne / en arkaya al</td>
+</tr>
+<tr>
+<td><code>KOSEEKLE</code> (<code>COKLUDOGRUKOSEEKLE</code>)</td>
+<td>Çoklu doğrunun tıklanan kenarına köşe ekle</td>
 </tr>
 <tr>
 <td><code>YONDEGISTIR</code> (<code>YON</code>)</td>
@@ -356,6 +388,10 @@
 <tr>
 <td><code>KATMANYONETICISI</code> (<code>TY</code>)</td>
 <td>Katman yöneticisi penceresi</td>
+</tr>
+<tr>
+<td><code>RASTERSAYDAM 60</code> (<code>ORTOFOTOSAYDAM</code>)</td>
+<td>Ortofoto ve altlık görüntülerin görünürlüğü (%)</td>
 </tr>
 <tr>
 <td><code>PLANG</code> (<code>PLANEKRANI</code>)</td>
@@ -571,6 +607,10 @@
 <td>Tip kesit editörü</td>
 </tr>
 <tr>
+<td><code>USTTIPKESIT</code> (<code>DUVARTIPI</code>, <code>TASDOLGU</code>, <code>TIPKESITUSTU</code>)</td>
+<td>Kazı tip kesitinin üstüne aynı km'lerde duvar, taban betonu, temel altı ve duvar arkası dolgu</td>
+</tr>
+<tr>
 <td><code>ARALIK 10</code></td>
 <td>Kesit aralığını 10 m yap (değersiz: pencereyi açar)</td>
 </tr>
@@ -581,6 +621,14 @@
 <tr>
 <td><code>KMLISTE</code></td>
 <td>Km listesi</td>
+</tr>
+<tr>
+<td><code>KESITEKLE 0+125</code> (<code>ARAYAKESIT</code>)</td>
+<td>Araya kesit ekle: tek km, <code>;</code> ile liste; km yazılmazsa pencere açılır (iki km arası düzenli kesit, kendi tip kesiti)</td>
+</tr>
+<tr>
+<td><code>KESITGOSTER</code> (<code>PLANDANKESIT</code>)</td>
+<td>Planda gösterilen yere kesit ekle</td>
 </tr>
 <tr>
 <td><code>KURPARALIK 10</code> (<code>KURPTASIKKESIT</code>)</td>
@@ -640,6 +688,10 @@
 <tr>
 <td><code>YUZEYLER</code> (<code>EKYUZEY</code>)</td>
 <td>Ek ölçü yüzeyleri</td>
+</tr>
+<tr>
+<td><code>KESITKARSILASTIR</code> (<code>ALIMKARSILASTIR</code>, <code>KONTROLALIMI</code>, <code>ODEMEESASI</code>)</td>
+<td>Müteahhit, kontrol ve dolgu sonrası alımları karşılaştır; ödeme esasını seç</td>
 </tr>
 <tr>
 <td><code>TOPLU</code> (<code>TOPLUCIKTI</code>)</td>
