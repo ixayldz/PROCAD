@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.33" defer></script>
+<script src="../assets/js/config.js?v=0.99.34" defer></script>
 <script src="../assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.33</span>
+      <span class="ver" data-surum>0.99.34</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -790,7 +790,17 @@
 <li><strong>Ödeme esası yap</strong> hakedişin hangi alımdan hesaplanacağını değiştirir (ör. kontrolün alımı). Önceki alım silinmez, listede kalır.</li>
 </ul>
 <h3 id="c5-kazi-sonrasi-yuzeyini-siyahla-karsilastirmak">C5. Kazı sonrası yüzeyini siyahla karşılaştırmak<a class="anchor" href="#c5-kazi-sonrasi-yuzeyini-siyahla-karsilastirmak" aria-label="Bu başlığa bağlantı">#</a></h3>
-<p><strong>Arazi Modeli → Analiz → Yüzey karşılaştır…</strong> siyah modeli başka bir modelle (NCZ, nokta dosyası, DWG ya da varsa kazı sonrası yüzeyi) karşılaştırır: aynı üçgen oranı, ızgarada kot farkı (ortalama, karesel ortalama, en büyük), 10 cm'den farklı alan, en farklı 10 yer ve iki yüzey arası hacim. Kazı sonrası ile karşılaştırınca &quot;üstünde&quot; hacim yapılan kazıdır. Karşılaştırmadan sonra planda <strong>Fark haritası</strong> katmanı açılır: kırmızı siyahın yukarıda olduğu yer (kazı), mavi aşağıda (dolgu).</p>
+<p><strong>Arazi Modeli → Analiz → Yüzey karşılaştır…</strong> siyah modeli başka bir modelle (NCZ, nokta dosyası, DWG, LAS ya da varsa kazı sonrası ve ek alımlar) karşılaştırır: aynı üçgen oranı, ızgarada kot farkı (ortalama, karesel ortalama, en büyük), 10 cm'den farklı alan, en farklı 10 yer ve iki yüzey arası hacim. Kazı sonrası ile karşılaştırınca &quot;üstünde&quot; hacim yapılan kazıdır. Karşılaştırmadan sonra planda <strong>Fark haritası</strong> katmanı açılır: kırmızı siyahın yukarıda olduğu yer (kazı), mavi aşağıda (dolgu).</p>
+<h3 id="c5b-guzergahsiz-hacim-cizilen-alan-kot-kot-yigin-ucuncu-alim">C5b. Güzergâhsız hacim: çizilen alan, kot kot, yığın, üçüncü alım<a class="anchor" href="#c5b-guzergahsiz-hacim-cizilen-alan-kot-kot-yigin-ucuncu-alim" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p><strong>Arazi Modeli → Analiz → Hacim hesabı</strong> (ya da <code>HACIM</code>). Baraj, gölet, malzeme ocağı ve depo sahası gibi güzergâhı olmayan yerler içindir.</p>
+<ol>
+<li>Hesaplanacak yerin çevresini kapalı çizgiyle çizin; isterseniz içine adını yazın (&quot;Ocak 1&quot;).</li>
+<li><code>HACIM</code> yazın, <strong>İlk yüzey</strong> ve <strong>Son yüzey</strong>i seçin (ör. &quot;2. alım&quot; → &quot;3. alım&quot;). Listede olmayan alımı <strong>Yüzey ekle, düzenle…</strong> ile ekleyin; LAS / LAZ da olur.</li>
+<li><strong>Planda alan seç…</strong> deyin, çizgilere tıklayın, sağ tıkla bitirin. Pencere sonuçla geri gelir.</li>
+<li><strong>Kot kot tablo</strong> için aralığı yazın (ör. 1 m). Basamaklı kazıda basamak yüksekliğini ve <strong>Başlangıç kotu</strong>nu verin.</li>
+<li><strong>Excel…</strong> ile kaydedin.</li>
+</ol>
+<p><strong>Yığın hacmi (tek ölçüm varsa):</strong> yığının çevresini, zemine değdiği yerden çizin. İlk yüzey olarak <strong>Yığın tabanı (alanın kenar kotlarından)</strong>, son yüzey olarak ölçtüğünüz modeli seçin; &quot;Dolgu&quot; sütunu yığının hacmidir. Yığını LAS / LAZ'dan alıyorsanız <strong>Zemin seçimi</strong>nde &quot;Yalnız seçilen sınıflar&quot; deyin (sınıflanmamış bulutta 0 ve 1): zemin süzgeci yığını bina gibi ayıklar, hacim eksik çıkar.</p>
 <h3 id="c6-kubaji-onaylamak-yapilan-is">C6. Kübajı onaylamak (yapılan iş)<a class="anchor" href="#c6-kubaji-onaylamak-yapilan-is" aria-label="Bu başlığa bağlantı">#</a></h3>
 <ol>
 <li>Projeyi kaydedin.</li>
@@ -1153,6 +1163,7 @@
 <ul>
 <li><strong>Siyah arazi olarak kur:</strong> mevcut durum modeli olur (kübaj bu modelden hesaplanır).</li>
 <li><strong>Kazı sonrası olarak kur:</strong> yapılan / kalan / aşırı kazı sütunları dolar (Senaryo C).</li>
+<li><strong>Ek alım olarak kur:</strong> üçüncü ve sonraki uçuşlar. Siyah ve kazı sonrası değişmez; iki uçuş arası hacim <code>HACIM</code> ile alınır (C5b).</li>
 <li><strong>Yalnız 3B'de göster:</strong> model kurmadan <strong>Araçlar → 3D → 3B görünüm</strong>'de gösterir. 3B'de &quot;Nokta bulutu&quot; kutusu ve renk seçimi (Sınıfa göre, Kota göre, Dosya rengi (RGB)) çıkar; en çok 2 milyon nokta gösterilir.</li>
 </ul>
 </li>
@@ -1690,6 +1701,10 @@
 <tr>
 <td>Tek üçgen, toplu nokta eklemek</td>
 <td><code>UCGENEKLE</code>, <code>COKLUNOKTAEKLE</code></td>
+</tr>
+<tr>
+<td>İki yüzey arası hacim: çizilen alanda, kot kot, yığın tabanıyla</td>
+<td><code>HACIM</code></td>
 </tr>
 <tr>
 <td>Taban kotuna göre hacim, eğimli yüzey alanı, iki yüzeyin kot farkı</td>

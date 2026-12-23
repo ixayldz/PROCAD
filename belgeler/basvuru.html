@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.33" defer></script>
+<script src="../assets/js/config.js?v=0.99.34" defer></script>
 <script src="../assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.33</span>
+      <span class="ver" data-surum>0.99.34</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -640,7 +640,7 @@
 <li><strong>Koordinat dönüştür:</strong> dosya projeyle aynı sistemde değilse pencerede <strong>kaynak datum / projeksiyon / DOM → hedef TM</strong> seçilir; dosyadaki projeksiyon bilgisi (varsa) <strong>öneri olarak doldurulur</strong>. Dönüşüm yapılmazsa ProCAD Y = LAS X, ProCAD X = LAS Y; kot olduğu gibi. Bulut projeden 1 km'den uzaktaysa pencere uyarır.</li>
 <li><strong>Zemin seçimi:</strong> <strong>Otomatik</strong> (dosyada sınıf 2 varsa onu kullanır, yoksa filtre uygular), <strong>Filtre</strong> (sınıfa bakmadan zemini süzer) ya da <strong>Sınıflar</strong> (aşağıdaki sınıf süzgeci). <strong>Filtre ayarları:</strong> hücre 1 m, eğim %25, pencere 16 m, yükseklik eşiği 0,4 m (varsayılanlar).</li>
 <li><strong>Pencere:</strong> dosya bilgisi (sürüm, biçim, nokta sayısı, kutu); <strong>sınıf süzgeci</strong> (varsayılan 2 Zemin; ayrıca 1, 3, 4, 5, 6, 9); <strong>ızgara aralığı</strong> (seyreltme: her hücrede <strong>en alçak nokta</strong> kalır; önerilen 0.5–5 m, varsayılan 1; 0: seyreltme yok); isteğe bağlı <strong>eksen koridoruyla kırp ± m</strong>; <strong>en uzun üçgen kenarı</strong>. Sınıflanmamış bulutta Otomatik kip filtreyi kullanır; yine de bitki ve bina tümüyle ayıklanmayabilir, model denetlenmelidir.</li>
-<li><strong>Ne yapılacağı:</strong> <strong>Siyah arazi olarak kur</strong> (mevcut durum), <strong>Kazı sonrası olarak kur</strong> (yapılan / kalan / aşırı kazı sütunları dolar) ya da <strong>Yalnız 3B'de göster</strong>.</li>
+<li><strong>Ne yapılacağı:</strong> <strong>Siyah arazi olarak kur</strong> (mevcut durum), <strong>Kazı sonrası olarak kur</strong> (yapılan / kalan / aşırı kazı sütunları dolar), <strong>Ek alım olarak kur</strong> (üçüncü ve sonraki uçuşlar: siyah ve kazı sonrası değişmez, yüzey ek ölçü yüzeylerine eklenir) ya da <strong>Yalnız 3B'de göster</strong>. Hacim hesabı, Alımları karşılaştır ve Ek ölçü yüzeyleri pencerelerinden LAS / LAZ seçilince aynı pencere tek düğmeyle (<strong>Yüzeyi kur</strong>) açılır.</li>
 <li>Sınırlar: seyreltmesiz okumada en çok 20 milyon nokta; 3B görünümde en çok 2 milyon nokta gösterilir. <strong>Nokta bulutu projeye kaydedilmez:</strong> proje kapanınca 3B'deki bulut gider (kurulan arazi modeli kalır); gerekirse dosyayı yeniden okutun.</li>
 <li><strong>3B'de:</strong> bulut yüklüyse 3B görünümde &quot;Nokta bulutu&quot; kutusu ve renk seçimi (&quot;Sınıfa göre&quot;, &quot;Kota göre&quot;, &quot;Dosya rengi (RGB)&quot;) çıkar.</li>
 </ul>
@@ -1597,12 +1597,24 @@
 <li>Çapraz doğrulama: kırık hat köşesi olmayan noktalar 10 gruba ayrılır, her grup çıkarılıp model kalanlardan kurulur ve çıkarılan noktanın kotu modelden okunur. Modelde hata değil, alımın arazi için yeterince sık olup olmadığını ölçer; bu yüzden en kötü DİKKAT'tir. 200 binden çok noktada yapılmaz.</li>
 <li>Asistan da karneyi okuyabilir (&quot;model doğru mu?&quot;; araç: <code>model_karnesi</code>).</li>
 </ul>
-<p><strong>Yüzey karşılaştır (Arazi Modeli → Analiz → Yüzey karşılaştır…):</strong> siyah model başka bir modelle karşılaştırılır: Netcad NCZ üçgenleri, nokta dosyası ya da DWG'den kurulan model, ya da (varsa) kazı sonrası yüzeyi.</p>
+<p><strong>Yüzey karşılaştır (Arazi Modeli → Analiz → Yüzey karşılaştır…):</strong> siyah model başka bir modelle karşılaştırılır: Netcad NCZ üçgenleri, nokta dosyası DWG'den ya da nokta bulutundan (LAS / LAZ) kurulan model, ya da (varsa) kazı sonrası ve ek ölçü yüzeyleri.</p>
 <ul>
 <li>Aynı üçgen oranı (üç köşesi mm'de aynı), düzenli ızgarada kot farkı (ortalama, karesel ortalama, en büyük), 10 cm'den farklı alan, yalnızca bir yüzeyin örttüğü alan, en farklı 10 yer.</li>
 <li>İki yüzey arası hacim: siyah, karşılaştırılanın üstünde / altında (m³). Kazı sonrası ile karşılaştırınca &quot;üstünde&quot; hacim yapılan kazıdır.</li>
+<li>Çizilen bir alanın içinde, kot kot ya da siyah dışındaki iki alım arasında hacim için <strong>Hacim hesabı</strong> kullanılır (aşağıda).</li>
 <li><strong>Fark haritası:</strong> karşılaştırmadan sonra planda (katman: Fark haritası) ızgaradaki kot farkı renkli: kırmızı siyah yukarıda (kazı), mavi aşağıda (dolgu); ölçek farkların %95'lik diliminden, en az ±0.10 m; sağ altta açıklama. Bir uygulama projesinde siyah − kazı sonrası farkı kanalı kırmızı gösterir.</li>
 <li>Örnek bir projede: ProCAD'in noktalardan kurduğu model ile kullanıcının Netcad modeli. Üçgenlerin %65'i aynı: ProCAD kırık hatları 10 m'de sıklaştırır ve kırık hatta çok yakın noktada hattı böler. Kot farkı karesel ortalama 6 cm, sistematik kayma yok (−5 mm). En büyük farklar (1.3 m) Netcad modelindeki aynı yerde iki farklı kotlu noktalarda.</li>
+</ul>
+<p><strong>Hacim hesabı (Arazi Modeli → Analiz ya da Kübaj / Çıktı → Kübaj → Hacim hesabı; komut HACIM):</strong> iki yüzey arasındaki kazı ve dolgu. Güzergâh gerekmez; proje ve kübaj değişmez.</p>
+<ul>
+<li><strong>İlk yüzey / Son yüzey:</strong> siyah, kazı sonrası ve bütün ek ölçü yüzeyleri (2., 3. … alım). Son yüzey ilkin altındaysa kazı, üstündeyse dolgudur. Yeni alım <strong>Yüzey ekle, düzenle…</strong> ile eklenir: NCZ, NCN, DWG ya da nokta bulutu (LAS / LAZ).</li>
+<li><strong>Yatay düzlem:</strong> yüzeylerden biri yerine kotunu verdiğiniz düz bir kot konur.</li>
+<li><strong>Yığın tabanı (alanın kenar kotlarından):</strong> yığının tek ölçümü varsa kullanılır. Yığının çevresine çizdiğiniz kapalı çizginin arazideki kotlarından taban kurulur, üstündeki malzeme hesaplanır. Zemin eğimliyse yatay düzlem yanlış sonuç verir, bu taban doğru verir. Çizgi modelin içinde kalmalıdır: 1 m'ye kadar boşluk iki yanındaki kottan düz geçilir, daha uzununda pencere yerini koordinatıyla söyler. Çizginin köşelerine kendiniz kot yazdıysanız (KOSEKOT) <strong>Alan çizgisinin kendi köşe kotları</strong> da seçilebilir.</li>
+<li><strong>Planda alan seç…:</strong> pencere kapanır; hesaplanacak kapalı çizgilere (dikdörtgen, daire, çoklu doğru) tıklayıp sağ tıkla bitirirsiniz. Birden çok alan seçilebilir, her biri ayrı satırdır. Çizginin içindeki tek yazı alanın adı olur. Alanları önceden seçip HACIM de yazabilirsiniz. Hesap üçgenleri tam sınırdan keser.</li>
+<li><strong>Kot kot tablo:</strong> kazı ve dolgu, verdiğiniz kot aralığındaki dilimlere bölünür (ör. 1 m ya da basamak yüksekliği). Üstten toplam kazı ve alttan toplam dolgu sütunları vardır. <strong>Başlangıç kotu</strong> dilimlerin hangi kottan sayılacağını belirler.</li>
+<li>Alanın bir kısmında yüzeylerden biri yoksa ya da alanlar birbirinin üstüne biniyorsa pencere bunu kaç m² olduğuyla söyler.</li>
+<li><strong>Fark haritasını planda göster</strong> ve <strong>Excel…</strong> (alanlar, kot kot tablo ve birden çok alan varsa alan alan dilimler ayrı sayfalarda).</li>
+<li>Yöntem prizmatiktir (iki yüzeyin üçgenleri tam kesiştirilir). Hakediş kübajı kesitlerden ortalama alanla hesaplandığı için iki sonuç bir miktar farklı çıkar; bu olağandır.</li>
 </ul>
 <p><strong>Eş yükselti eğrileri:</strong> planda Eş yükselti eğrileri katmanında, siyah modelden kendiliğinden (model değişince yenilenir).</p>
 <ul>
@@ -2065,7 +2077,7 @@
 </tr>
 <tr>
 <td><strong>Arazi Modeli</strong></td>
-<td><strong>Veri</strong> (Siyah arazi ▾, Kazı sonrası ▾, Geniş alan ▾, Nokta bulutu) · <strong>Üçgen Oluştur</strong> (Üçgen oluştur…, En uzun üçgen kenarı…, Model sınırını kaldır, Delikleri kaldır) · <strong>Model Düzelt</strong> (Model düzelt, Nokta ekle, Nokta sil (dışla), Üçgen sil, Üçgen döndür, Kırık hat çiz, Kırık hat sil, Model sınırı, Delik çiz) · <strong>Eğri</strong> (Eğri geçir…) · <strong>Analiz</strong> (Model karnesi, Model denetimi, Yüzey karşılaştır…, Şev taraması, Model önerileri)</td>
+<td><strong>Veri</strong> (Siyah arazi ▾, Kazı sonrası ▾, Geniş alan ▾, Nokta bulutu) · <strong>Üçgen Oluştur</strong> (Üçgen oluştur…, En uzun üçgen kenarı…, Model sınırını kaldır, Delikleri kaldır) · <strong>Model Düzelt</strong> (Model düzelt, Nokta ekle, Nokta sil (dışla), Üçgen sil, Üçgen döndür, Kırık hat çiz, Kırık hat sil, Model sınırı, Delik çiz) · <strong>Eğri</strong> (Eğri geçir…) · <strong>Analiz</strong> (Model karnesi, Model denetimi, Yüzey karşılaştır…, Hacim hesabı, Şev taraması, Model önerileri)</td>
 </tr>
 <tr>
 <td><strong>Güzergâh / Kesit</strong></td>
@@ -2073,7 +2085,7 @@
 </tr>
 <tr>
 <td><strong>Kübaj / Çıktı</strong></td>
-<td><strong>Kübaj</strong> (Kübaj cetveli, Kübajı onayla, Onaylı kübajlar, Yapı metrajı, Arazi şevi, Zemin sınıfları, Brükner) · <strong>Paftalar</strong> (Enkesit paftaları, Boy profil paftaları, Şablonlar, Pafta düzeni) · <strong>Çıktılar</strong> (Toplu çıktı, Aplikasyon, Netcad takımı, Güzergâh → KTB…, Tip kesit → PLX…, Plan (DXF)…, LandXML 1.2…, HEC-RAS geometri…)</td>
+<td><strong>Kübaj</strong> (Kübaj cetveli, Hacim hesabı, Kübajı onayla, Onaylı kübajlar, Yapı metrajı, Arazi şevi, Zemin sınıfları, Brükner) · <strong>Paftalar</strong> (Enkesit paftaları, Boy profil paftaları, Şablonlar, Pafta düzeni) · <strong>Çıktılar</strong> (Toplu çıktı, Aplikasyon, Netcad takımı, Güzergâh → KTB…, Tip kesit → PLX…, Plan (DXF)…, LandXML 1.2…, HEC-RAS geometri…)</td>
 </tr>
 <tr>
 <td><strong>Hidrolik</strong></td>
