@@ -1,18 +1,22 @@
 {
-  "surum": "0.99.30",
+  "surum": "0.99.31",
   "tarih": "2026-12-23",
-  "ad": "ProCAD-0.99.30-kurulum.exe",
-  "boyut": 102323039,
-  "sha256": "8A319524E8BDC66FC6E983E890C8F5A6C1280923EF3CF0D023DDC7432A49A958",
-  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.30/ProCAD-0.99.30-kurulum.exe",
+  "ad": "ProCAD-0.99.31-kurulum.exe",
+  "boyut": 102368472,
+  "sha256": "42DB67AE07E28D365A79475F304B595F1A917D61806942DF253CCFB392F46464",
+  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.31/ProCAD-0.99.31-kurulum.exe",
   "notlar": [
-    "DWG / DXF açılınca nokta, çizgi ve eğrilerin kotları korunuyor. Önceki sürümde noktalar kotsuz geliyordu.",
-    "DWG / DXF'teki ölçü, elips, spline, kılavuz, solid ve 3B yüzler artık çizime geliyor; katman renkleri de dosyadaki gibi.",
-    "DWG / DXF'ten alınamayan nesne varsa türü ve sayısı açılışta yazıyor.",
-    "Parsel al ve Parselleri sil, parsel katmanına elle çizdiklerinizi artık silmiyor.",
-    "Pafta (PDF, DXF ve önizleme): dolu taranmış alanlar açık tonda basılıyor. Önceden yalnız kenar çizgisi çıkıyordu.",
-    "Alan böl, birleştir, çıkart ve kesişim: sonuç alanı adını ve tarama desenini koruyor.",
-    "Netcad PLX: Şevler ya da Duvarlar sekmesinde okunmayan tanım varsa uyarı çıkıyor."
+    "Kurpta sık kesit (KURPARALIK): düz yerde 20 m, kurpta 10 m gibi iki ayrı kesit aralığı.",
+    "Kurpta birbirini kesen kesitler listeleniyor, istenirse kesişme yerinde kısaltılıyor (KESITKIRP).",
+    "Ekseni kesen yol, dere ve boru çizgilerinin km'leri topluca bulunup kesit olarak ekleniyor (CIZGIKM).",
+    "Yol, dere ve boru çizgileri enkesitte ve enkesit paftasında adıyla işaretleniyor (KESITISARET).",
+    "Düşey, uçtaki eğimle güzergâhın başına ve sonuna tek komutla uzuyor (DUSEYUZAT).",
+    "Boy profil paftasının tablo satırları seçilip sıralanıyor: ara mesafe, düşey eğim, yatay kurp, alanlar ve diğerleri (PROFILSATIR).",
+    "Tip kesit: şev toplam yüksekliğe göre seçilebiliyor; sekiye enine eğim ve hendek verilebiliyor.",
+    "Sıyırma yalnız dolgu altında ya da yalnız yarmada yapılabiliyor; mevcut yol hariç tutulabiliyor.",
+    "Tek kesitin proje çizgisi tabloda elle düzeltilebiliyor.",
+    "Şevli kotlu planda kanal üstü, platform kenarı gibi ara çizgiler çizilebiliyor.",
+    "Bunların hepsi seçenektir: kullanmadığınız sürece eski projelerin kübajı değişmez."
   ],
-  "imza": "dXKuXcUpD31/N74kpcrdoeJ5kemizdS8trQ6BM5+nVZ9kfiQhGVcUgERahHkGpXsJxHHIpo2Gru4IhfoMpFVCw=="
+  "imza": "0BhCecxrr7VW9ILtxBhf0jAUHzMiECKnmYfoYQRqHqi/KTIBGIr5Dbo8sY31bXe0xKAHogy00CW6f41bZUkDkg=="
 }

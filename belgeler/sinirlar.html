@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.30" defer></script>
+<script src="../assets/js/config.js?v=0.99.31" defer></script>
 <script src="../assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.30</span>
+      <span class="ver" data-surum>0.99.31</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -103,7 +103,7 @@
 <li><strong>ECW, MrSID</strong> için şimdilik bilgisayarda QGIS gerekir (JPEG 2000 ve öteki GDAL biçimleri QGIS'siz açılır). Dönük (dönme terimli) dünya dosyaları okunur; dönük GeoTIFF (ModelTransformation) okunmaz.</li>
 <li><strong>Uydu altlığı</strong> yalnız ekranda gösterilir; pafta, PDF ve DWG / DXF çıktılarına girmez. Google ve Esri karoları sunucunun izin verdiği süreden uzun saklanmaz (internetsizken görünmeyebilir). Yakınlık en çok 22 (Google), 20 (Esri), 19 (OSM). WMS yalnız EPSG:3857 istekle çalışır.</li>
 <li><strong>DXF'e ölçü gerçek <code>DIMENSION</code> olarak yazılmaz</strong> (çizgi, ok ve yazı bloğu); dış referans DXF'te bağlı xref değil düz nesne olarak yazılır; tablo çizgi ve yazı olarak yazılır.</li>
-<li><strong>PLX'e</strong> yapı öğeleri ve şev tablosunun ikinci bandı yazılmaz. Netcad PLX'inin <strong>Şevler</strong> ve <strong>Duvarlar</strong> sekmesi okunmaz; doluysa uyarı çıkar.</li>
+<li><strong>PLX'e</strong> yapı öğeleri, şev tablosunun ikinci bandı ve toplam yüksekliğe göre şev yazılmaz. Netcad PLX'inin <strong>Şevler</strong> ve <strong>Duvarlar</strong> sekmesi okunmaz; doluysa uyarı çıkar.</li>
 <li><strong>DWG / DXF açarken</strong> görüntü, OLE nesnesi, çoklu kılavuz, 3B katı ve blok içindeki tarama alınmaz; kaç tane atlandığı notlarda yazar. Çizim çizgisi tek kot taşır: uçları ayrı kotta çizgi kotsuz gelir. Arazi modelini <strong>Siyah arazi</strong> ile kurarsanız köşe kotları korunur.</li>
 <li><strong>HEC-RAS geometri dosyası</strong> HEC-RAS'ta açılarak henüz denenmedi; ilk kullanımda kesitleri HEC-RAS'ta kontrol edin. Debi ve sınır koşulları HEC-RAS'ta girilir.</li>
 <li><strong>Geçiş eğrisi (klotoid)</strong> KTB alanlarının anlamı spiralsiz örneklerden çıkarıldı; spiralli gerçek bir Netcad KTB ile doğrulanmalıdır.</li>
@@ -129,6 +129,8 @@
 <h2 id="guzergah-tip-kesit-kubaj">Güzergâh, tip kesit, kübaj<a class="anchor" href="#guzergah-tip-kesit-kubaj" aria-label="Bu başlığa bağlantı">#</a></h2>
 <ul>
 <li>Eksenler arasında birleşim (kavşak) geometrisi ve kolun ana dereye bağlandığı yerde kot denetimi yoktur.</li>
+<li><strong>Kurpta sık kesit, kesişen kesitleri kısaltma, elle proje çizgisi, seki eğimi, hendek ve toplam yüksekliğe göre şev</strong> kullanan proje eski ProCAD sürümlerinde açılmaz; CKS ve Netcad dosyaları bu bilgileri taşımaz.</li>
+<li><strong>Km aralığına duvar ekleme:</strong> duvar tip kesitin öğesidir; aralığa ayrı duvar eklenmez, o aralık için duvarlı tip kesit kopyalanır.</li>
 <li><strong>Zemin sınıfları:</strong> kesitte sınıf çizgisi yoktur; yalnız km aralığına verilen yüzdelerle sınıflanır.</li>
 <li><strong>Brückner:</strong> yalnız başlangıç çizgisine göre denge aranır; sıyırma, zemin sınıfı ve yapı kazısı girmez.</li>
 <li><strong>Sanat yapıları:</strong> metraj dikdörtgen betonarme tip geometriye dayanır. Menfez gövde kazısı düz yol kotuyla hesaplanan yaklaşık ve ayrı bir kalemdir.</li>

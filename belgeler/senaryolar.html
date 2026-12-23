@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.30" defer></script>
+<script src="../assets/js/config.js?v=0.99.31" defer></script>
 <script src="../assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.30</span>
+      <span class="ver" data-surum>0.99.31</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -276,11 +276,17 @@
 <li><strong>Ofset</strong> eksenden dışa başlangıç mesafesidir. <strong>Kot farkı</strong> kırmızı kota göre başlangıç yüksekliğidir. Eksenden başlayan bir tabanda ofseti sıfır bırakın.</li>
 <li>Platform adımlarını eksenden dışa doğru sıralayın. <strong>+ Ekle</strong> seçili satırın altına yeni adım getirir. Yatay ve düşey ölçüleri metre olarak girin. Düşey fark yerine <strong>Eğim %</strong> yazabilirsiniz. Örneğin 3 m yatayda %2 eğim düşey farkı 0,06 m yapar. Yatay mesafeyi sonradan değiştirirseniz düşey fark korunur ve eğim yeniden hesaplanır.</li>
 <li><strong>Simetrik</strong> açıkken sağ platform solu izler. Bağımsız çalışmak için kapatın. <strong>Sol → Sağ</strong> veya <strong>Sağ → Sol</strong> ile adımları ve şev tanımlarını bir defa kopyalayabilirsiniz.</li>
-<li>Yarma ve dolgu şevlerinin yanındaki üç noktadan kritik yükseklikleri ve sekileri girin. Tanım görünümünde mavi noktaları sürükleyebilir, sağ tıklayarak sürüklemeyi iptal edebilirsiniz.</li>
+<li>Yarma ve dolgu şevlerinin yanındaki üç noktadan şev tablosunu girin (ayrıntısı aşağıda, <strong>Şev tablosu</strong>). Tanım görünümünde mavi noktaları sürükleyebilir, sağ tıklayarak sürüklemeyi iptal edebilirsiniz.</li>
 <li><strong>Arazide dene</strong> ile özel km listenizden bir kesit seçin. Yeşil çizgi araziyi, kırmızı çizgi denenen projeyi gösterir. Oklarla komşu kesitleri inceleyin. <strong>Tüm arazi</strong> iki yandaki ölçüleri de ekrana sığdırır. Deneme kalıcı atamaları değiştirmez.</li>
 <li>Solda <strong>+ Aralık</strong> ile başlangıç ve bitişi girin. Mevcut aralığı değiştirmek için önce aralığı, sonra tip kesiti seçip <strong>Seçilene ata</strong> düğmesine basın. Km listesinde tek kesite verilen tanım, aralık atamasından önceliklidir.</li>
 <li><strong>Uygula</strong> ile projeyi yeniden hesaplatın. Projeye döndükten sonra Ctrl+Z ile bu işlemi geri alabilirsiniz.</li>
 </ol>
+<p><strong>Şev tablosu</strong> iki türlü çalışır:</p>
+<ul>
+<li><strong>Kademeli</strong> (varsayılan): satırlar alttan üste sırayla uygulanır. Her satır kademenin yüksekliği, şevi (yatay / düşey) ve üstündeki sekidir; son satırda yalnız araziye uzanacak şev yazılır. <strong>Seki eğimi</strong> (%) artıysa seki dışa doğru yükselir, eksiyse alçalır. <strong>Hendek genişliği ve derinliği</strong> sekinin dış ucuna üçgen kesitli hendek koyar; hendek genişliği seki genişliğinin içindedir, kazısı kübaja girer.</li>
+<li><strong>Toplam yüksekliğe göre</strong> (kutuyu işaretleyin): şevin toplam yüksekliği hangi satırın sınırına giriyorsa <strong>bütün şev</strong> o tek oranla çizilir. Örnek: 1,5 m'ye kadar 4, 5 m'ye kadar 3, son satır 2 yazılırsa 1,2 m dolguda şev 4/1, 3 m'de 3/1, 7 m'de 2/1 olur. Bu tabloda seki ve hendek kullanılmaz.</li>
+</ul>
+<p>Seki eğimi, hendek ya da toplam yükseklik kullanan proje eski ProCAD sürümlerinde açılmaz: eski sürüm bunları bilmediği için kübajı yanlış hesaplardı. Bu seçenekleri kullanmayan projelerde bir şey değişmez.</p>
 <p><strong>c) Debiden boyutlandırmak:</strong> <strong>Hidrolik → Proje tasarımı → Kanal boyutlandır</strong> (debi ve eğimden DSİ standart b × H ölçüsüyle kanal, beton ağırlık duvarı ya da betonarme U kesit; hava payı, hız, Froude kontrolüyle). Sonucu <strong>Uygula</strong> ile tip kesit olarak projeye yazarsınız.</p>
 <p><strong>Kısa yol – Projeci:</strong> Elinizde yalnız arazi modeli ve debi varsa <strong>Hidrolik → Proje tasarımı → Projeci</strong> güzergâh, kanal kesiti, düşey profil, tip kesitler ve kübajı tek seferde kurar (adımları ve gerekçeleri yazar). Sonuç bir öneridir; aşağıdaki araçlarla düzeltirsiniz.</p>
 <h3 id="a7-dusey-profil-kirmizi-kot">A7. Düşey profil (kırmızı kot)<a class="anchor" href="#a7-dusey-profil-kirmizi-kot" aria-label="Bu başlığa bağlantı">#</a></h3>
@@ -349,12 +355,12 @@
 </tr>
 <tr>
 <td>kırmızı kot yok</td>
-<td>Düşey o km'ye ulaşmıyor: profilde uca düşey nokta ekleyin</td>
+<td>Düşey o km'ye ulaşmıyor: <strong>Düşeyi uçlara uzat</strong> (<code>DUSEYUZAT</code>) ilk ve son eğimle güzergâhın başına ve sonuna uzatır; ya da profilde uca düşey nokta ekleyin</td>
 </tr>
 </tbody>
 </table></div>
 </li>
-<li><p>Tek kesitin siyahı yanlışsa: enkesitte <strong>sağ tık → Siyahı elle düzelt (tablo)…</strong> (kesitin siyah noktaları tabloda düzeltilir) ya da <strong>Kesit notu…</strong>. Düzeltme kesitin arazideki yerine bağlıdır; güzergâh değişip kesit kayarsa kullanılmaz (&quot;N elle düzeltme kullanılmadı&quot;).</p>
+<li><p>Tek kesitin siyahı yanlışsa: enkesitte <strong>sağ tık → Siyahı elle düzelt (tablo)…</strong> (kesitin siyah noktaları tabloda düzeltilir) ya da <strong>Kesit notu…</strong>. Düzeltme kesitin arazideki yerine bağlıdır; güzergâh değişip kesit kayarsa kullanılmaz (&quot;N elle düzeltme kullanılmadı&quot;). Aynı pencerenin sağındaki tablo o kesitin <strong>proje çizgisidir</strong> (sağ tık → <strong>Proje çizgisini elle düzelt (tablo)…</strong>): yalnız o km'de kazı ve dolgu elle verilen çizgiye göre hesaplanır, kesitte &quot;proje çizgisi elle düzeltildi&quot; yazar. Düşey sonradan değişirse çizgi yerinde kalır ve uyarı verilir; <strong>Elle düzeltmeyi ve notu kaldır</strong> tip kesite döner.</p>
 </li>
 <li><p><strong>Güzergâh / Kesit → Enkesit → Kesitlerle karşılaştır</strong> ve <strong>Seçili kesitin noktaları…</strong> başka kaynaktan gelen kesitlerle ve seçili kesitin noktalarıyla ilgilidir.</p>
 </li>
@@ -991,9 +997,10 @@
 <p><strong>Kübaj / Çıktı → Kübaj → Zemin sınıfları</strong> (komut <code>ZEMIN</code>). Kazı birim fiyatı zemine bağlıysa:</p>
 <ol>
 <li>Solda dört sınıf vardır: Toprak, Küskü, Yumuşak kaya, Sert kaya (adları ve <strong>kabarma katsayıları</strong> değiştirilir; sınıf eklenip silinemez).</li>
-<li><strong>Km aralıkları</strong> için başlangıç, bitiş, sınıf yüzdeleri (toplam 100; yanındaki Σ % yeşil / kırmızı gösterir) ve <strong>sıyırma kalınlığı</strong> (m, 0: sıyırma yok) girin. <strong>Ekle</strong> yeni aralık açar, <strong>Tek aralık: bütün eksen</strong> tek aralık kurar. Km <code>0+120</code> ya da <code>120</code> yazılır; aralıklar çakışamaz.</li>
+<li><strong>Km aralıkları</strong> için başlangıç, bitiş, sınıf yüzdeleri (toplam 100; yanındaki Σ % yeşil / kırmızı gösterir) ve <strong>sıyırma kalınlığı</strong> (m, 0: sıyırma yok) girin. <strong>Yer</strong> sütunu sıyırmanın proje genişliğinin neresinde yapılacağını seçer: her yer, yalnız dolgu altı ya da yalnız yarma. <strong>Hariç</strong> kutusuna mevcut yolun iki kenarını eksenden uzaklık olarak yazarsanız (sol eksi, ör. <code>-3 4</code>) orası sıyırmadan düşülür. <strong>Ekle</strong> yeni aralık açar, <strong>Tek aralık: bütün eksen</strong> tek aralık kurar. Km <code>0+120</code> ya da <code>120</code> yazılır; aralıklar çakışamaz.</li>
 <li>Sağda aralık aralık sıyırma ve sınıf sınıf kazı, altta yerinde ve kabarmış toplamlar çıkar. <strong>Excel…</strong>, <strong>Listeyi kopyala</strong>.</li>
-<li>Sıyırma (kalınlık × proje genişliği) ayrı kalemdir ve sınıflamadan önce kazıdan düşülür. Kübaj toplamları değişmez. Ayarlar eksen adına göre projede saklanır; kesitte sınıf çizgisi yoktur.</li>
+<li>Mevcut yol km'den km'ye değişiyorsa yolu planda <strong>kapalı alan</strong> olarak çizin ve <strong>Kapalı alan katmanı</strong>'ndan katmanını seçin: alanın içinde kalan genişlikte sıyırma sayılmaz.</li>
+<li>Sıyırma (kalınlık × genişlik) ayrı kalemdir ve sınıflamadan önce kazıdan düşülür. Yalnız dolgu altında yapılan sıyırma kübaj kazısının içinde olmadığı için kazıdan düşülmez, ayrı kalem kalır. Kübaj toplamları değişmez. Ayarlar eksen adına göre projede saklanır; kesitte sınıf çizgisi yoktur.</li>
 </ol>
 <h3 id="f3-bruckner-kutle-diyagrami">F3. Brückner (kütle) diyagramı<a class="anchor" href="#f3-bruckner-kutle-diyagrami" aria-label="Bu başlığa bağlantı">#</a></h3>
 <p><strong>Kübaj / Çıktı → Kübaj → Brükner</strong> (komut <code>BRUKNER</code>, <code>KUTLE</code>): kesit kesit kümülatif (kazı − dolgu × k) eğrisi, denge noktaları, her döngünün taşınan hacmi ve ortalama taşıma mesafesi, net depoya giden ya da ariyet hacmi. <strong>k</strong> dolgu düzeltme katsayısıdır (varsayılan 1; oturumda hatırlanır, projeye yazılmaz). <strong>Excel…</strong>, <strong>Listeyi kopyala</strong>, <strong>Görüntüyü kaydet…</strong> (PNG).</p>
@@ -1392,7 +1399,7 @@
 <h3 id="j3-enkesit-ve-boy-profil-paftalari">J3. Enkesit ve boy profil paftaları<a class="anchor" href="#j3-enkesit-ve-boy-profil-paftalari" aria-label="Bu başlığa bağlantı">#</a></h3>
 <ol>
 <li><strong>Kübaj / Çıktı → Paftalar → Enkesit paftaları</strong>: şablon seçin (kağıt ve ölçek bu çıktı için değiştirilebilir); <strong>Netcad / DSİ</strong> şablonunda antet bilgileri sorulur. Kaydet penceresinde <strong>PDF</strong>, <strong>DXF</strong> ya da <strong>DWG — AutoCAD 2004</strong> seçin. Her kesitte siyah, proje, kazı sonrası, kıyas çizgisi, arazi kotları ve ofsetler, km, kırmızı kot ve alanlar yazılır.</li>
-<li><strong>Boy profil paftaları</strong>: kâğıt (varsayılan A3), yatay ölçek (1000) ve düşey ölçek (100) sorulur; siyah, kırmızı kot, düşey noktalar, altta km, arazi kotu, proje kotu ve kazı derinliği tablosu çizilir.</li>
+<li><strong>Boy profil paftaları</strong>: kâğıt (varsayılan A3), yatay ölçek (1000) ve düşey ölçek (100) sorulur; siyah, kırmızı kot, düşey noktalar, altta km, arazi kotu, proje kotu ve kazı derinliği tablosu çizilir. Tablo satırlarını <strong>Boy profil satırları…</strong> (<code>PROFILSATIR</code>) ile seçip sıralayın: ara mesafe, dolgu yüksekliği, kazı sonrası kotu, en düşük arazi, düşey eğim, yatay kurp, kazı ve dolgu alanı, tip kesit de eklenebilir. Seçim bu bilgisayarda saklanır.</li>
 <li><strong>Plan (DXF)…</strong>: gerçek koordinatta eksen, teğetler, kırık noktaları, km'ler, kesit çizgileri; ayrıca taşkın sınırı, kamulaştırma sınırı, aplikasyon noktaları gibi katmanlar ve çizimleriniz. Halihazırın üstüne oturur.</li>
 </ol>
 <h3 id="j4-dxf-dwg-pdf-ve-ncz-olarak-kaydetme">J4. DXF, DWG, PDF ve NCZ olarak kaydetme<a class="anchor" href="#j4-dxf-dwg-pdf-ve-ncz-olarak-kaydetme" aria-label="Bu başlığa bağlantı">#</a></h3>
@@ -1680,6 +1687,11 @@
 <ul>
 <li><strong>Özel aralık</strong> (<code>OZELARALIK</code>): köprü, tünel, viyadük gibi km aralıkları. <strong>Kübaja katma</strong> işaretlenirse o aralığın kazı ve dolgusu 0 alınır. Sınır iki kesitin arasına düşerse alan ara değerle bulunur. Km'ler sabittir; güzergâhı değiştirirseniz aralıkları denetleyin.</li>
 <li><strong>Hacim yöntemi</strong> (<code>HACIMYONTEMI</code>): varsayılan <strong>Ortalama alan</strong> (DSİ ve Netcad'deki yöntem). <strong>Köklü</strong> yöntem hacmi (A1 + A2 + √(A1·A2)) · L / 3 ile bulur ve sonucu değiştirir. İdare açıkça istemedikçe ortalama alanda kalın. Köklü yöntem ya da özel aralık içeren proje eski ProCAD sürümlerinde açılmaz; CKS ve Netcad dosyaları bu bilgileri taşıyamaz.</li>
+<li><strong>Kurpta sık kesit</strong> (<code>KURPARALIK 10</code>): düz yerde kesit aralığı aynı kalır, kurpların içinde bu aralıkla ek kesit alınır. <code>KURPARALIK 5 300</code> yalnız yarıçapı 300 m'ye kadar olan kurpları sıklaştırır, <code>KURPARALIK 0</code> kapatır. Kübajın öncesi ve sonrası durum satırında yazılır.</li>
+<li><strong>Kesişen kesitler</strong> (<code>KESITKIRP</code>): kesit genişliği kurp yarıçapını aşınca iç yandaki kesitler birbirini keser ve aynı yer iki kesitte de sayılır. Komut bunları listeler; isterseniz <strong>Kesitleri kısalt</strong> ile kesişme yerinde bitirir. Aynı komut kısaltmayı kaldırır.</li>
+<li><strong>Çizgilerden km</strong> (<code>CIZGIKM</code>): ekseni kesen yol, dere, boru çizgilerinin km'lerini, açısını ve koordinatını listeler; kesit olmayan km'leri kesit olarak ekler.</li>
+<li><strong>Kesitte çizgi işaretle</strong> (<code>KESITISARET</code>): seçtiğiniz katmanların çizgileri kesit çizgisini kestikleri yerde Enkesit ekranında ve enkesit paftalarında adıyla gösterilir. Çizginin kotu varsa işaret o kotta, yoksa siyahın üstündedir. Kübajı değiştirmez.</li>
+<li><strong>Düşeyi uçlara uzat</strong> (<code>DUSEYUZAT</code>): düşeyin ilk ve son noktasını aynı eğimle güzergâhın başına ve sonuna taşır; aradaki kotlar değişmez.</li>
 <li><strong>Alan seçimi</strong> (<code>ALANSECIMI</code>) kesit alanlarını eksenin soluna ve sağına ayırır; <strong>Kapalı alanlar</strong> (<code>KAPALIALAN</code>) seçili kesitteki kazı ve dolgu parçalarını tek tek gösterir. İkisi de kübajı değiştirmez.</li>
 <li><strong>Plana yaz</strong>: kurp değerleri (<code>KURPDEGERYAZ</code>), yatay ve düşey kroki (<code>YATAYKROKI</code>, <code>DUSEYKROKI</code>), plankote (<code>PLANKOTE</code>), km'ye bağlı notlar (<code>GUZERGAHNOTU</code>). Komutu yineleyince eskisi silinir, yenisi yazılır. Güzergâh değişince bunlar kendiliğinden yenilenmez.</li>
 <li><strong>Sorgu</strong>: km ⇄ koordinat (<code>KMKOORDINAT</code>), herhangi bir hat boyunca profil (<code>HIZLIPROFIL</code>), çizgiye dik kesit (<code>ENKESITAL</code>), noktaları profilde gösterme (<code>NOKTAPROFIL</code>), eğim ölçme (<code>EGIMOLC</code>), 3B eksen DXF'i (<code>EKSEN3B</code>).</li>

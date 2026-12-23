@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.30" defer></script>
+<script src="../assets/js/config.js?v=0.99.31" defer></script>
 <script src="../assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.30</span>
+      <span class="ver" data-surum>0.99.31</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -676,7 +676,7 @@
 <ul>
 <li><strong>Sınıflar:</strong> dört sabit sınıf vardır: Toprak, Küskü, Yumuşak kaya, Sert kaya (kabarma 1,20 / 1,30 / 1,40 / 1,50). Adları ve <strong>kabarma katsayıları</strong> değiştirilir; sınıf eklenip silinemez.</li>
 <li><strong>Km aralıkları:</strong> her aralığa km başı, km sonu, sınıf yüzdeleri (toplamı 100; yanda Σ % yeşil / kırmızı gösterir) ve <strong>sıyırma kalınlığı</strong> (m, 0: sıyırma yok) girilir. <strong>Ekle</strong> son aralığın bitişinden kübajın sonuna yeni aralık açar (yüzdeler ve kalınlık son aralıktan gelir); <strong>Tek aralık: bütün eksen</strong> aralıkları silip tek aralık kurar. Km <code>0+120</code> ya da <code>120</code> (m) yazılır. Aralıklar çakışamaz.</li>
-<li><strong>Sıyırma:</strong> alan = kalınlık × proje genişliği (proje çizgisinin sol şev ucundan sağ şev ucuna); aralık hacmi ortalama alanlarla bulunur. Sıyırma <strong>ayrı kalemdir</strong> ve sınıflamadan önce aralığın kazısından düşülür; kazı eksiye inmez (kazı sıyırmadan küçükse kazı sıfır alınır, sıyırma tam yazılır ve üstte uyarı çıkar).</li>
+<li><strong>Sıyırma:</strong> alan = kalınlık × proje genişliği (proje çizgisinin sol şev ucundan sağ şev ucuna); aralık hacmi ortalama alanlarla bulunur. Sıyırma <strong>ayrı kalemdir</strong> ve sınıflamadan önce aralığın kazısından düşülür; <strong>Yer</strong> sütunuyla yalnız dolgu altında ya da yalnız yarmada yapılabilir (dolgu altındaki sıyırma kazıdan düşülmez); <strong>Hariç</strong> kutusu ya da planda seçilen kapalı alan katmanı mevcut yolu dışarıda bırakır. Kazı eksiye inmez (kazı sıyırmadan küçükse kazı sıfır alınır, sıyırma tam yazılır ve üstte uyarı çıkar).</li>
 <li><strong>Sınıflama:</strong> kübaj aralığı iki zemin aralığına binerse net kazı, her aralıkla örtüştüğü boyla orantılı bölünür. Hiçbir aralığa girmeyen km 1. sınıfa yazılır ve uyarılır (aralık hiç girilmediyse bütün kazı 1. sınıftır).</li>
 <li><strong>Kabarmış hacim</strong> = yerinde hacim × sınıfın kabarma katsayısı (taşıma ve depo için).</li>
 <li><strong>Kazı sonrası ölçü</strong> varsa hakedişe giren kazı da aynı yüzdelerle sınıflanır (Hakediş sütunları).</li>
@@ -1136,6 +1136,30 @@
 <td>Kesit aralığını 10 m yap (değersiz: pencereyi açar)</td>
 </tr>
 <tr>
+<td><code>KURPARALIK 10</code></td>
+<td>Kurpların içinde 10 m aralıkla ek kesit (<code>0</code>: kapat)</td>
+</tr>
+<tr>
+<td><code>KESITKIRP</code></td>
+<td>Birbirini kesen kesitleri listele, istenirse kısalt</td>
+</tr>
+<tr>
+<td><code>CIZGIKM</code></td>
+<td>Ekseni kesen çizgilerin km'lerini kesit olarak ekle</td>
+</tr>
+<tr>
+<td><code>KESITISARET</code></td>
+<td>Plan çizgilerini enkesitte ve paftasında işaretle</td>
+</tr>
+<tr>
+<td><code>DUSEYUZAT</code></td>
+<td>Düşeyi uçtaki eğimle güzergâhın uçlarına uzat</td>
+</tr>
+<tr>
+<td><code>PROFILSATIR</code></td>
+<td>Boy profil paftasının tablo satırları</td>
+</tr>
+<tr>
 <td><code>GENISLIK 20 20</code></td>
 <td>Kesit genişliği sol 20 m, sağ 20 m (değersiz: pencereyi açar)</td>
 </tr>
@@ -1280,7 +1304,7 @@
 <li><strong>Netsurf → Otomatik sınırlar</strong> (<code>OTOSINIR</code>) yakınlık mesafesine göre ayrı halkaları MODEL_SINIR katmanına çizer. Çizgileri tutamaklarla düzenleyin. Modeli güncellemek için Kapalı alanı seç komutunu kullanın. Tüm ölçü / ayarlar yeni modelin üçgen sayısını onaydan önce gösterir. Birden fazla halka çıkarsa tek bir halkanın dışındaki veriyi atmamak için yakınlıkla tek sınır oluşturma durur.</li>
 <li><strong>Netpro → Proje yöneticisi</strong> içinde Dosyalar ve bağlantılar dalını açın. Çift tıkla güzergâh okuma, KTB kaydı, modelden kesit üretimi, KSE, proje referansları ve hacim raporuna ulaşın. Yatay ve Düşey Editör'de araya eklenen satır komşu değerlerin ortalamasıyla başlar. Gerçek koordinat ve kotu girin. PB ve PS silinemez.</li>
 <li><strong>Tip kesit editörü</strong> içinde sol ve sağ yarma, dolgu kutularının yanındaki üç noktaya basın. Her kademeye yükseklik ve yatay mesafe veya şev oranı girin. Son satır yalnızca araziye uzanacak oranı taşır. Malzeme grupları düğmesiyle ofset ve göreli kot çiftlerinden yapı elemanları oluşturun. Çakışan öğelerin hacimleri ayrı toplanır.</li>
-<li><strong>Şevli kotlu plan</strong> (<code>SEVLIKOTLUPLAN</code>) proje ve siyah kesit uçlarının kot farkı en fazla 0,03 m olduğunda kotu yazar. Bu eşik çizim içindir. Uygulama kabul toleransı olarak kullanmayın. Şev uçları arasındaki bağlantılar eksik aralıklarda kesilir. <strong>Km yazı aralığı</strong> 0 ise her hesap kesitine, örneğin 20 ise ilk kesitten başlayarak 20 m arayla eksene dik bir işaret ve kilometre yazısı eklenir. Son kesit de etiketlenir. <code>PROCAD_SEV_KM</code> çizim katmanıdır. Km yazısı görünür bir yazıya denk gelirse önce eksenin diğer tarafı, sonra kesit doğrultusunda daha uzak yerler denenir. Eksen işareti yerinde kalır. Uzak etiketlerin bağlantıları <code>PROCAD_SEV_KM_BAG</code> katmanında çizilir. İşaretler yeni ölçü veya hesap kesiti oluşturmaz. Otomatik yenileme açıksa aralık proje değiştiğinde korunur.</li>
+<li><strong>Şevli kotlu plan</strong> (<code>SEVLIKOTLUPLAN</code>) proje ve siyah kesit uçlarının kot farkı en fazla 0,03 m olduğunda kotu yazar. Bu eşik çizim içindir. Uygulama kabul toleransı olarak kullanmayın. Şev uçları arasındaki bağlantılar eksik aralıklarda kesilir. <strong>Km yazı aralığı</strong> 0 ise her hesap kesitine, örneğin 20 ise ilk kesitten başlayarak 20 m arayla eksene dik bir işaret ve kilometre yazısı eklenir. Son kesit de etiketlenir. <code>PROCAD_SEV_KM</code> çizim katmanıdır. Km yazısı görünür bir yazıya denk gelirse önce eksenin diğer tarafı, sonra kesit doğrultusunda daha uzak yerler denenir. Eksen işareti yerinde kalır. Uzak etiketlerin bağlantıları <code>PROCAD_SEV_KM_BAG</code> katmanında çizilir. İşaretler yeni ölçü veya hesap kesiti oluşturmaz. Otomatik yenileme açıksa aralık proje değiştiğinde korunur. <strong>Ara çizgiler</strong> 1 yapılırsa proje çizgisinin iki kesitte ortak kırıkları (kanal üstü, platform kenarı, seki) <code>PROCAD_SEV_ARA</code> katmanında birleştirilir.</li>
 <li><strong>Hacimler Excel</strong> altı sayfa üretir. K, birim sıkışmış dolgu için gereken yerinde kazı katsayısıdır. Brükner penceresindeki oturum değeri kullanılır ve ilk değer 1'dir. Kabarma ve dağılım zemin sınıflarından gelir. Bir aralık tamamen sınıflandırılmadıysa kabarmış hacim boş kalır. Malzeme metrajı ortalama alanlar yöntemiyle proje öğelerine göre hesaplanır. Kazı ve dolgudan ayrı gösterilir.</li>
 <li><strong>Kübaj / Çıktı → KUB karşılaştır</strong> (<code>KUBKONTROL</code>) km'yi üç ondalığa yuvarlayarak eşler. Alan farkı 0,01 m²'yi aşan, uyarılı, eksik veya mükerrer satırları gösterir. Eşleşen satıra çift tıklayarak kesite gidin. Karşılaştırma kaynakların aynı tarih ve revizyonda olduğunu garanti etmez.</li>
 <li><strong>3B</strong> penceresi açıkken plan kesitini seçerek kamerayı o kilometreye taşıyın. 3B penceresinde kilometreye gidince en yakın kesit seçilir. Otomatik uçuş sürerken kamerayı devralmak için önce uçuşu durdurun.</li>
@@ -1803,7 +1827,7 @@
 </li>
 <li><p><strong>Yapı metrajı:</strong> Kübaj / Çıktı → Kübaj → Yapı metrajı. Tip kesit öğelerinin m²/m ve toplam m³ değerleri.</p>
 </li>
-<li><p><strong>Şev tablosu:</strong> tip kesit editöründe her yan için &quot;Yarma / Dolgu şev tablosu&quot;. Ör. <code>3:1:2; 1.5</code>: 3 m'ye kadar 1/1, 2 m seki, üstü 1.5/1.</p>
+<li><p><strong>Şev tablosu:</strong> tip kesit editöründe her yan için &quot;Yarma / Dolgu şev tablosu&quot;. Ör. <code>3:1:2; 1.5</code>: 3 m'ye kadar 1/1, 2 m seki, üstü 1.5/1. <code>10:1:4:5:0.6x0.3; 1</code>: 10 m'de 4 m seki, seki %5 eğimli, dış ucunda 0,6 × 0,3 m hendek. <code>toplam 1.5:4; 5:3; 2</code>: şevin toplam yüksekliği 1,5 m'ye kadarsa bütün şev 4/1, 5 m'ye kadarsa 3/1, üstünde 2/1.</p>
 </li>
 <li><p><strong>PLX yazma:</strong> ProCAD menüsü → Gönder → Tip kesitler → Netcad PLX; Netcad takımında da yazılır. Yapı öğeleri ve şev tablosunun ikinci bandı PLX'e yazılmaz (notlarda bildirilir).</p>
 </li>
