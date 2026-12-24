@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.35" defer></script>
+<script src="../assets/js/config.js?v=0.99.36" defer></script>
 <script src="../assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.35</span>
+      <span class="ver" data-surum>0.99.36</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -263,8 +263,8 @@
 <li><strong>Kesit genişliği…</strong> eksenin soluna ve sağına siyah kesit genişliği. Komut: <code>GENISLIK 20 20</code>. Şevler araziye ulaşmıyorsa (&quot;sol şev araziye ulaşmadı&quot; uyarısı) genişliği artırın.</li>
 <li><strong>Kurp başı ve sonunda kesit</strong> işaretlenirse TO / TF km'lerinde de kesit alınır.
 <strong>Düşey kırıklarında kesit</strong> işaretlenirse düşey profilin her kırık noktasında (düşey kurplu noktada kurp başı ve sonunda) da kesit alınır. Taban düşüsü gibi kısa mesafede ani kot değişimi (ör. 0,10 m'de 1,00 m) ancak iki ucunda kesit varsa doğru hesaplanır ve 3B'de dikey görünür; kesit yoksa düşü komşu kesitler arasına rampa gibi yayılır. Kesit listesi ve kübaj buna göre değişir; Netcad km listeniz (LIS) bu km'leri zaten içeriyorsa gerekmez.</li>
-<li><strong>Km listesi:</strong> menfez, köprü, düşü, tip kesit değişimi gibi özel km'leri ekleyin. &quot;Yere bağlı&quot; km güzergâh değişince yapıyla birlikte kayar; &quot;sabit&quot; km değişmez.</li>
-<li>Netcad km listeniz varsa <strong>Km listesi oku (LIS)…</strong>.</li>
+<li><strong>Km listesi:</strong> menfez, köprü, düşü, tip kesit değişimi gibi özel km'leri ekleyin. &quot;Yere bağlı&quot; km güzergâh değişince yapıyla birlikte kayar; &quot;sabit&quot; km değişmez. <strong>Km ekle…</strong> tek tek ya da <code>;</code> ile liste alır, <strong>Aralıkla ekle…</strong> ilk km'den son km'ye düzenli km ekler (ters yönde de olur: 0+000'dan -0+100'e). Km hücresine <code>-0+100</code>, <code>0+125,5</code> ya da <code>125.5</code> yazılır.</li>
+<li>Netcad km listeniz varsa <strong>Km listesi oku (LIS)…</strong>. Listede güzergâhın dışında km varsa güzergâhın uzatılması sorulur; <strong>İptal</strong> derseniz liste okunmaz, proje değişmez.</li>
 <li>Sonra: <code>KM 120</code> (ya da <code>KM 0+120</code>) komutu o kesite gider.</li>
 </ol>
 <p><strong>Araya kesit eklemek.</strong> Kesitler ve tip kesitler verildikten sonra da araya kesit eklenir; siyah o km'de modelden yeniden alınır, kübaj hemen yenilenir. Yolları:</p>
@@ -275,6 +275,13 @@
 <li>Boy profilde boş yerde sağ tık → <strong>Buraya kesit ekle</strong>.</li>
 </ul>
 <p>Kaç kesit eklendiği, kazı ve dolgunun öncesi ve sonrası komut satırında yazılır. <strong>Ctrl+Z</strong> geri alır. Siyah kesitler hazır dosyadan (KSE) geliyorsa dosyada olmayan km'nin siyahı yoktur; araya kesit için arazinin üçgen model olması gerekir. <strong>Kübaj aralığı</strong> seçiliyken aralığın dışındaki km kabul edilmez.</p>
+<p><strong>Eksi km (0+000'ın gerisi).</strong> Km'ler <code>-0+100</code> ya da <code>-100</code> diye yazılır ve her yerde böyle görünür. İki ayrı iş vardır:</p>
+<ul>
+<li><strong>Güzergâhı uzat…</strong> (<code>KMUZAT -0+100</code>): güzergâh 0'dan başlıyor ama işe daha geriden girilecekse. Güzergâh ilk doğrusunun yönünde geriye (istenirse son doğrusunun yönünde ileriye) uzar. Var olan km'ler, kesitler ve aralık hacimleri değişmez. <strong>Düşey ve tip kesit de uzasın</strong> seçilirse kırmızı kot aynı eğimle, uçtaki tip kesit aynı kalarak uzar; <strong>Yalnız güzergâh</strong> seçilirse yeni yerde siyah kesit alınır, kazı ve dolgu hesaplanmaz.</li>
+<li><strong>Km başlangıcı…</strong> (<code>KMBASLANGIC 0+100 0</code>): güzergâhın üstündeki bir yer 0+000 olacaksa (köprü ekseni, birleşim yeri gibi). İlk kutuya şimdiki km'yi, ikinciye yeni km'yi yazın; ilk kutuyu boş bırakırsanız yer planda gösterilir. Arazideki hiçbir yer değişmez; düşey, tip kesit aralıkları, yapılar, dolgu bölgeleri, zemin sınıfları ve plandaki notlar birlikte kayar. Kayma miktarı kesit aralığının katı değilse (10 m aralıkta 25 m gibi) düzenli kesitler yeni km'nin katlarına oturur ve kübaj biraz değişebilir; program önceden söyler. Sahaya verilmiş aplikasyon listesi varsa program uyarır: nokta adları km taşıdığı için liste yeniden verilmelidir.</li>
+</ul>
+<p>Düşey güzergâhın ucuna yetişmiyorsa ya da uçta düşü varsa düşey uzatılmaz, program nedenini söyler: önce <strong>Düşeyi uçlara uzat</strong> kullanın ya da yalnız güzergâhı uzatın.</p>
+<p>Araya kesit eklerken ya da km listesinde güzergâhın dışında bir km yazarsanız uzatma kendiliğinden sorulur. İkisi de <strong>Ctrl+Z</strong> ile geri alınır. Onaylı kübajlar eski km'leriyle kalır. KTB, LIS, KSE, KSP, LandXML ve Excel çıktıları eksi km'yi taşır. Excel'e giden listelerde eksi km'nin önüne bir boşluk konur; yoksa Excel &quot;-0+100&quot; yazısını toplama işlemi sanıp 100 gösterir.</p>
 <h3 id="a6-tip-kesit">A6. Tip kesit<a class="anchor" href="#a6-tip-kesit" aria-label="Bu başlığa bağlantı">#</a></h3>
 <p>Üç yoldan biri:</p>
 <p><strong>a) Dosyadan:</strong> <strong>Güzergâh / Kesit → Enkesit → Tip kesit oku (PLX / DWG)…</strong> (Netcad PLX ya da proje paftasındaki tip kesit çizimi; paftada hidrolik tablodan kanal ölçüleri, çizimden kazı çizgisi ve taramalardan beton / taş öğeleri okunur). PLX'in <strong>Şevler</strong> ve <strong>Duvarlar</strong> sekmesinde tanım varsa okunmaz ve uyarı çıkar: o şevi ya da duvarı tip kesitte kendiniz girin.</p>

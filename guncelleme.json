@@ -1,19 +1,18 @@
 {
-  "surum": "0.99.35",
+  "surum": "0.99.36",
   "tarih": "2026-12-24",
-  "ad": "ProCAD-0.99.35-kurulum.exe",
-  "boyut": 103236726,
-  "sha256": "5D4CEF2632107142B3BC97301FF6BE19F57620072006CEDE0DF2207F62D64583",
-  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.35/ProCAD-0.99.35-kurulum.exe",
+  "ad": "ProCAD-0.99.36-kurulum.exe",
+  "boyut": 103291054,
+  "sha256": "9A1C08DFF49EE34102AD9D3018455B9904ADBFE9B2A9A44CD2FBBED675AF007B",
+  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.36/ProCAD-0.99.36-kurulum.exe",
   "notlar": [
-    "Palyeli kazı (PALYELIKAZI): çizdiğiniz tabandan ya da üst kenardan, şev ve palyeleriyle araziye bağlanan kazı yüzeyi. Kotu ya da istediğiniz hacmi verirsiniz, öbürünü program bulur.",
-    "Depo sahası (DEPOSAHASI): çizdiğiniz etekten ya da üst platformdan palyeli dolgu; \"şu hacim hangi kota kadar çıkar\" sorusunu yanıtlar.",
-    "Rampa ve servis yolu (RAMPA): çizdiğiniz eksenden, bitiş kotu ya da eğimle; dönüşler yuvarlatılır, iki yanına kazı ve dolgu şevi gelir.",
-    "Bu yüzeyler projeye ek yüzey olarak eklenir: kesitlerde görünür, kot kot hacmi alınır. Arazi modeli değişmez.",
-    "Havza (HAVZA): dere üzerinde çıkış noktasını gösterin; yağış alanı, havza sınırı, ana kol boyu ve harmonik eğim araziden bulunup çizime eklenir.",
-    "Taşkın debileri (DEBI): DSİ sentetik, Mockus, Snyder ve rasyonel yöntemle; yağış frekans analizi, eğri numarası, hidrograf ve Excel dökümü birlikte.",
-    "Kaydedilen debiler kanal projecisi, düşey profil uzmanı ve projeci pencerelerinde listeden seçilir.",
+    "Eksi km: güzergâh 0+000'ın gerisine gidebilir. Kesit alma, km listesi, kübaj, paftalar ve KTB, LIS, KSE, KSP dosyaları eksi km ile çalışır.",
+    "Güzergâhı uzat (KMUZAT): örneğin KMUZAT -0+100 yazın; güzergâh ilk doğrusunun yönünde geriye uzar, var olan km'ler değişmez. İsterseniz düşey ve tip kesit de uzar.",
+    "Km başlangıcı (KMBASLANGIC): seçtiğiniz km ya da planda gösterdiğiniz yer yeni km'sini alır; öncesi eksi km olur. Düşey, tip kesit aralıkları, km listesi ve yapılar birlikte kayar.",
+    "Km listesinde \"Aralıkla ekle…\": ilk km, son km ve aralığı yazın (0+000'dan -0+100'e gibi), km'ler sırayla eklenir.",
+    "Kesit eklerken ya da km listesi okurken güzergâhın dışında bir km varsa program uzatmayı sorar.",
+    "Eksi km'li tablolar Excel'de formüle dönmez.",
     "Eski projelerin kübajı değişmez."
   ],
-  "imza": "PKytRtt4+X+3/TzpB7sGGBtuTC6WCVTRGaZRo0KB/uvIhzo32/RFeeVrRur7zT5oYjfb50nizBisht2DvJtiUw=="
+  "imza": "OAEDxjcjhg1Ag0j1XCMNPxd+Vi7dtYpajUO7FAL2Cef0yqfkX5B4h8ylx2I8KyDSnFmX66xOH5w08wmUqXc7cw=="
 }

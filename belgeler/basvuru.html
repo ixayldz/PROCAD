@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.35" defer></script>
+<script src="../assets/js/config.js?v=0.99.36" defer></script>
 <script src="../assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.35</span>
+      <span class="ver" data-surum>0.99.36</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -1242,6 +1242,14 @@
 <td>Kesit aralığını 10 m yap (değersiz: pencereyi açar)</td>
 </tr>
 <tr>
+<td><code>KMUZAT -0+100</code> (GUZERGAHUZAT, EKSIKM)</td>
+<td>Güzergâhı 0+000'ın gerisine ya da sonunun ötesine uzat (değersiz: pencereyi açar)</td>
+</tr>
+<tr>
+<td><code>KMBASLANGIC 0+100 0</code> (KMKAYDIR)</td>
+<td>Km başlangıcını değiştir: 0+100 artık 0+000</td>
+</tr>
+<tr>
 <td><code>KESITEKLE 0+125</code></td>
 <td>Araya kesit ekle (değersiz: pencereyi açar; liste ya da iki km arası)</td>
 </tr>
@@ -2139,7 +2147,7 @@
 </tr>
 <tr>
 <td><strong>Güzergâh / Kesit</strong></td>
-<td><strong>Güzergâh Tanımla</strong> (Eksen çiz, Güzergâh oku (KTB / LandXML)…, Eksenler, Güzergâh uzmanı, Güzergâh tablosu, Şöme tablosu…, Güzergâh denetimi) · <strong>Boykesit / Düşey</strong> (Düşey noktalar…, Düşey profil uzmanı, KSP ile karşılaştır) · <strong>Enkesit</strong> (Tip kesit editörü, Kesit aralığı…, Kesit genişliği…, Kurp başı ve sonunda kesit, Km listesi, Seçili kesitin noktaları…, Kesitlerle karşılaştır, Tip kesit oku (PLX / DWG)…, Km listesi oku (LIS)…)</td>
+<td><strong>Güzergâh Tanımla</strong> (Eksen çiz, Güzergâhı uzat…, Km başlangıcı…, Güzergâh oku (KTB / LandXML)…, Eksenler, Güzergâh uzmanı, Güzergâh tablosu, Şöme tablosu…, Güzergâh denetimi) · <strong>Boykesit / Düşey</strong> (Düşey noktalar…, Düşey profil uzmanı, KSP ile karşılaştır) · <strong>Enkesit</strong> (Tip kesit editörü, Kesit aralığı…, Kesit genişliği…, Kurp başı ve sonunda kesit, Km listesi, Seçili kesitin noktaları…, Kesitlerle karşılaştır, Tip kesit oku (PLX / DWG)…, Km listesi oku (LIS)…)</td>
 </tr>
 <tr>
 <td><strong>Kübaj / Çıktı</strong></td>
