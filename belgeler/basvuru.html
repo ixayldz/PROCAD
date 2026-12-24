@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.34" defer></script>
+<script src="../assets/js/config.js?v=0.99.35" defer></script>
 <script src="../assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.34</span>
+      <span class="ver" data-surum>0.99.35</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -800,6 +800,53 @@
 <li>Pafta antetinde iş adı ve hazırlayan yazılır; birden çok eksende eksen adı eklenir.</li>
 <li>Sonuç listesinde dosya, durum (tamam / atlandı / hata) ve açıklama görünür; <strong>Klasörü aç</strong> klasörü açar.</li>
 </ul>
+<h3 id="havza-ve-debi-hidrolik-taskin-havza-ve-debi-komutlar-havza-d">Havza ve debi (Hidrolik → Taşkın → Havza ve debi, komutlar: HAVZA, DEBI)<a class="anchor" href="#havza-ve-debi-hidrolik-taskin-havza-ve-debi-komutlar-havza-d" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>Dere yatağında gösterdiğiniz noktanın yağış alanını araziden bulur; yağış ve eğri numarasından Q2 … Q10000 taşkın debilerini hesaplar. Kesitlere ve kübaja dokunmaz. Havza ölçüleri elinizdeyse araziyi hiç kullanmadan elle yazabilirsiniz.</p>
+<p><strong>1. Havza.</strong> <strong>Çıkış noktasını planda göster…</strong> ile debisi istenen yere (köprü, menfez, projenin başı) tıklayın.</p>
+<ul>
+<li><strong>Arazi:</strong> havza çoğunlukla ölçü alanının çok dışına taşar. <em>Copernicus 30 m</em> internetten iner (projenin koordinat sistemi tanımlı olmalı), <em>yükseklik modeli dosyası</em> GeoTIFF'tir (dosyanın dilimi ya da datumu projeninkinden başkaysa program çevirir), <em>projedeki arazi</em> yalnız havzanın tamamını ölçtüyseniz işe yarar. Havza kenara dayandıkça program daha geniş alan okur.</li>
+<li><strong>Dere yatağı:</strong> 30 m'lik model ovadaki dar yatağı göremez ve suyu başka yere götürür; alan kat kat küçük çıkabilir. Bu yüzden güzergâhlı projede su <strong>güzergâh boyunca</strong> akıtılır. Güzergâh yoksa dereyi çizin, seçin ve <em>Planda seçili çizgiler boyunca aksın</em> deyin.</li>
+<li><strong>Yakalama yarıçapı:</strong> tıkladığınız yerin bu kadar çevresinde üstünden en çok su geçen yere oturtulur. Yakında büyük bir dere varsa ona kaymaması için küçültün.</li>
+<li>Çıkan ölçüler: yağış alanı A, en uzun akarsu kolu L, ağırlık merkezinden çıkışa Lc, harmonik eğim S (ana kolun 10 eşit parçasından). Hepsi elle düzeltilebilir. <strong>Havzayı çizime ekle</strong> sınırı, ana kolu ve dere ağını HAVZA_… katmanlarına yazar.</li>
+<li>Projedeki kot ile okunan arazinin kotu çıkışta 20 m'den çok ayrılıyorsa pencere uyarır: koordinat sistemi ya da dilim yanlış tanımlanmış demektir.</li>
+</ul>
+<p><strong>2. Yağış.</strong> İstasyonların yinelenmeli günlük en büyük yağışları (mm); Excel'den hücre hücre yapıştırılır.</p>
+<ul>
+<li><strong>Yıllık ölçülerden hesapla…:</strong> en az 10 yılın en büyük günlük yağışından altı dağılım (Normal, Log-Normal 2 ve 3 parametreli, Pearson Tip-3, Log-Pearson Tip-3, Gumbel) ve Kolmogorov–Smirnov sınaması; en uygunu üstte gelir, siz seçersiniz.</li>
+<li><strong>Ağırlıkları bul (Thiessen):</strong> istasyon koordinatlarından, havzanın her yerini en yakın istasyona sayarak.</li>
+<li><strong>Plüviyograf oranı</strong> (kısa sürede düşen yağışın 24 saatliğe oranı) istasyona, <strong>alan katsayısı</strong> havzanın büyüklüğüne bağlıdır. Program bunları uydurmaz: oranı boş süre hesaplanmaz, alan katsayısı boşsa 1 alınır ve söylenir.</li>
+<li><strong>Yağışın süre içinde dağılımı:</strong> DSİ A bölgesi eğrisi hazırdır; B ve C bölgelerinde 12 oranı siz girersiniz.</li>
+</ul>
+<p><strong>3. Akış.</strong> <strong>Araziden CN bul…</strong> arazi örtüsü ve toprak grubundan alan ağırlıklı eğri numarasını verir (SCS / TR-55 tablosu). Yağıştan önceki toprak kuru, orta ya da doygun seçilir; baz akım debiye eklenir.</p>
+<p><strong>4. Yöntemler ve sınırları</strong> (DSİ hidroloji şartnamesinden; sınır dışındaki sonuç <strong>!</strong> ile işaretlenir):</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Yöntem</th>
+<th>Ne zaman</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DSİ sentetik</td>
+<td>Yağış alanı 1–1000 km² ve yükselme süresi en az 2 saat</td>
+</tr>
+<tr>
+<td>Mockus</td>
+<td>Toplanma süresi 30 saate kadar; küçük havzada 1–2 saatlik plüviyograf oranı gerekir</td>
+</tr>
+<tr>
+<td>Snyder</td>
+<td>1000 km²'den büyük havza; Ct ve Cp bölgedeki akım istasyonundan girilir</td>
+</tr>
+<tr>
+<td>Rasyonel</td>
+<td>1 km²'den küçük havza; akış katsayısı C girilir</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Projeye kaydet</strong> girdileri ve <strong>esas alınan yöntemin</strong> debilerini projeyle saklar (birden çok dere olabilir). Kanal boyutlandır, Düşey profil uzmanı ve Projeci pencerelerinde <strong>Debi hesabından al</strong> listesi çıkar; seçince Q100 ve Q500 dolar. <strong>Excel…</strong> debi tablosu, yöntemler, havza, yağış, süreler ve hidrografları ayrı sayfalara yazar.</p>
+<p><strong>Doğruluk:</strong> yöntemler yayımlanmış hesaplarla denenmiştir (Meteoroloji'nin Arhavi, DSİ yöntemiyle yayımlanan Ballıöz ve Sarıyer örnekleri; Netcad'in Eskipazar Çayı debileri, yayımlanmayan alan katsayıları sonuçlardan geri çözülerek %1 içinde). Araziden havza: Netcad'in 670 km² bulduğu Eskipazar'da, yaklaşık aynı çıkış noktasında 662 km²; DSİ'nin 1,41 km² verdiği küçük bir derede 1,59 km² (%13 fazla). Küçük havzada sınırı mutlaka planla denetleyin.</p>
 <h3 id="su-yuzu-km-km-kanal-ve-taskin-siniri-hidrolik-taskin-taskin">Su yüzü km km kanal ve Taşkın sınırı (Hidrolik → Taşkın → Taşkın sınırı, komut: TASKIN)<a class="anchor" href="#su-yuzu-km-km-kanal-ve-taskin-siniri-hidrolik-taskin-taskin" aria-label="Bu başlığa bağlantı">#</a></h3>
 <p><strong>Su yüzü</strong> (boy profildeki mavi çizgi) artık her km'de o km'nin <strong>tip kesitindeki kanal tanımıyla</strong> hesaplanır. Kanal tanımı olmayan tip kesitte debisi tanımlı ilk kanal kullanılır. Kanalın değiştiği yerde (ör. b × H farklı iki tip kesit) enerji denklemi iki kesit arasında kurulur ve <strong>geçiş kaybı</strong> eklenir: hız yüksekliği farkının daralmada 0,1, genişlemede 0,3 katı. Her geçiş notlarda ayrıca yazılır (&quot;Kanal geçişi …&quot;).</p>
 <p><strong>Debi:</strong> tip kesit kanalındaki <strong>denetim debisi (QCheck)</strong>; yoksa proje debisi. Debi ya da kanal tanımı yoksa Taşkın sınırı penceresi ne gerektiğini söyler (<strong>Hidrolik → Proje tasarımı → Kanal boyutlandır</strong> ya da <strong>Düşey profil uzmanı</strong>; sonra pencereyi yeniden açın).</p>
@@ -1616,6 +1663,16 @@
 <li><strong>Fark haritasını planda göster</strong> ve <strong>Excel…</strong> (alanlar, kot kot tablo ve birden çok alan varsa alan alan dilimler ayrı sayfalarda).</li>
 <li>Yöntem prizmatiktir (iki yüzeyin üçgenleri tam kesiştirilir). Hakediş kübajı kesitlerden ortalama alanla hesaplandığı için iki sonuç bir miktar farklı çıkar; bu olağandır.</li>
 </ul>
+<p><strong>Palyeli kazı, depo sahası, rampa (Arazi Modeli → Analiz; komutlar PALYELIKAZI, DEPOSAHASI, RAMPA):</strong> planda çizdiğiniz çizgiden tasarım yüzeyi kurar. Sonuç <strong>ek ölçü yüzeyi</strong> olarak eklenir; siyah arazi ve kübaj değişmez.</p>
+<ul>
+<li><strong>Palyeli kazı:</strong> kapalı çizgi ya <strong>tabandır</strong> (şev dışa doğru yükselip araziye kavuşur) ya da <strong>üst kenardır</strong> (şev içe doğru iner). Şev, palye yüksekliği ve genişliği verilir; palye yüksekliği 0 ise tek şev olur.</li>
+<li><strong>Depo sahası:</strong> kapalı çizgi ya <strong>etektir</strong> (dolgu içe doğru yükselir) ya da <strong>üst platformdur</strong> (dolgu dışa doğru iner).</li>
+<li><strong>Hacmi ben veriyorum, kotu bul:</strong> istenen kazı ya da depo hacmini veren taban / üst kot aranır, cm'ye yuvarlanır. Kabarma payını hacme siz eklersiniz.</li>
+<li><strong>Palye başlangıç kotu:</strong> palyeler bu kottan yukarı ve aşağı sayılır (ör. 100 ve 5 m: 95, 100, 105). Boşsa tabandan ya da üst platformdan sayılır.</li>
+<li><strong>Rampa / servis yolu:</strong> açık çizgi yolun eksenidir. Genişlik, başlangıç kotu ve bitiş kotu ya da eğim verilir; iki yanda ve uçlarda kazı ve dolgu şevi araziye kavuşur. Kazı çukurunun içine rampa için önce kazıyı ekleyin, sonra <strong>Üstünde çalışılan yüzey</strong> olarak o kazıyı seçin. Çukurun içini kendiliğinden dolanan sarmal yol çizilmez; ekseni siz çizersiniz.</li>
+<li><strong>Projeye ekle</strong> yüzeyi ve istenirse kotlu taban, palye ve birleşme çizgilerini (TASARIM_… katmanları) ekler. <strong>Ekle ve hacmini kot kot aç</strong> aynı yüzeyle Hacim hesabı penceresini açar.</li>
+<li>Tasarım arazi modelinin dışına taşıyorsa ya da araziye kavuşamıyorsa pencere bunu söyler.</li>
+</ul>
 <p><strong>Eş yükselti eğrileri:</strong> planda Eş yükselti eğrileri katmanında, siyah modelden kendiliğinden (model değişince yenilenir).</p>
 <ul>
 <li>Aralık modelin kot farkına göre otomatik (en çok ~60 eğri: 0.25, 0.5, 1, 2, 5 … m); Arazi Modeli → Eğri → Eğri geçir… ile aralık ve ana eğri sıklığı (varsayılan her 5. eğri) verilir. Ana eğriler kalın, kotları yazılı.</li>
@@ -1884,6 +1941,7 @@
 </ul>
 <p>4b. <strong>Kanal projecisi (Hidrolik → Proje tasarımı → Kanal boyutlandır):</strong> hidrolik tablonun girdilerinden (Q100, Q500, eğim, Manning n) kanal ölçülerini, beton ağırlık duvarını ve tip kesiti DSİ proje raporlarındaki sırayla üretir.</p>
 <ul>
+<li><strong>Debiyi projeden alır.</strong> Havza ve debi penceresinde kaydettiğiniz dereler &quot;Debi hesabından al&quot; listesindedir.</li>
 <li><strong>Debiyi dosyadan alır.</strong> &quot;Debi dosyasından al…&quot; düğmesi hidroloji tablosunu (Excel / CSV / PDF) okur: başlıktaki Q2 … Q10000 sütunları tanınır (alt simgeli <code>Q₁₀₀</code>, boşluklu <code>Q 100</code>, birimli <code>Q100 (m³/s)</code> yazımları dahil), her satır bir dere olur ve yağış alanı varsa o da okunur. Birden çok dere varsa listeden seçersiniz (büyük debili başta); seçilenin Q100 ve Q500 değerleri alanlara yazılır. Taranmış görüntüde metin katmanı olmadığı için okunmaz, o zaman debiler elle girilir.</li>
 <li><strong>Kuralları aralık olarak verirsiniz, program önerir.</strong> &quot;Eğim en az / en çok (%)&quot; doldurulursa eğim tek değer olmaktan çıkar, <strong>tasarımın parçası</strong> olur: her taban genişliği için aralık taranır ve o genişliği en iyi karşılayan eğim seçilir (J sütununda görünür). &quot;Duvar yüksekliği en az / en çok (m)&quot; standart ölçü listesini kısar. İç açıklık zaten debinin gerektirdiği kadar kalır — aday sıralaması &quot;en dar yapı&quot; olduğu sürece daha geniş kesit önerilmez. Küplüce debileriyle (Q100 24.70 / Q500 33.90), eğim %1–2.5 ve duvar 2.00–3.00 m kurallarıyla: en dar aday <strong>b 2.50 × H 3.00, J %2.19</strong> (yapı 3.40 m, beton 2.52 m³/m), sonra b 3.00 × H 3.00 J %1.25 ve b 3.50 × H 3.00 J %1.06.</li>
 <li><strong>Kritik akımdan kaçınılır.</strong> Eğimde serbestlik varken kanal Froude 0.8–1.2 bandına oturtulmaz (orada su yüzü kararsızdır, yerel sıçramalar olur). Aynı b = 3.00 kesiti sabit %2.5 eğimde Fr 1.06 verirken, aralıktan seçilen %1.25 eğimde Fr 0.75 — nehir rejimi. Kaçış yoksa aday yine listelenir ama durumu &quot;Fr … kritik akıma yakın&quot; diye yazılır. Gerçek bir uygulama projesinin değerleriyle birebir doğrulandı.</li>

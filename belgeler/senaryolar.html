@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.34" defer></script>
+<script src="../assets/js/config.js?v=0.99.35" defer></script>
 <script src="../assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.34</span>
+      <span class="ver" data-surum>0.99.35</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -801,6 +801,15 @@
 <li><strong>Excel…</strong> ile kaydedin.</li>
 </ol>
 <p><strong>Yığın hacmi (tek ölçüm varsa):</strong> yığının çevresini, zemine değdiği yerden çizin. İlk yüzey olarak <strong>Yığın tabanı (alanın kenar kotlarından)</strong>, son yüzey olarak ölçtüğünüz modeli seçin; &quot;Dolgu&quot; sütunu yığının hacmidir. Yığını LAS / LAZ'dan alıyorsanız <strong>Zemin seçimi</strong>nde &quot;Yalnız seçilen sınıflar&quot; deyin (sınıflanmamış bulutta 0 ve 1): zemin süzgeci yığını bina gibi ayıklar, hacim eksik çıkar.</p>
+<h3 id="c5c-palyeli-kazi-depo-sahasi-ve-rampa-tasarlamak">C5c. Palyeli kazı, depo sahası ve rampa tasarlamak<a class="anchor" href="#c5c-palyeli-kazi-depo-sahasi-ve-rampa-tasarlamak" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>Malzeme ocağı, gölet çanağı ve hafriyat deposu için. Arazi modeli ve kübaj değişmez; tasarım ayrı bir yüzey olarak eklenir.</p>
+<ol>
+<li>Kapalı çizgiyi çizin: kazıda taban ya da üst kenar, depoda etek ya da üst platform. Rampada yolun eksenini açık çizgiyle çizin.</li>
+<li>Çizgiyi seçip <code>PALYELIKAZI</code>, <code>DEPOSAHASI</code> ya da <code>RAMPA</code> yazın.</li>
+<li>Kotu yazın ya da <strong>Hacmi ben veriyorum, kotu bul</strong> deyip istenen m³'ü verin. Şevi, palye yüksekliğini ve genişliğini girin. <strong>Hesapla</strong> plan ve kesit önizlemesini yeniler.</li>
+<li><strong>Ekle ve hacmini kot kot aç</strong> ile hacim tablosuna geçin; Excel oradadır.</li>
+</ol>
+<p>Kazı çukurunun içine servis yolu için önce kazıyı ekleyin, sonra <code>RAMPA</code> penceresinde <strong>Üstünde çalışılan yüzey</strong> olarak o kazıyı seçin.</p>
 <h3 id="c6-kubaji-onaylamak-yapilan-is">C6. Kübajı onaylamak (yapılan iş)<a class="anchor" href="#c6-kubaji-onaylamak-yapilan-is" aria-label="Bu başlığa bağlantı">#</a></h3>
 <ol>
 <li>Projeyi kaydedin.</li>
@@ -1067,7 +1076,15 @@
 <p>Dikkat: Parsel Sorgu verisi bilgilendirme amaçlıdır. Resmî kamulaştırma planı Kadastro Müdürlüğünün onaylı verisine dayanmalıdır; mülkiyet (malik) bilgisi bu veride yoktur, tapudan alınan listeyle girilir.</p>
 <h3 id="f5-hidrolik-kanal-boyutlandirma-su-yuzu-taskin">F5. Hidrolik: kanal boyutlandırma, su yüzü, taşkın<a class="anchor" href="#f5-hidrolik-kanal-boyutlandirma-su-yuzu-taskin" aria-label="Bu başlığa bağlantı">#</a></h3>
 <ul>
-<li><strong>Kanal boyutlandır</strong> (Hidrolik → Proje tasarımı): <strong>Debi dosyasından al…</strong> düğmesiyle hidroloji tablosunu (Excel / CSV / PDF) okutabilirsiniz; Q2…Q10000 sütunları tanınır. Eğim ve duvar yüksekliği için en az / en çok sınır verip aday kesitleri (b, H, h100, h500, V, hava payı, Fr, beton ve taş metrajı, durum) karşılaştırırsınız. Hava payı DSİ şartnamesindeki ∆h = 0.60 + 0.036·V·h^⅓ bağıntısıyla hesaplanır. <strong>Uygula</strong> tip kesidi bütün güzergâha yazar. Bu bir ön tasarımdır.</li>
+<li><strong>Havza ve debi</strong> (Hidrolik → Taşkın, komutlar <code>HAVZA</code> ve <code>DEBI</code>): hidroloji raporu yoksa debiyi kendiniz hesaplayın.
+<ol>
+<li><strong>Çıkış noktasını planda göster…</strong> deyip projenin başındaki dere yatağına tıklayın. Copernicus arazisi iner, havza sınırı ve ana kol çizilir. Sınırı altlıkla karşılaştırın.</li>
+<li>Meteoroloji'den aldığınız yinelenmeli günlük yağışları ve plüviyograf oranlarını girin. Elinizde yıl yıl ölçü varsa <strong>Yıllık ölçülerden hesapla…</strong></li>
+<li><strong>Araziden CN bul…</strong> ile eğri numarasını verin, <strong>Hesapla</strong> deyin.</li>
+<li>Tablodaki yöntemlerden havzanıza uygun olanı (yanında <strong>!</strong> olmayanı) <strong>Esas alınan yöntem</strong> yapın, <strong>Projeye kaydet</strong> deyin.</li>
+</ol>
+</li>
+<li><strong>Kanal boyutlandır</strong> (Hidrolik → Proje tasarımı): kaydettiğiniz dere <strong>Debi hesabından al</strong> listesindedir. <strong>Debi dosyasından al…</strong> düğmesiyle hidroloji tablosunu (Excel / CSV / PDF) okutabilirsiniz; Q2…Q10000 sütunları tanınır. Eğim ve duvar yüksekliği için en az / en çok sınır verip aday kesitleri (b, H, h100, h500, V, hava payı, Fr, beton ve taş metrajı, durum) karşılaştırırsınız. Hava payı DSİ şartnamesindeki ∆h = 0.60 + 0.036·V·h^⅓ bağıntısıyla hesaplanır. <strong>Uygula</strong> tip kesidi bütün güzergâha yazar. Bu bir ön tasarımdır.</li>
 <li><strong>Su yüzü:</strong> tip kesitte debili kanal tanımı varsa boy profilde mavi su yüzü çizilir (nehir rejimi mavi, sel rejimi kesik açık mavi, hava payı 0.5 m'den az olan yer kırmızı, kanal üstü gri kesik); profil değiştikçe yenilenir. Sol panelde <strong>Su yüzü (boy profilde)</strong> ile kapatılır.</li>
 <li><strong>Taşkın sınırı</strong> (Hidrolik → Taşkın → Taşkın sınırı, komut <code>TASKIN</code>): su kotunu her kesitte arazi ile kesiştirir. Sütunlar: Km, Su kotu, Kanal üst kotu, Hava payı, Sol / Sağ yayılım, Taşıyor, Kesit yetmedi. <strong>Sınırı çizime ekle</strong> sınırı TASKIN_SINIRI katmanına yazar (plan DXF'ine de gider). Planda <strong>Taşkın sınırı</strong> katmanında açık mavi bant, kesitin yetmediği uçta kırmızı nokta görünür. Debi ya da kanal tanımı yoksa pencere ne gerektiğini söyler. Yayılım <strong>kesit genişliği</strong> kadar aranır: yetmiyorsa <strong>Kesit genişliği…</strong> artırın.</li>
 <li><strong>HEC-RAS geometri…</strong> (Hidrolik → Taşkın ya da <strong>Kübaj / Çıktı → Çıktılar</strong>; komut <code>HECRAS</code>): etkin eksenin kesitlerini <code>.g01</code> dosyasına yazar. Komut üç değer sorar: <strong>Kesit</strong> (1 proje, 0 mevcut durum), <strong>Kanal Manning n</strong> ve <strong>taşkın yatağı Manning n</strong>. Akış yönü kırmızı kottan bulunur; kesitler mansaba bakarak yazılır; HEC-RAS bir kesitte en çok 500 nokta aldığından fazlası seyreltilir. Debi ve sınır koşullarını HEC-RAS'ta girersiniz. HEC-RAS'ta <strong>File → Open Geometry Data</strong> ile açın. <strong>Dosya HEC-RAS'ta açılarak henüz denenmedi: ilk kullanımda kesitleri HEC-RAS'ta kontrol edin.</strong></li>
@@ -1705,6 +1722,10 @@
 <tr>
 <td>İki yüzey arası hacim: çizilen alanda, kot kot, yığın tabanıyla</td>
 <td><code>HACIM</code></td>
+</tr>
+<tr>
+<td>Palyeli kazı, depo sahası, rampa: kota ya da istenen hacme göre</td>
+<td><code>PALYELIKAZI</code>, <code>DEPOSAHASI</code>, <code>RAMPA</code></td>
 </tr>
 <tr>
 <td>Taban kotuna göre hacim, eğimli yüzey alanı, iki yüzeyin kot farkı</td>
