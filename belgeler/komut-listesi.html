@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.36" defer></script>
+<script src="../assets/js/config.js?v=0.99.37" defer></script>
 <script src="../assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.36</span>
+      <span class="ver" data-surum>0.99.37</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -649,6 +649,14 @@
 <tr>
 <td><code>KMBASLANGIC 0+100 0</code> (<code>KMKAYDIR</code>)</td>
 <td>Km başlangıcını değiştir: 0+100 artık 0+000; <code>KMBASLANGIC -0+100</code>: ilk km -0+100 olur</td>
+</tr>
+<tr>
+<td><code>KOTADLARI</code> (<code>SATIRADLARI</code>)</td>
+<td>Enkesitteki kot satırlarının adları: proje kazı kotu, siyah kot, eksene mesafe, kırmızı kot</td>
+</tr>
+<tr>
+<td><code>KESITSINIRLA</code> (<code>SIYAHSINIRLA</code>)</td>
+<td>Enkesitte siyahı proje kazısının yazılan metre kadar dışında keser (ör. <code>KESITSINIRLA 2</code>; <code>0</code> kaldırır); yalnız çizim</td>
 </tr>
 <tr>
 <td><code>KESITEKLE 0+125</code> (<code>ARAYAKESIT</code>)</td>

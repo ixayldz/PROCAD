@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
 <link rel="stylesheet" href="assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="assets/js/config.js?v=0.99.36" defer></script>
+<script src="assets/js/config.js?v=0.99.37" defer></script>
 <script src="assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="index.html" aria-label="ProCAD ana sayfa">
       <img src="assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.36</span>
+      <span class="ver" data-surum>0.99.37</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -62,7 +62,7 @@
   <section class="hero" aria-labelledby="hero-baslik">
     <div class="container">
       <div class="hero-copy">
-        <span class="eyebrow">Sürüm <span data-surum>0.99.36</span> · Windows 10 / 11</span>
+        <span class="eyebrow">Sürüm <span data-surum>0.99.37</span> · Windows 10 / 11</span>
         <h1 id="hero-baslik">Yapım işleri, <span class="accent">siyah alımdan hakedişe</span> tek programda.</h1>
         <p class="lead">ProCAD, üçgen arazi modeli, güzergâh, boy profil, enkesit, tip kesit ve kübajı birbirine bağlı tutar. Güzergâhı değiştirdiğinizde kesitler ve kübaj kendiliğinden yenilenir. <a href="kullanim.html">Sekiz sesli derste örnek projeyi izleyin.</a></p>
         <div class="hero-cta">
@@ -262,14 +262,14 @@
       <div class="section-head">
         <span class="kicker">Birlikte çalışma</span>
         <h2 id="bicim-baslik">Netcad dosyalarıyla çalışır</h2>
-        <p>ProCAD, Netcad dosya biçimlerini okur ve yazar; işinizi yarıda bırakmadan iki program arasında gidip gelebilirsiniz. Deneysel olan çıktılar açıkça işaretlidir.</p>
+        <p>ProCAD, Netcad dosya biçimlerini okur ve yazar; işinizi yarıda bırakmadan iki program arasında gidip gelebilirsiniz.</p>
       </div>
       <div class="table-wrap">
         <table class="formats">
           <caption class="sr-only">Dosya biçimleri: okuma ve yazma desteği</caption>
           <thead><tr><th scope="col">Biçim</th><th scope="col">İçerik</th><th scope="col">Okuma</th><th scope="col">Yazma</th><th scope="col">Not</th></tr></thead>
           <tbody>
-            <tr><td>NCZ</td><td>Netcad üçgen modeli ve çizim</td><td class="yes">Evet</td><td><span class="tag">Deneysel</span></td><td>Yazma yalnız plan ve arazi modeli çıktısında; Netcad'de açılarak doğrulanmalı. Yazı, yay ve bloklar yazılmaz.</td></tr>
+            <tr><td>NCZ</td><td>Netcad üçgen modeli ve çizim</td><td class="yes">Evet</td><td class="yes">Evet</td><td>Farklı kaydet ile ekrandaki iş olduğu gibi yazılır; NCZ, DWG ve DXF aynı pencerede.</td></tr>
             <tr><td>NCN / TXT</td><td>Kodlu nokta dosyası</td><td class="yes">Evet</td><td class="yes">Evet</td><td>Okurken ProCAD kendi modelini kurar; aplikasyon noktaları NCN olarak yazılır.</td></tr>
             <tr><td>KTB</td><td>Güzergâh (yatay + düşey)</td><td class="yes">Evet</td><td class="yes">Evet</td><td>Geçiş eğrisi (klotoid) alanları spiralli gerçek bir KTB ile henüz doğrulanmadı.</td></tr>
             <tr><td>LIS</td><td>Km listesi</td><td class="yes">Evet</td><td class="yes">Evet</td><td>Netcad takımı içinde.</td></tr>
@@ -337,7 +337,7 @@
       <div class="faq">
         <details>
           <summary>Netcad'in yerine mi geçer?</summary>
-          <div><p>ProCAD, dere ıslahı işinin kesit, kübaj ve hakediş kısmına odaklanır ve Netcad dosyalarıyla birlikte çalışır: NCZ, NCN, KTB, LIS, KSE, KSP, PLX okur; KTB, LIS, KSE, KSP, PLX yazar. Bazı çıktılar (ör. NCZ yazma) deneyseldir. İdareye teslim etmeden önce sonuçları gerekirse Netcad ile doğrulayın; programın yapamadıkları <a href="belgeler/sinirlar.html">Sınırlar</a> sayfasında yazılıdır.</p></div>
+          <div><p>ProCAD, dere ıslahı işinin kesit, kübaj ve hakediş kısmına odaklanır ve Netcad dosyalarıyla birlikte çalışır: NCZ, NCN, KTB, LIS, KSE, KSP, PLX okur; NCZ, KTB, LIS, KSE, KSP, PLX yazar. İdareye teslim etmeden önce sonuçları gerekirse Netcad ile doğrulayın; programın yapamadıkları <a href="belgeler/sinirlar.html">Sınırlar</a> sayfasında yazılıdır.</p></div>
         </details>
         <details>
           <summary>Kübaj Netcad'den farklı çıkarsa ne yapmalıyım?</summary>
@@ -377,7 +377,7 @@
         <h2 id="son-cta">Kendi projenizde deneyin</h2>
         <p>30 gün boyunca bütün özellikler açık. Netcad dosyalarınızı okutun, kübajı karşılaştırın.</p>
         <div class="hero-cta" style="margin:0">
-          <a class="btn btn-primary" href="indir.html">İndir — sürüm <span data-surum>0.99.36</span></a>
+          <a class="btn btn-primary" href="indir.html">İndir — sürüm <span data-surum>0.99.37</span></a>
           <a class="btn btn-ghost" href="belgeler/senaryolar.html">Senaryo A: Netcad dosyalarından proje</a>
         </div>
       </div>

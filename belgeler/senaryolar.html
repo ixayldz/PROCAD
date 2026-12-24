@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.36" defer></script>
+<script src="../assets/js/config.js?v=0.99.37" defer></script>
 <script src="../assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.36</span>
+      <span class="ver" data-surum>0.99.37</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -288,7 +288,7 @@
 <p><strong>b) Elle tanımlamak için Netpro → Tip kesit editörü</strong> komutunu açın.</p>
 <ol>
 <li><strong>Yeni</strong> veya <strong>Kopyala</strong> ile bir tanım oluşturun. Adını ve gerekiyorsa eksen kodunu girin.</li>
-<li><strong>Ofset</strong> eksenden dışa başlangıç mesafesidir. <strong>Kot farkı</strong> kırmızı kota göre başlangıç yüksekliğidir. Eksenden başlayan bir tabanda ofseti sıfır bırakın.</li>
+<li><strong>Başlangıç yatay (m)</strong> eksenden dışa başlangıç mesafesidir; eksenden başlayan bir tabanda sıfır bırakın. <strong>Başlangıç düşey (m)</strong> tip kesitin kırmızı kotun ne kadar üstünden ya da altından başlayacağıdır: kazı KTB'deki kırmızı kotun 50 cm altından başlasın diye <code>-0.50</code> yazın. <strong>Simetrik</strong> açıkken sağ taraf da aynı değeri alır; kapalıysa sağın kutusuna da yazın. Enkesitte bu kot kırmızı kottan ayrı, <strong>Proje kazı kotu</strong> diye yazılır (adını değiştirmek için aşağıda <strong>Kot adları</strong>).</li>
 <li>Platform adımlarını eksenden dışa doğru sıralayın. <strong>+ Ekle</strong> seçili satırın altına yeni adım getirir. Yatay ve düşey ölçüleri metre olarak girin. Düşey fark yerine <strong>Eğim %</strong> yazabilirsiniz. Örneğin 3 m yatayda %2 eğim düşey farkı 0,06 m yapar. Yatay mesafeyi sonradan değiştirirseniz düşey fark korunur ve eğim yeniden hesaplanır.</li>
 <li><strong>Simetrik</strong> açıkken sağ platform solu izler. Bağımsız çalışmak için kapatın. <strong>Sol → Sağ</strong> veya <strong>Sağ → Sol</strong> ile adımları ve şev tanımlarını bir defa kopyalayabilirsiniz.</li>
 <li>Yarma ve dolgu şevlerinin yanındaki üç noktadan şev tablosunu girin (ayrıntısı aşağıda, <strong>Şev tablosu</strong>). Tanım görünümünde mavi noktaları sürükleyebilir, sağ tıklayarak sürüklemeyi iptal edebilirsiniz.</li>
@@ -469,6 +469,7 @@
 <p><strong>Netcad'e dönüş:</strong> <strong>Netcad takımı</strong> bir KTB adı sorar; diğer dosyalar aynı adla yazılır. Yazıldıktan sonra kontrol edin: hangi dosyaların yazıldığı durum satırında, uyarılar notlar penceresinde çıkar. PLX'e yapı öğeleri ve şev tablosunun ikinci bandı yazılmaz (notlarda bildirilir).</p>
 <p><strong>DXF sürümü:</strong> kaydet penceresinde <strong>DXF — AutoCAD 2000</strong>'i (varsayılan) seçin: Netcad daha yeni sürümü açmaz, dosya dolu olduğu halde boş ekran görünür. İkinci seçenek AutoCAD 2010'dur. <strong>DWG — AutoCAD 2004</strong> de seçilebilir.</p>
 <p><strong>Enkesit paftasında şablon:</strong> <strong>Enkesit paftaları</strong>'nı seçince hangi şablonun kullanılacağı sorulur. <strong>Netcad / DSİ kesit paftası</strong> şablonu Netcad enkesit çizimi bantları, paftanın sağında kübaj cetveli ve DSİ anteti içerir; bu şablonda antet bilgileri (İdare, Proje adı, İşin adı, Yüklenici, Çizen, Kontrol, Onaylayan, Tarih, Pafta no öneki) sorulur; boş bıraktığınız alan antette boş kutu kalır. Şablonlar için Senaryo J'ye bakın.</p>
+<p><strong>Kot adları (<code>KOTADLARI</code>):</strong> enkesitin altındaki satırların adını siz verirsiniz: <strong>Proje (kazı) kotu</strong>, <strong>Siyah kot</strong>, <strong>Eksene mesafe</strong>, <strong>Kırmızı kot (düşey)</strong>. Adlar <strong>Enkesit paftaları</strong> penceresinde <strong>Satır adları</strong> başlığı altında sorulur; kesit ekranına sağ tık → <strong>Kot adları…</strong> ile de değişir. Netcad / DSİ paftasında verilmezse Netcad'in adları (TERESMAN KOTU, SİYAH KOT, ARA MESAFE) yazılır. Varsayılan şablonda satır adı yalnız siz ad verirseniz yazılır; proje kotuna ad verince proje kotları satırı da çizilir, kırmızı kota ad verince pafta onu da yazar. Silinen ad programın adına döner. Adlar projeyle saklanır, toplu çıktıda da geçerlidir ve hesabı değiştirmez.</p>
 <h3 id="a10-kubaji-onaylamak-dondurmak">A10. Kübajı onaylamak (dondurmak)<a class="anchor" href="#a10-kubaji-onaylamak-dondurmak" aria-label="Bu başlığa bağlantı">#</a></h3>
 <p>İdareye sunulan kübaj sonradan değişmemelidir.</p>
 <ol>
@@ -684,7 +685,7 @@
 </ul>
 <p>NCZ'deki çizgi, kot yazısı ve sembolleri çizim olarak almak için <strong>Araçlar → Yardımcı İşlemler → Altlık çizgileri al</strong> kullanılır: NCZ'nin katman adları <code>ALTLIK_…</code> önekiyle gelir, kotlu 3B çoklu çizgiler (eş yükselti eğrileri dahil) kotlarıyla gelir. Bunlar kübajı etkilemez, projeyle kaydedilir ve plan DXF'ine yazılır.</p>
 <h3 id="b6-arazi-modelini-netcad-autocad-e-vermek">B6. Arazi modelini Netcad / AutoCAD'e vermek<a class="anchor" href="#b6-arazi-modelini-netcad-autocad-e-vermek" aria-label="Bu başlığa bağlantı">#</a></h3>
-<p><strong>ProCAD menüsü → Gönder → Arazi modeli DXF / DWG…</strong> üçgenleri 3B yüz olarak, noktaları kod katmanlarında, kırık hatları, ayrıntıları, şev taramasını ve eş yükselti eğrilerini (EGRI_ANA, EGRI_ARA) yazar. <strong>AutoCAD 2000</strong> sürümünü seçin. Kaydet penceresinde &quot;Netcad NCZ — deneysel&quot; de vardır; çıktıyı mutlaka Netcad'de açarak doğrulayın (yazılar, yaylar ve bloklar NCZ'ye yazılmaz).</p>
+<p><strong>ProCAD menüsü → Gönder → Arazi modeli DXF / DWG…</strong> üçgenleri 3B yüz olarak, noktaları kod katmanlarında, kırık hatları, ayrıntıları, şev taramasını ve eş yükselti eğrilerini (EGRI_ANA, EGRI_ARA) yazar. <strong>AutoCAD 2000</strong> sürümünü seçin. Kaydet penceresinde <strong>Netcad çizimi (*.ncz)</strong> de vardır. Ekrandaki her şeyi (çizim, paftalar, model, güzergâh) birlikte vermek için <strong>Farklı kaydet…</strong> penceresinde NCZ, DWG ya da DXF seçin.</p>
 <h3 id="tipik-hatalar-senaryo-b">Tipik hatalar (Senaryo B)<a class="anchor" href="#tipik-hatalar-senaryo-b" aria-label="Bu başlığa bağlantı">#</a></h3>
 <div class="table-wrap"><table>
 <thead>
@@ -1498,8 +1499,8 @@
 <td>DWG isteyenler için (AutoCAD 2004 sonrası her sürüm açar)</td>
 </tr>
 <tr>
-<td><strong>Netcad NCZ — deneysel</strong></td>
-<td>Yalnız <strong>Plan</strong> ve <strong>Arazi modeli</strong> çıktılarında. Netcad'de açılarak doğrulanmalıdır; yazılar, yaylar ve bloklar yazılmaz</td>
+<td><strong>Netcad çizimi (NCZ)</strong></td>
+<td><strong>Farklı kaydet</strong>, <strong>Plan</strong>, <strong>Arazi modeli</strong> ve <strong>Seçileni kaydet</strong> çıktılarında. Yazı, yay, daire, tarama, renk ve katmanlar yazılır; blok ve ölçü çizgiye ayrılır</td>
 </tr>
 </tbody>
 </table></div>

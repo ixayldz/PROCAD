@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.36" defer></script>
+<script src="../assets/js/config.js?v=0.99.37" defer></script>
 <script src="../assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.36</span>
+      <span class="ver" data-surum>0.99.37</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -677,8 +677,20 @@
 <li><strong>Dış sınır:</strong> sabit mesafe, <strong>1:n şev</strong> ya da <strong>siyaha yapıştır</strong>.</li>
 </ul>
 <p>Bölge enkesitte <strong>taralı</strong> çizilir; kübaj tablosunda ve çıktılarda <strong>ayrı kalem</strong> olarak yer alır. Örnek: duvar arkası taş dolgu için iç sınırı duvarın dış yüzü, alt sınırı proje çizgisi, üst sınırı duvar üstü, dış sınırı 1:1 şev ya da siyaha yapıştır seçin.</p>
-<h3 id="ncz-olarak-kaydetme-deneysel">NCZ olarak kaydetme (deneysel)<a class="anchor" href="#ncz-olarak-kaydetme-deneysel" aria-label="Bu başlığa bağlantı">#</a></h3>
-<p>Arazi modeli ve plan kaydında dosya türü olarak <strong>&quot;Netcad NCZ — deneysel&quot;</strong> seçilebilir. Çıktı mutlaka <strong>Netcad'de açılarak doğrulanmalıdır</strong>. <strong>Yazılar, yaylar ve bloklar NCZ'ye yazılmaz.</strong></p>
+<h3 id="farkli-kaydet-procad-ncz-dwg-dxf">Farklı kaydet: ProCAD, NCZ, DWG, DXF<a class="anchor" href="#farkli-kaydet-procad-ncz-dwg-dxf" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p><strong>Kaydet</strong> (Ctrl+S) çalıştığınız .procad dosyasına yazar. <strong>Farklı kaydet…</strong> (Ctrl+Shift+S) penceresinde kayıt türünü seçersiniz:</p>
+<ul>
+<li><strong>ProCAD projesi:</strong> projenin yeni kopyası; çalışmaya yeni dosyada devam edersiniz.</li>
+<li><strong>Netcad çizimi (NCZ), DWG (AutoCAD 2004), DXF (AutoCAD 2000 ya da 2010):</strong> ekrandaki işin çizim kopyası. Çalıştığınız proje değişmez, .procad olarak açık kalır.</li>
+</ul>
+<p>Çizim kopyasına giren her şey: çizginiz, yazınız, yayınız, daireniz, taramanız, bloklarınız ve paftalarınız; üçgen model, noktalar, kırık hatlar, eş yükselti eğrileri ve kotları; güzergâh, km ve some yazıları, kesit çizgileri. Renkler ve katmanlar ekrandaki gibidir; kapalı katman kapalı, kilitli katman kilitli gider (kilit NCZ'ye yazılmaz). Netcad'e verirken <strong>NCZ</strong> ya da <strong>DXF 2000</strong> seçin.</p>
+<p>Bilmeniz gerekenler:</p>
+<ul>
+<li>Uydu / ortofoto altlığı, nokta bulutu ve fark haritasının boyası çizim kopyasına girmez; program bunu kaydedince söyler.</li>
+<li>Netcad, alan taraması açıkken üçgenleri de boyar. Dosyada üçgen model varsa taramalar <strong>kapalı</strong> açılır: Netcad'de <strong>Görünüm → Alan Taramaları</strong> ile açın.</li>
+<li>NCZ'de blok ve ölçü, çizgi ve yazı olarak ayrılır; çizgi kalınlığı yazılmaz; katman adı en çok 20 harftir.</li>
+<li>Siyaha yakın renkler NCZ'de biraz açılır; yoksa Netcad'in siyah zemininde okunmaz.</li>
+</ul>
 <h3 id="cikti-sablonlari">Çıktı şablonları<a class="anchor" href="#cikti-sablonlari" aria-label="Bu başlığa bağlantı">#</a></h3>
 <p><strong>Kübaj / Çıktı → Paftalar → Şablonlar</strong> (komut SABLONLAR): enkesit paftası ve kübaj cetveli çıktısının biçimini kendinize göre kaydedersiniz. Pencerede solda şablon türü (Enkesit paftası / Kübaj cetveli) ve şablon listesi (Yeni, Kopyala, Sil), ortada ayarlar, sağda açık projenin ilk sayfasının <strong>canlı önizlemesi</strong> vardır; <strong>Kaydet ve kapat</strong> yazar.</p>
 <ul>
@@ -1248,6 +1260,14 @@
 <tr>
 <td><code>KMBASLANGIC 0+100 0</code> (KMKAYDIR)</td>
 <td>Km başlangıcını değiştir: 0+100 artık 0+000</td>
+</tr>
+<tr>
+<td><code>KOTADLARI</code> (SATIRADLARI)</td>
+<td>Enkesitteki kot satırlarının adları (proje kazı kotu, siyah kot, eksene mesafe, kırmızı kot)</td>
+</tr>
+<tr>
+<td><code>KESITSINIRLA 2</code> (SIYAHSINIRLA)</td>
+<td>Enkesitte siyahı proje kazısının 2 m dışında keser (ekran ve paftalar; hacim değişmez); <code>0</code> kaldırır</td>
 </tr>
 <tr>
 <td><code>KESITEKLE 0+125</code></td>
