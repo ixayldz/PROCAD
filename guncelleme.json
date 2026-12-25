@@ -1,18 +1,14 @@
 {
-  "surum": "0.99.39",
-  "tarih": "2026-12-25",
-  "ad": "ProCAD-0.99.39-kurulum.exe",
-  "boyut": 104492241,
-  "sha256": "179C57D89439A1378A02C2E6348C7AC6323424FC014D61BBD9E98CA5E3238D4E",
-  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.39/ProCAD-0.99.39-kurulum.exe",
+  "surum": "0.99.40",
+  "tarih": "2026-12-26",
+  "ad": "ProCAD-0.99.40-kurulum.exe",
+  "boyut": 104483958,
+  "sha256": "73BA0301E85A4CCFD1ACDAF3E7AF19896707F5249AEFECE4990B42F8B35F25C1",
+  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.40/ProCAD-0.99.40-kurulum.exe",
   "notlar": [
-    "Proje yüzeyi (PROJEYUZEYI): kazı tabanı ve şevler üçgen model olur; projede saklanır, LandXML, DXF, DWG ve NCZ olarak yazılır. Arazide GNSS ve iş makinesi için.",
-    "Taşkın su kotu enkesitte (SUKOTU): proje kanalının ya da dere taşkınının su kotu enkesit ekranında ve enkesit paftalarında mavi çizgiyle görünür.",
-    "Başka projeden tip kesit (TIPKESITAL): başka bir ProCAD projesindeki ya da PLX'teki tip kesitler önizlemeyle seçilip alınır; şev tablosu, malzemeleri ve üstündeki duvar / taş dolgu da gelir.",
-    "Çizim ekranı Netcad gibi: NCZ kendi zemin rengiyle açılır, çizgiler ince, nokta adı noktanın üstünde katman renginde, kotu altında; seçilen çizgi kendi renginde kalınlaşır.",
-    "RASTERBIRLESTIR komutu yanlış pencere açıyordu; artık ortofoto birleştirmeyi açar.",
-    "Model birleştir (MODELBIRLESTIR): bazı modellerde geçiş bandı boş kalabiliyordu, düzeldi.",
-    "Eski projelerin kübajı değişmez."
+    "NCZ'nin zemin rengi projede kalır: Netcad çizimini açıp .procad olarak kaydedince, projeyi yeniden açtığınızda çizim aynı zemin rengiyle gelir.",
+    "Görünüm → Çizim Yöntemi → Arka Plan Rengini Seç ile başka renk seçerseniz proje artık programda seçtiğiniz zeminle açılır.",
+    "Rengi olmayan eski projeler, programda seçtiğiniz zeminle açılır; kübajları değişmez."
   ],
-  "imza": "XIyh0NAPyZurQdCJnL9mBu4hXjA5AI12FUoNOJ0CbomN+cS4N8jROz/by/q3DxuTfyUtAnK4apWNTXXFtGUCdg=="
+  "imza": "qdgD+R30ARCXJDVGP/d1JVziIN6CkZTlYIfGbY7wy+Y5XGouY54aP7+Ytb8J3gU8OdHVt/F/dqx+JoJzvk8GwQ=="
 }
