@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.38" defer></script>
+<script src="../assets/js/config.js?v=0.99.39" defer></script>
 <script src="../assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.38</span>
+      <span class="ver" data-surum>0.99.39</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -283,8 +283,9 @@
 <p>Düşey güzergâhın ucuna yetişmiyorsa ya da uçta düşü varsa düşey uzatılmaz, program nedenini söyler: önce <strong>Düşeyi uçlara uzat</strong> kullanın ya da yalnız güzergâhı uzatın.</p>
 <p>Araya kesit eklerken ya da km listesinde güzergâhın dışında bir km yazarsanız uzatma kendiliğinden sorulur. İkisi de <strong>Ctrl+Z</strong> ile geri alınır. Onaylı kübajlar eski km'leriyle kalır. KTB, LIS, KSE, KSP, LandXML ve Excel çıktıları eksi km'yi taşır. Excel'e giden listelerde eksi km'nin önüne bir boşluk konur; yoksa Excel &quot;-0+100&quot; yazısını toplama işlemi sanıp 100 gösterir.</p>
 <h3 id="a6-tip-kesit">A6. Tip kesit<a class="anchor" href="#a6-tip-kesit" aria-label="Bu başlığa bağlantı">#</a></h3>
-<p>Üç yoldan biri:</p>
+<p>Üç yoldan biri (başka bir ProCAD projesinde hazırsa oradan da alınır, aşağıda):</p>
 <p><strong>a) Dosyadan:</strong> <strong>Güzergâh / Kesit → Enkesit → Tip kesit oku (PLX / DWG)…</strong> (Netcad PLX ya da proje paftasındaki tip kesit çizimi; paftada hidrolik tablodan kanal ölçüleri, çizimden kazı çizgisi ve taramalardan beton / taş öğeleri okunur). PLX'in <strong>Şevler</strong> ve <strong>Duvarlar</strong> sekmesinde tanım varsa okunmaz ve uyarı çıkar: o şevi ya da duvarı tip kesitte kendiniz girin.</p>
+<p><strong>Başka projeden (<code>TIPKESITAL</code>):</strong> <strong>Güzergâh / Kesit → Enkesit → Başka projeden tip kesit…</strong> ya da editördeki <strong>Başka projeden al…</strong> düğmesi. ProCAD projesini (<code>.procad</code>) seçin; içindeki bütün eksenlerin tip kesitleri önizlemesiyle listelenir. İşaretledikleriniz editöre eklenir, <strong>+ Aralık…</strong> ile km verip <strong>Uygula</strong>'ya basın. Şev tablosu, malzeme grupları, kanal ölçüleri ve üstüne çizilmiş duvar / taş dolgu da gelir. Dolgu bölgeleri ve ödeme kuralı gelmez; bu işte ayrıca seçilir. Netcad <code>.PLX</code> dosyasından da aynı yolla seçerek alınır. Aynı adlı tip kesit varsa gelen &quot;Ad (2)&quot; olur, sizinki değişmez.</p>
 <p><strong>b) Elle tanımlamak için Netpro → Tip kesit editörü</strong> komutunu açın.</p>
 <ol>
 <li><strong>Yeni</strong> veya <strong>Kopyala</strong> ile bir tanım oluşturun. Adını ve gerekiyorsa eksen kodunu girin.</li>
@@ -461,6 +462,11 @@
 <td>Civil 3D ve diğerleri</td>
 <td><strong>LandXML 1.2…</strong></td>
 <td>Güzergâh, düşey, arazi modeli</td>
+</tr>
+<tr>
+<td>GNSS ve iş makinesi</td>
+<td><strong>Kübaj / Çıktı → Çıktılar → Proje yüzeyi…</strong> (komut <code>PROJEYUZEYI</code>)</td>
+<td>LandXML, DXF, DWG, NCZ: kazı tabanı ve şevler üçgen model</td>
 </tr>
 <tr>
 <td>Aplikasyon</td>
@@ -1159,6 +1165,7 @@ Soldaki ekler isteğe bağlıdır; boş bırakılırsa sonuç değişmez. Ayarla
 </ol>
 <p>Tablodaki notlar: <strong>kritik</strong>: o kesitte nehir akışı çözümü yok, kritik derinlik alındı; dik derede gerçek derinlik daha az, hız daha çoktur. <strong>sol / sağ açık</strong>: kesitin ucu suyu tutmuyor; genişliği artırın. <strong>ara kesit</strong>: iki kesit arasında su çok değişiyor; aralığı küçültün. Su, aşamadığı sırtın arkasına geçirilmez; istenirse kutusu işaretlenir. Köprü ve menfezin suyu kabartması hesaba girmez.</p>
 <p><strong>HEC-RAS sonucunu geri almak</strong> (Hidrolik → Taşkın → <strong>HEC-RAS sonucu al…</strong>, komut <code>HECRASSONUC</code>): geometriyi ProCAD'den yazdırıp HEC-RAS'ta hesapladıysanız su kotları aynı pencereye gelir. İki yol var: HEC-RAS'ta <strong>File → Export GIS Data</strong> ile yazılan <code>.sdf</code> dosyası, ya da <strong>Profile Summary Table</strong> penceresinde <strong>File → Copy to Clipboard</strong> dedikten sonra pencerede <strong>HEC-RAS sonucu al ▾ → Panodan yapıştır</strong>. Her profil ayrı satır olur, alanı planda çizilir; <strong>Kıyasla</strong> seçiliyken <strong>Fark</strong> sütunu ProCAD hesabıyla farkı yazar. Eşleşmeyen kesitlerin sayısı söylenir. HEC-RAS'ın kendi <code>.hdf</code> ve <code>.O01</code> dosyaları okunmaz. <strong>Okuma, HEC'in kılavuzundaki biçime göre yazıldı; gerçek bir HEC-RAS dosyasıyla henüz denenmedi: ilk kullanımda birkaç kotu karşılaştırın.</strong></p>
+<p><strong>Su kotunu enkesitte ve paftada göstermek</strong> (Hidrolik → Taşkın → <strong>Enkesitte su kotu…</strong>, komut <code>SUKOTU</code> ya da <code>TASKINKOTU</code>): kanal tanımındaki debiyi ve Dere taşkını sonuçlarını (Q100, Q500, HEC-RAS) ayrı ayrı işaretleyip <strong>Göster</strong> deyin; <strong>Gizle</strong> kaldırır. Dere taşkını penceresindeki <strong>Enkesitte göster…</strong> ve Taşkın sınırı penceresindeki <strong>Enkesitte göster</strong> aynı işi yapar. Su kotu enkesitte mavi çizgi ve <code>Q100  1083.45</code> yazısıyla görünür, enkesit paftalarına da çizilir (katmanı <code>TASKIN_SU_KOTU</code>). Dere taşkınını yeniden hesaplayınca gösterilen kotlar da yenilenir. Arazi ya da güzergâh değişirse saklanan kotlar <strong>eskidi</strong> diye işaretlenir ve yeniden hesaplanana kadar çizilmez. Kübaj ve hakediş değişmez.</p>
 <p>Tipik hatalar: Taşkın sınırı penceresi &quot;kanal tanımı yok&quot; diyorsa önce <strong>Kanal boyutlandır</strong> ya da <strong>Düşey profil uzmanı</strong>'nı çalıştırıp <strong>Uygula</strong>'ya basın. Zemin sınıflarında toplam %100 değilse Σ kırmızıdır, düzeltin. HEC-RAS kesitinde sol / sağ ters görünüyorsa eksen yönü akışa ters olabilir; dosyadaki sonuç notları akış yönünü yazar.</p>
 <h3 id="f7-boru-hatti">F7. Boru hattı<a class="anchor" href="#f7-boru-hatti" aria-label="Bu başlığa bağlantı">#</a></h3>
 <p><strong>Elinizde:</strong> siyah arazi ve borunun geçeceği eksen (güzergâh). Hat, etkin eksen boyunca kurulur; güzergâhın kübajı ve tip kesiti değişmez. Birden çok hat varsa her biri için ayrı eksen çizin: girdiler eksen adıyla projede saklanır.</p>
@@ -1884,6 +1891,7 @@ Soldaki ekler isteğe bağlıdır; boş bırakılırsa sonuç değişmez. Ayarla
 </ul>
 <h3 id="l3-guzergah-ve-kubaj-guzergah-kesit-kubaj-cikti">L3. Güzergâh ve kübaj (Güzergâh / Kesit, Kübaj / Çıktı)<a class="anchor" href="#l3-guzergah-ve-kubaj-guzergah-kesit-kubaj-cikti" aria-label="Bu başlığa bağlantı">#</a></h3>
 <ul>
+<li><strong>Proje yüzeyi</strong> (<code>PROJEYUZEYI</code>): kazı tabanını ve şevleri üçgen model yapar. Km aralığını, kesit sıklığını (iş makinesi için arada 1 – 5 m'de bir ek kesit) ve yüzeyi (yalnız proje ya da siyahla birleşik) seçip <strong>Hesapla</strong>'ya basın. Notları okuyun: yüzeyin koptuğu ve kesitlerin çakıştığı km'ler orada yazar. Sonra <strong>LandXML yaz…</strong> ile GNSS ya da makine kontrol programına verin, <strong>Projede sakla</strong> ile ek yüzey yapın. Yüzeyden bulunan hacim denetim içindir, cetvelin yerine geçmez.</li>
 <li><strong>Özel aralık</strong> (<code>OZELARALIK</code>): köprü, tünel, viyadük gibi km aralıkları. <strong>Kübaja katma</strong> işaretlenirse o aralığın kazı ve dolgusu 0 alınır. Sınır iki kesitin arasına düşerse alan ara değerle bulunur. Km'ler sabittir; güzergâhı değiştirirseniz aralıkları denetleyin.</li>
 <li><strong>Hacim yöntemi</strong> (<code>HACIMYONTEMI</code>): varsayılan <strong>Ortalama alan</strong> (DSİ ve Netcad'deki yöntem). <strong>Köklü</strong> yöntem hacmi (A1 + A2 + √(A1·A2)) · L / 3 ile bulur ve sonucu değiştirir. İdare açıkça istemedikçe ortalama alanda kalın. Köklü yöntem ya da özel aralık içeren proje eski ProCAD sürümlerinde açılmaz; CKS ve Netcad dosyaları bu bilgileri taşıyamaz.</li>
 <li><strong>Kurpta sık kesit</strong> (<code>KURPARALIK 10</code>): düz yerde kesit aralığı aynı kalır, kurpların içinde bu aralıkla ek kesit alınır. <code>KURPARALIK 5 300</code> yalnız yarıçapı 300 m'ye kadar olan kurpları sıklaştırır, <code>KURPARALIK 0</code> kapatır. Kübajın öncesi ve sonrası durum satırında yazılır.</li>

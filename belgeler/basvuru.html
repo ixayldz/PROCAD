@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.38" defer></script>
+<script src="../assets/js/config.js?v=0.99.39" defer></script>
 <script src="../assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.38</span>
+      <span class="ver" data-surum>0.99.39</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -710,6 +710,16 @@
 <p>Bilgisayardaki ortofotoları kapalı alana ya da dikdörtgen pencereye kırpar, birden çok paftayı tek GeoTIFF yapar. Piksel boyu, sıra ve alan dışının saydam ya da beyaz olması seçilir. Kaynak dosyalar değişmez. Çevrimiçi altlıklar (HBB, Google) kaydedilmez.</p>
 <h3 id="landxml-yuzeyi-arazi-modeli-veri-dosya-ve-egri-landxml-yuzey">LandXML yüzeyi (Arazi Modeli → Veri → Dosya ve eğri → LandXML yüzeyi al, komut: YUZEYXML)<a class="anchor" href="#landxml-yuzeyi-arazi-modeli-veri-dosya-ve-egri-landxml-yuzey" aria-label="Bu başlığa bağlantı">#</a></h3>
 <p>LandXML dosyasındaki arazi yüzeyini siyah, kazı sonrası ya da ek yüzey olarak alır. Üçgenler dosyadaki gibi gelir; yalnız nokta varsa model noktalardan kurulur. Var olan yüzeyin yerine geçecekse önce sorulur. <strong>Aç</strong> ile de açılır.</p>
+<h3 id="proje-yuzeyi-kubaj-cikti-ciktilar-proje-yuzeyi-komut-projeyu">Proje yüzeyi (Kübaj / Çıktı → Çıktılar → Proje yüzeyi, komut: PROJEYUZEYI)<a class="anchor" href="#proje-yuzeyi-kubaj-cikti-ciktilar-proje-yuzeyi-komut-projeyu" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>Kesitlerdeki proje çizgisinden kazı tabanını, palyeleri ve şevleri <strong>üçgen model</strong> yapar. Arazide GNSS ve iş makinesi kontrolü içindir. Kübaj, kesit listesi ve hakediş değişmez.</p>
+<ul>
+<li><strong>Km aralığı</strong> ve <strong>kesit sıklığı</strong> seçilir. &quot;Arada ek kesit&quot; aynı tip kesit ve araziyle yalnız bu yüzey için hesaplanır; iş makinesi için 1 – 5 m uygundur.</li>
+<li><strong>Yalnız proje</strong> ya da <strong>çevresindeki siyah araziyle birleşik</strong> yüzey kurulur.</li>
+<li>Pencere üçgen sayısını, plan alanını, kot aralığını ve yüzeyden bulunan hacmi kübaj cetveliyle yan yana yazar. Fark hesap yöntemindendir; hakedişte cetvel geçerlidir.</li>
+<li><strong>LandXML yaz…</strong> güzergâhı, düşeyi, bu yüzeyi ve istenirse siyahı yazar. <strong>DXF / DWG / NCZ yaz…</strong> yalnız üçgenleri yazar.</li>
+<li><strong>Projede sakla</strong> ek yüzey olarak ekler: enkesitte çizilir, HACIM penceresinde seçilir, Ctrl+Z geri alır. Proje değişince kendiliğinden yenilenmez; yeniden saklayın.</li>
+<li>Tip kesiti, kırmızı kotu olmayan ya da siyaha uzatılmamış kesitte yüzey kopar; km'si notlarda yazar. Keskin kurbun iç yanında çakışan üçgenler konmaz, km'si yazılır (<code>KESITKIRP</code> ile bakın). Düşey duvar 5 mm yatık yazılır.</li>
+</ul>
 <h3 id="cikti-sablonlari">Çıktı şablonları<a class="anchor" href="#cikti-sablonlari" aria-label="Bu başlığa bağlantı">#</a></h3>
 <p><strong>Kübaj / Çıktı → Paftalar → Şablonlar</strong> (komut SABLONLAR): enkesit paftası ve kübaj cetveli çıktısının biçimini kendinize göre kaydedersiniz. Pencerede solda şablon türü (Enkesit paftası / Kübaj cetveli) ve şablon listesi (Yeni, Kopyala, Sil), ortada ayarlar, sağda açık projenin ilk sayfasının <strong>canlı önizlemesi</strong> vardır; <strong>Kaydet ve kapat</strong> yazar.</p>
 <ul>
@@ -983,6 +993,15 @@
 <li><strong>Planda çiz</strong> her debi için <code>TASKIN_…</code> sınırını ve taralı alanı çizer; <strong>Excel…</strong> her debiyi ayrı sayfaya yazar.</li>
 <li><strong>HEC-RAS sonucu al</strong> (komut <code>HECRASSONUC</code>): HEC-RAS'ın <code>.sdf</code> dosyasını ya da Profile Summary Table'dan kopyalanan tabloyu okur, kotları km'ye bağlar, planda çizer; <strong>Kıyasla</strong> ProCAD hesabıyla farkı gösterir. <strong>Biçim HEC'in kılavuzundan alındı, gerçek bir HEC-RAS dosyasıyla henüz denenmedi: ilk kullanımda birkaç kotu karşılaştırın.</strong></li>
 <li><strong>Sınırlar:</strong> köprü ve menfezin suyu kabartması, sel rejimi (kritikten hızlı akım) ve zamanla değişen akım hesaplanmaz. Sonuç ön inceleme içindir; onaylı taşkın raporu yerine geçmez.</li>
+</ul>
+<h3 id="taskin-su-kotu-enkesitte-ve-paftada-hidrolik-taskin-enkesitt">Taşkın su kotu enkesitte ve paftada (Hidrolik → Taşkın → Enkesitte su kotu, komut: SUKOTU)<a class="anchor" href="#taskin-su-kotu-enkesitte-ve-paftada-hidrolik-taskin-enkesitt" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>Su kotunu enkesit ekranında ve enkesit paftalarında (Netcad biçimi, klasik, A4, toplu çıktı) mavi yatay çizgiyle, adı ve kotuyla gösterir. <strong>Kübaj ve hakediş değişmez.</strong></p>
+<ul>
+<li><strong>Proje kanalı:</strong> kanal tanımındaki debinin su yüzü; güzergâh, düşey ya da tip kesit değişince kendiliğinden yenilenir.</li>
+<li><strong>Dere taşkını sonuçları:</strong> Dere taşkını penceresinde <strong>Enkesitte göster…</strong> ile Q100, Q500 ya da HEC-RAS profilleri seçilir, projeyle saklanır. Ara km'de kot komşu iki kesitten doğrusal bulunur; hesaplanan km'lerin dışında çizilmez.</li>
+<li>Çizgi, suyun kesitle (şev uçları arasında proje, dışında siyah) buluştuğu yerde biter. Kesit yetmiyorsa kesitin ucunda kesilir ve başlıkta uyarı çıkar.</li>
+<li><strong>Eskime:</strong> arazi ya da güzergâh sonradan değişirse saklanan kotlar ne ekranda ne paftada çizilir, eskidiği söylenir; Dere taşkını'nda yeniden hesaplayın.</li>
+<li>Aç / kapat, renk ve kalınlık: enkesit ekranındaki <strong>Dosyalar</strong> listesinde <strong>TAŞKIN SU KOTU</strong> satırı. Kapalıyken paftaya da çizilmez. DXF ve DWG'de katmanı <code>TASKIN_SU_KOTU</code>.</li>
 </ul>
 <h3 id="boru-hatti-hidrolik-boru-hatti-komut-boruhatti">Boru hattı (Hidrolik → Boru hattı, komut: BORUHATTI)<a class="anchor" href="#boru-hatti-hidrolik-boru-hatti-komut-boruhatti" aria-label="Bu başlığa bağlantı">#</a></h3>
 <p>Etkin eksen boyunca tek boru hattı kurar; güzergâhın kübajı ve tip kesiti değişmez. Girdiler eksen adıyla projede saklanır.</p>
@@ -1446,6 +1465,10 @@
 <td>Planda gösterilen yere kesit ekle</td>
 </tr>
 <tr>
+<td>TIPKESITAL (TIPKESITPROJEDEN)</td>
+<td>Başka ProCAD projesinden ya da PLX'ten seçerek tip kesit al</td>
+</tr>
+<tr>
 <td>USTTIPKESIT (DUVARTIPI, TASDOLGU)</td>
 <td>Kazı tip kesitinin üstüne duvar, taban betonu, temel altı ve duvar arkası dolgu</td>
 </tr>
@@ -1492,6 +1515,10 @@
 <tr>
 <td>APLIKASYON, HECRAS</td>
 <td>Aplikasyon listesi, HEC-RAS geometri</td>
+</tr>
+<tr>
+<td>PROJEYUZEYI (PROJEMODELI, KAZITABANI)</td>
+<td>Proje yüzeyi: kazı tabanı ve şevler üçgen model; LandXML, DXF, DWG, NCZ</td>
 </tr>
 <tr>
 <td>YAPI (SANATYAPISI), 3B (3D)</td>
@@ -2174,12 +2201,19 @@
 </li>
 </ol>
 <ul>
-<li><p><strong>Beyaz çizim zemini:</strong> Görünüm → Çizim Yöntemi → Arka Plan Rengini Seç → Beyaz. Plan, profil ve enkesit Netcad gibi beyaz olur; renkler koyulaştırılır. Siyah, Koyu gri ve Özel… de seçilebilir; seçim saklanır.</p>
+<li><p><strong>Beyaz çizim zemini:</strong> Görünüm → Çizim Yöntemi → Arka Plan Rengini Seç → Beyaz. Plan, profil ve enkesit Netcad gibi beyaz olur; renkler koyulaştırılır. Siyah, Koyu gri ve Özel… de seçilebilir; seçim saklanır. NCZ kendi zemin rengiyle açılır (dosyada yoksa bu seçimle); menüden renk seçince açık projelerin hepsi o renge geçer.</p>
 </li>
 <li><p><strong>Tip kesit proje paftasından:</strong> Güzergâh / Kesit → Enkesit → Tip kesit oku (PLX / DWG)… ile proje paftası DWG'si seçilir.</p>
 <ul>
 <li>Hidrolik tablodan kanal ölçüleri, tip kesit çiziminden kazı çizgisi okunur (taban, temel kademesi, çalışma payı, kazı şevi).</li>
 <li>Taramalardan yapı öğeleri gelir (beton, taş tahkimat). Enkesitte gri (beton) ve kahverengi (taş) görünür.</li>
+</ul>
+</li>
+<li><p><strong>Başka projeden tip kesit (TIPKESITAL):</strong> Güzergâh / Kesit → Enkesit → Başka projeden tip kesit… ya da tip kesit editöründe &quot;Başka projeden al…&quot;.</p>
+<ul>
+<li>Seçilen <code>.procad</code> projesindeki (ya da PLX'teki) tip kesitler önizlemesiyle listelenir; işaretlenenler editöre eklenir, km'yi siz verirsiniz.</li>
+<li>Şev tablosu, malzeme grupları, kanal ölçüleri ve üstüne çizilmiş duvar / taş dolgu da gelir. O projenin çizgisine ya da alımına bağlı yerler bağsız gelir ve pencerede yazar.</li>
+<li>Dolgu bölgeleri ve ödeme kuralı gelmez. Okunan dosya değişmez.</li>
 </ul>
 </li>
 <li><p><strong>Yapı metrajı:</strong> Kübaj / Çıktı → Kübaj → Yapı metrajı. Tip kesit öğelerinin m²/m ve toplam m³ değerleri.</p>
@@ -2339,7 +2373,7 @@
 </tr>
 <tr>
 <td><strong>Kübaj / Çıktı</strong></td>
-<td><strong>Kübaj</strong> (Kübaj cetveli, Hacim hesabı, Kübajı onayla, Onaylı kübajlar, Yapı metrajı, Arazi şevi, Zemin sınıfları, Brükner) · <strong>Paftalar</strong> (Enkesit paftaları, A4 çıktı, Boy profil paftaları, Şablonlar, Pafta düzeni) · <strong>Çıktılar</strong> (Toplu çıktı, Aplikasyon, Netcad takımı, Güzergâh → KTB…, Tip kesit → PLX…, Plan (DXF)…, LandXML 1.2…, HEC-RAS geometri…)</td>
+<td><strong>Kübaj</strong> (Kübaj cetveli, Hacim hesabı, Kübajı onayla, Onaylı kübajlar, Yapı metrajı, Arazi şevi, Zemin sınıfları, Brükner) · <strong>Paftalar</strong> (Enkesit paftaları, A4 çıktı, Boy profil paftaları, Şablonlar, Pafta düzeni) · <strong>Çıktılar</strong> (Toplu çıktı, Aplikasyon, Netcad takımı, Güzergâh → KTB…, Tip kesit → PLX…, Plan (DXF)…, LandXML 1.2…, Proje yüzeyi…, HEC-RAS geometri…)</td>
 </tr>
 <tr>
 <td><strong>Hidrolik</strong></td>
@@ -2477,6 +2511,11 @@
 <td>Güzergâh + model</td>
 <td>LandXML 1.2</td>
 <td>Civil 3D ve diğer programlar için: doğru, kurp, spiral, düşey (PVI + parabol), siyah üçgen modeli.</td>
+</tr>
+<tr>
+<td>Proje yüzeyi (<code>PROJEYUZEYI</code>)</td>
+<td>LandXML, DXF, DWG, NCZ</td>
+<td>Kazı tabanı ve şevler üçgen model: GNSS ve iş makinesi için.</td>
 </tr>
 <tr>
 <td>Güzergâh</td>

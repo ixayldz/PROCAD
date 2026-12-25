@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
 <link rel="stylesheet" href="assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="assets/js/config.js?v=0.99.38" defer></script>
+<script src="assets/js/config.js?v=0.99.39" defer></script>
 <script src="assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="index.html" aria-label="ProCAD ana sayfa">
       <img src="assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.38</span>
+      <span class="ver" data-surum>0.99.39</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -62,7 +62,7 @@
   <section class="hero" aria-labelledby="hero-baslik">
     <div class="container">
       <div class="hero-copy">
-        <span class="eyebrow">Sürüm <span data-surum>0.99.38</span> · Windows 10 / 11</span>
+        <span class="eyebrow">Sürüm <span data-surum>0.99.39</span> · Windows 10 / 11</span>
         <h1 id="hero-baslik">Yapım işleri, <span class="accent">siyah alımdan hakedişe</span> tek programda.</h1>
         <p class="lead">ProCAD, üçgen arazi modeli, güzergâh, boy profil, enkesit, tip kesit ve kübajı birbirine bağlı tutar. Güzergâhı değiştirdiğinizde kesitler ve kübaj kendiliğinden yenilenir. <a href="kullanim.html">Sekiz sesli derste örnek projeyi izleyin.</a></p>
         <div class="hero-cta">
@@ -137,7 +137,7 @@
         <article class="card feature">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M2 9c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M2 14c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M2 19c2-2 4-2 6 0s4 2 6 0 4-2 6 0" opacity=".55"/></svg></div>
           <h3>Hidrolik</h3>
-          <p>Debiden kanal boyutlandırma, su yüzü profili, projesiz derede taşkın alanı, sulama boru hattı ve HEC-RAS geometri dosyası. Projeci, arazi ve debiden ön tasarım önerir; sonucu mühendis denetler.</p>
+          <p>Debiden kanal boyutlandırma, su yüzü profili, projesiz derede taşkın alanı, enkesitte taşkın su kotu, sulama boru hattı ve HEC-RAS geometri dosyası. Projeci, arazi ve debiden ön tasarım önerir; sonucu mühendis denetler.</p>
         </article>
         <article class="card feature">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 0 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg></div>
@@ -276,7 +276,7 @@
             <tr><td>KSE / KSP</td><td>Siyah ve proje kesitleri</td><td class="yes">Evet</td><td class="yes">Evet</td><td>Kazı sonrası ve hakediş kesiti ayrı KSE olarak yazılır.</td></tr>
             <tr><td>PLX</td><td>Tip kesit</td><td class="yes">Evet</td><td class="yes">Evet</td><td>Yapı öğeleri ve şev tablosunun ikinci bandı PLX'e yazılmaz.</td></tr>
             <tr><td>KUB</td><td>Kübaj tablosu</td><td class="yes">Evet</td><td class="no">—</td><td>Proje tanıt ile projecinin tablosuyla karşılaştırma için.</td></tr>
-            <tr><td>LandXML 1.2</td><td>Güzergâh, düşey, arazi modeli</td><td class="yes">Evet</td><td class="yes">Evet</td><td>Okuma: güzergâh, düşey ve arazi yüzeyi. Yazma: güzergâh, düşey ve siyah üçgen modeli (Civil 3D ve diğerleri için).</td></tr>
+            <tr><td>LandXML 1.2</td><td>Güzergâh, düşey, arazi modeli</td><td class="yes">Evet</td><td class="yes">Evet</td><td>Okuma: güzergâh, düşey ve arazi yüzeyi. Yazma: güzergâh, düşey, siyah üçgen modeli ve proje yüzeyi (kazı tabanı, şevler) (Civil 3D ve diğerleri için).</td></tr>
             <tr><td>DWG</td><td>Halihazır, proje paftaları</td><td class="yes">Evet</td><td class="yes">Evet</td><td>Yazma AutoCAD 2004 sürümünde.</td></tr>
             <tr><td>DXF</td><td>Çizim, paftalar, arazi modeli</td><td class="yes">Evet</td><td class="yes">Evet</td><td>AutoCAD 2000 (Netcad için önerilen) ve 2010.</td></tr>
             <tr><td>PDF</td><td>Paftalar, kübaj cetveli</td><td class="no">—</td><td class="yes">Evet</td><td>Vektörel. Debi tablosu PDF'ten okunabilir.</td></tr>
@@ -377,7 +377,7 @@
         <h2 id="son-cta">Kendi projenizde deneyin</h2>
         <p>30 gün boyunca bütün özellikler açık. Netcad dosyalarınızı okutun, kübajı karşılaştırın.</p>
         <div class="hero-cta" style="margin:0">
-          <a class="btn btn-primary" href="indir.html">İndir — sürüm <span data-surum>0.99.38</span></a>
+          <a class="btn btn-primary" href="indir.html">İndir — sürüm <span data-surum>0.99.39</span></a>
           <a class="btn btn-ghost" href="belgeler/senaryolar.html">Senaryo A: Netcad dosyalarından proje</a>
         </div>
       </div>
