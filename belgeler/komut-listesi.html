@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.37" defer></script>
+<script src="../assets/js/config.js?v=0.99.38" defer></script>
 <script src="../assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.37</span>
+      <span class="ver" data-surum>0.99.38</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -441,6 +441,14 @@
 <td><code>OTURT</code> (<code>GORUNTUOTURT</code>)</td>
 <td>Koordinatsız görüntüyü kontrol noktalarıyla yerine oturt, dünya dosyası yaz, altlığa ekle</td>
 </tr>
+<tr>
+<td><code>ORTOFOTOKIRP</code> (<code>RASTERKIRP</code>)</td>
+<td>Ortofotoyu kapalı alana ya da pencereye kırp, yeni GeoTIFF kaydet</td>
+</tr>
+<tr>
+<td><code>ORTOFOTOBIRLESTIR</code> (<code>RASTERBIRLESTIR</code>)</td>
+<td>Ortofoto paftalarını tek GeoTIFF'te birleştir</td>
+</tr>
 </tbody>
 </table></div>
 <h2 id="blok-olcu-tablo-referans-pafta-giris-duzenle-detaylar-gorunu">Blok, ölçü, tablo, referans, pafta (Giriş, Düzenle, Detaylar, Görünüm, Kübaj / Çıktı)<a class="anchor" href="#blok-olcu-tablo-referans-pafta-giris-duzenle-detaylar-gorunu" aria-label="Bu başlığa bağlantı">#</a></h2>
@@ -495,6 +503,14 @@
 <tr>
 <td><code>PAFTA</code> (<code>LAYOUT</code>, <code>PAFTADUZENI</code>)</td>
 <td>Pafta düzeni</td>
+</tr>
+<tr>
+<td><code>PAFTAINDEKSI</code> (<code>INDEKSPAFTA</code>)</td>
+<td>Pafta indeksi: numaralı pafta çerçeveleri, planda çizim ve indeks paftası</td>
+</tr>
+<tr>
+<td><code>A4KESIT</code> (<code>A4</code>, <code>A4CIKTI</code>)</td>
+<td>A4 çıktı: kübaj cetveli ve enkesitler</td>
 </tr>
 </tbody>
 </table></div>
@@ -564,8 +580,16 @@
 <td>Nokta bulutu (LAS / LAZ) içe aktar</td>
 </tr>
 <tr>
+<td><code>YUZEYXML</code> (<code>LANDXMLYUZEY</code>)</td>
+<td>LandXML dosyasındaki arazi yüzeyini siyah, kazı sonrası ya da ek yüzey olarak al</td>
+</tr>
+<tr>
 <td><code>HACIM</code> (<code>YUZEYHACIM</code>, <code>YIGINHACIM</code>)</td>
 <td>İki yüzey arası hacim: çizilen alanda, kot kot; yığın hacmi; Excel</td>
+</tr>
+<tr>
+<td><code>EGIMHARITASI</code> (<code>EGIMSINIFI</code>)</td>
+<td>Eğim haritası: sınıf başına alan, planda boya, görüntü, Excel</td>
 </tr>
 <tr>
 <td><code>PALYELIKAZI</code> (<code>OCAK</code>, <code>BASAMAKLIKAZI</code>)</td>
@@ -687,6 +711,14 @@
 <td>Düşeyi uçtaki eğimle güzergâhın başına ve sonuna uzat</td>
 </tr>
 <tr>
+<td><code>EGIMDENGELE</code></td>
+<td>İki km arasında kazı ile dolguyu dengeleyen eğimi ya da kot kaydırmasını bul</td>
+</tr>
+<tr>
+<td><code>KADEME</code> (<code>HENDEK</code>)</td>
+<td>Dolgu altında kademe kazısı, kafa ve topuk hendeği; ayrı cetvel, kübaja eklenmez</td>
+</tr>
+<tr>
 <td><code>KM 120</code> (<code>KM 0+120</code>, <code>KM 0+120.5</code>)</td>
 <td>O km'deki kesite git; kırmızı kot, kazı ve dolgu alanı yazılır</td>
 </tr>
@@ -777,6 +809,14 @@
 <td>HEC-RAS geometri</td>
 </tr>
 <tr>
+<td><code>DERETASKINI</code> (<code>DOGALDERE</code>)</td>
+<td>Projesi olmayan derede su kotu, yayılım ve planda taşkın alanı</td>
+</tr>
+<tr>
+<td><code>HECRASSONUC</code></td>
+<td>HEC-RAS'ta hesaplanan su kotlarını al</td>
+</tr>
+<tr>
 <td><code>YAPI</code> (<code>SANATYAPISI</code>)</td>
 <td>Sanat yapıları ve metrajı</td>
 </tr>
@@ -787,6 +827,10 @@
 <tr>
 <td><code>TERSIP</code> (<code>TERSIPBENDI</code>, <code>SEKI</code>)</td>
 <td>Tersip bendi: yerleşim, araziye oturtma, metraj, aplikasyon, pafta</td>
+</tr>
+<tr>
+<td><code>BORUHATTI</code> (<code>SULAMABORUSU</code>)</td>
+<td>Boru hattı: cazibeli ya da basınçlı boru, bacalar, vantuz ve tahliye, hendek kazısı, metraj, boy kesit paftası</td>
 </tr>
 <tr>
 <td><code>KORIDOR</code></td>
@@ -802,7 +846,11 @@
 </tr>
 <tr>
 <td><code>KAMULASTIRMA</code> (<code>KAMU</code>)</td>
-<td>Kamulaştırma tablosu: sol, alınan, sağ alan; malik ve hisse cetveli</td>
+<td>Kamulaştırma tablosu: sol, alınan, sağ alan; irtifak, kalan parçalar; malik ve hisse cetveli</td>
+</tr>
+<tr>
+<td><code>IFRAZ</code> (<code>PARSELBOL</code>)</td>
+<td>Parseli ya da kapalı alanı istenen m²'ye, eşit parçaya ya da cepheye göre bölme</td>
 </tr>
 <tr>
 <td><code>ASISTAN</code></td>
@@ -815,6 +863,10 @@
 <tr>
 <td><code>PROJEKSIYON</code> (<code>PRJ</code>, <code>PROJEKSIYONTANIMLA</code>)</td>
 <td>Projeksiyon tanımla: datum, TM 3° / UTM 6°, dilim orta meridyeni (proje dosyasına yazılır)</td>
+</tr>
+<tr>
+<td><code>PROJEDONUSTUR</code> (<code>CIZIMDONUSTUR</code>, <code>DILIMDEGISTIR</code>)</td>
+<td>Çizimin tamamını başka dilime / datuma, ortak noktalarla ya da kaydır-döndür-ölçekle dönüştür; yeni sayfada açılır</td>
 </tr>
 <tr>
 <td><code>YARDIM</code> (<code>?</code>, <code>KOMUTLAR</code>)</td>

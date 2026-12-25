@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.37" defer></script>
+<script src="../assets/js/config.js?v=0.99.38" defer></script>
 <script src="../assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.37</span>
+      <span class="ver" data-surum>0.99.38</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -615,8 +615,10 @@
 <ul>
 <li><strong>Paftalar:</strong> Yeni (A3 yatay, bir pencere, 1/1000), Kopyala, Sil. <strong>Kağıt ve antet:</strong> ad, kağıt (A4–A0), dikey, kenar boşluğu (mm), iş adı, pafta adı, ölçek (boş: ilk pencerenin), tarih (boş: bugün), hazırlayan, kontrol; <strong>Paftayı uygula</strong>.</li>
 <li><strong>Görüntü pencereleri:</strong> her pencere kağıtta dikdörtgendir; kağıtta sol ve alt konumu, genişlik, yükseklik (mm), plan merkezi Y / X, ölçek paydası, dönüklük (grad) ve görünecek katmanlar (virgülle; boş: hepsi; EKSEN, KESIT, EGRI, MODEL_SINIRI ve çizim katmanları) <strong>değer yazılarak</strong> ayarlanır, <strong>Pencereyi uygula</strong>. İsterseniz <strong>Plandan pencere</strong> ile planda iki köşe gösterilir. <strong>Önizlemede</strong> pencereyi tıklayıp <strong>sürükleyerek</strong> taşırsınız, <strong>köşesinden</strong> tutup büyütürsünüz (0,5 mm adımla).</li>
+<li><strong>Lejant, ölçek çubuğu, kuzey oku, anahtar pafta, katman renkleriyle:</strong> hepsi kapalı gelir, pafta başına seçilir. Lejanta pencerelerde görünen katmanlar kendiliğinden yazılır; satırı silebilir, adını değiştirebilirsiniz. Ölçek çubuğu ve kuzey oku her pencere için ayrıdır, ok pencerenin dönüklüğüyle döner.</li>
 <li>Çıktı: <strong>PDF</strong> (vektörel) ya da <strong>DXF</strong> (kağıt uzayı, mm). Pafta düzenleri projede saklanır.</li>
 </ul>
+<p><strong>Pafta indeksi (PAFTAINDEKSI; Kübaj / Çıktı → Paftalar → Pafta indeksi).</strong> Plan-profil paftalarının ya da pafta düzenlerinin genel plandaki numaralı çerçeveleri ve pafta no – km aralığı cetveli. <strong>PDF / DXF / DWG…</strong> indeks paftasını yazar, <strong>Planda çiz</strong> çerçeveleri <code>PAFTA_INDEKSI</code> katmanına çizer. Plan-profil paftalarının üstüne küçük anahtar pafta koymak için <code>PLANPROFIL</code> penceresinde <strong>Anahtar pafta</strong> kutusuna <strong>E</strong> yazın.</p>
 <p><strong>DXF'e nasıl yazılır.</strong> Blok gerçek <code>BLOCK</code> / <code>INSERT</code> / <code>ATTRIB</code> olur. <strong>Ölçü gerçek <code>DIMENSION</code> değildir:</strong> çizgi, ok ve yazı olarak patlatılmış, <code>OLCU_n</code> adlı bloğa yazılır. Tablo çizgi ve yazı olarak yazılır. Dış referans DXF'te bağlı xref değil, düz nesnedir (<code>XREF_&lt;ad&gt;_&lt;katman&gt;</code> katmanında).</p>
 <p>Sınırlar:</p>
 <ul>
@@ -650,6 +652,12 @@
 <li><strong>Enkesitte</strong> her yüzey kendi renginde çizgi olarak çıkar, yanında <strong>lejant</strong> durur; lejanttaki yüzeye <strong>sağ tık ile gizlenir / gösterilir</strong>.</li>
 <li><strong>Netcad çıktısında</strong> her ek yüzey <strong>ayrı bir KSE</strong> dosyası olur.</li>
 <li>Ek yüzeyler dolgu bölgelerinde alt veya üst sınır, duvar arkası dolguda üst sınır olarak kullanılabilir (aşağıda).</li>
+</ul>
+<h3 id="egim-haritasi-arazi-modeli-analiz-egim-haritasi-komut-egimha">Eğim haritası (Arazi Modeli → Analiz → Eğim haritası, komut: EGIMHARITASI)<a class="anchor" href="#egim-haritasi-arazi-modeli-analiz-egim-haritasi-komut-egimha" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>Üçgenleri eğim sınıfına göre boyar, sınıf başına yatay alanı ve payı yazar. Yüzey, birim (% ya da derece) ve sınıf sınırları seçilir; <strong>Planda alan seç…</strong> ile yalnız kapalı bir alan hesaplanır.</p>
+<ul>
+<li><strong>Planda göster</strong> planı boyar (Katmanlar panelindeki <strong>Eğim haritası</strong> kutusuyla kapatılır), <strong>Taramalı çiz</strong> çizime tarama olarak ekler, <strong>Görüntü…</strong> resim, <strong>Excel…</strong> tablo yazar.</li>
+<li>Tam sınırdaki eğim üst sınıfa yazılır. Proje ve kübaj değişmez; model değişirse komutu yineleyin.</li>
 </ul>
 <h3 id="alimlari-karsilastirma-ve-odeme-esasi-kubaj-cikti-alimlari-k">Alımları karşılaştırma ve ödeme esası (Kübaj / Çıktı → Alımları karşılaştır, komut: KESITKARSILASTIR)<a class="anchor" href="#alimlari-karsilastirma-ve-odeme-esasi-kubaj-cikti-alimlari-k" aria-label="Bu başlığa bağlantı">#</a></h3>
 <p>Müteahhidin kazı sonrası, kontrolün kazı sonrası ve dolgu sonrası alımları aynı güzergâhta, aynı km'lerde kesitlenir. Kaynak üçgen model (NCZ), nokta (NCN / TXT), DWG / DXF ya da hazır enkesit (KSE) olabilir.</p>
@@ -691,6 +699,17 @@
 <li>NCZ'de blok ve ölçü, çizgi ve yazı olarak ayrılır; çizgi kalınlığı yazılmaz; katman adı en çok 20 harftir.</li>
 <li>Siyaha yakın renkler NCZ'de biraz açılır; yoksa Netcad'in siyah zemininde okunmaz.</li>
 </ul>
+<h3 id="cizimi-baska-dilime-ya-da-datuma-cevirme-hesap-donusum-cizim">Çizimi başka dilime ya da datuma çevirme (Hesap → Dönüşüm → Çizimi Dönüştür, komut: PROJEDONUSTUR)<a class="anchor" href="#cizimi-baska-dilime-ya-da-datuma-cevirme-hesap-donusum-cizim" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>Projenin tamamını (arazi, eksenler, kesitler, çizim, paftalar) başka koordinata taşır. Sonuç yeni sayfada, kaydedilmemiş kopya olarak açılır; açık proje değişmez.</p>
+<ul>
+<li><strong>Üç yol:</strong> dilim / datum (ITRF96 ↔ ED50, TM 3° ↔ UTM 6°, orta meridyen), ortak noktalar, kaydır-döndür-ölçekle. ED50'nin hazır parametreleri Avrupa ortalamasıdır ve birkaç metre hata verebilir: bölgenin parametrelerini girin ya da ortak nokta kullanın.</li>
+<li><strong>Hesapla</strong> eksen boyunu ve kübajı önce / sonra yan yana yazar. Dilim değişince boy 1 km'de birkaç desimetre oynar; kesitler, düşey noktalar ve tip kesit uçları km'lerinde kalır. Kesit yerde en çok o kadar kaydığı için dik yerlerde alanı biraz değişebilir; pencere en çok değişen km'leri yazar.</li>
+<li>Altlık görüntüler ve onaylı kübajlar kopyaya geçmez. Çizimdeki koordinat yazıları metindir, kendiliğinden değişmez.</li>
+</ul>
+<h3 id="ortofoto-kirpma-ve-birlestirme-gorunum-altlik-komutlar-ortof">Ortofoto kırpma ve birleştirme (Görünüm → Altlık, komutlar: ORTOFOTOKIRP, ORTOFOTOBIRLESTIR)<a class="anchor" href="#ortofoto-kirpma-ve-birlestirme-gorunum-altlik-komutlar-ortof" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>Bilgisayardaki ortofotoları kapalı alana ya da dikdörtgen pencereye kırpar, birden çok paftayı tek GeoTIFF yapar. Piksel boyu, sıra ve alan dışının saydam ya da beyaz olması seçilir. Kaynak dosyalar değişmez. Çevrimiçi altlıklar (HBB, Google) kaydedilmez.</p>
+<h3 id="landxml-yuzeyi-arazi-modeli-veri-dosya-ve-egri-landxml-yuzey">LandXML yüzeyi (Arazi Modeli → Veri → Dosya ve eğri → LandXML yüzeyi al, komut: YUZEYXML)<a class="anchor" href="#landxml-yuzeyi-arazi-modeli-veri-dosya-ve-egri-landxml-yuzey" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>LandXML dosyasındaki arazi yüzeyini siyah, kazı sonrası ya da ek yüzey olarak alır. Üçgenler dosyadaki gibi gelir; yalnız nokta varsa model noktalardan kurulur. Var olan yüzeyin yerine geçecekse önce sorulur. <strong>Aç</strong> ile de açılır.</p>
 <h3 id="cikti-sablonlari">Çıktı şablonları<a class="anchor" href="#cikti-sablonlari" aria-label="Bu başlığa bağlantı">#</a></h3>
 <p><strong>Kübaj / Çıktı → Paftalar → Şablonlar</strong> (komut SABLONLAR): enkesit paftası ve kübaj cetveli çıktısının biçimini kendinize göre kaydedersiniz. Pencerede solda şablon türü (Enkesit paftası / Kübaj cetveli) ve şablon listesi (Yeni, Kopyala, Sil), ortada ayarlar, sağda açık projenin ilk sayfasının <strong>canlı önizlemesi</strong> vardır; <strong>Kaydet ve kapat</strong> yazar.</p>
 <ul>
@@ -714,6 +733,52 @@
 <li><strong>Excel…</strong> aralık aralık sınıflı kazıyı, toplamları, kabarmış hacimleri ve uyarıları yazar; <strong>Listeyi kopyala</strong> sekmeli metin verir.</li>
 </ul>
 <p>Sınır: <strong>kesitte sınıf çizgisi yoktur</strong>; sınıflar yalnız km aralığına verilen yüzdelerdir.</p>
+<p><strong>Sıyırma çizgisi:</strong> enkesit ekranındaki <strong>Dosyalar</strong> listesinde <strong>SIYIRMA</strong> satırı açılırsa siyahın sıyırma kalınlığı kadar altı kesikli çizilir (yalnız sıyırma yapılan genişlikte). Paftada görünmesi için enkesit şablonunda ya da A4 çıktıda <strong>Sıyırma çizgisi</strong> işaretlenir. Alan ve hacim değişmez.</p>
+<h3 id="kademe-kazisi-kafa-ve-topuk-hendegi-guzergah-kesit-enkesit-k">Kademe kazısı, kafa ve topuk hendeği (Güzergâh / Kesit → Enkesit → Kademe ve hendek, komut: KADEME)<a class="anchor" href="#kademe-kazisi-kafa-ve-topuk-hendegi-guzergah-kesit-enkesit-k" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>Kübaja katılmayan ek kazıların ayrı cetveli. <strong>Kübaj, hakediş ve kazı / dolgu toplamları değişmez.</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Ek kazı</th>
+<th>Nerede</th>
+<th>Alan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kademe (diş)</td>
+<td>Dolgunun oturduğu yerde, enine eğimi yazılan sınırdan dik arazide</td>
+<td>Basamak ile arazi arası (düzgün eğimde her basamak b × h / 2); aynı miktar ek dolgu</td>
+</tr>
+<tr>
+<td>Kafa hendeği</td>
+<td>Kazı şevinin araziyi kestiği yerin dışında</td>
+<td>Arazi çizgisi ile yamuk hendek arası</td>
+</tr>
+<tr>
+<td>Topuk hendeği</td>
+<td>Dolgu eteğinin dışında</td>
+<td>Arazi çizgisi ile yamuk hendek arası</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Satırlar km aralıklıdır, eksen adına göre projeyle saklanır. Hendekte yan: iki yan, sol, sağ ya da yalnız yokuş yukarı yan. Uzaklık şev ucundan hendek eksenine ölçülür.</li>
+<li>Hacim ortalama alanla bulunur. Hendek iki kesitin yalnız birinde varsa öbür uç sıfır alınır, boyun yarısı sayılır.</li>
+<li>Şevi araziye ulaşmayan ya da kesit genişliği yetmeyen yan hesaplanmaz, uyarıda yazılır.</li>
+<li>Çizgiler enkesit ekranında, istenirse paftada (şablon ya da A4 çıktıda <strong>Kademe ve hendekler</strong>) ve planda (<code>KAFA_HENDEGI</code>, <code>TOPUK_HENDEGI</code>) görünür.</li>
+<li>Başlangıç ölçüleri (1/5, 2 m, 1 m; hendek 0,5 × 0,5 m, 3 m uzakta) örnektir; projenizdekini yazın.</li>
+</ul>
+<h3 id="egim-dengeleme-guzergah-kesit-boykesit-dusey-egim-dengele-ko">Eğim dengeleme (Güzergâh / Kesit → Boykesit / Düşey → Eğim dengele, komut: EGIMDENGELE)<a class="anchor" href="#egim-dengeleme-guzergah-kesit-boykesit-dusey-egim-dengele-ko" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>İki km arasında <strong>kazı = k × dolgu + istenen fark</strong> olacak düşeyi bulur. Her denemede kübaj tip kesitler ve dolgularla yeniden hesaplanır.</p>
+<ul>
+<li><strong>Sabit tutulan:</strong> başlangıç, bitiş ya da ortadaki kot sabit kalır ve tek eğim aranır; <strong>Eğimler sabit</strong> seçilirse kırıklar aynen kalır, düşey yukarı ya da aşağı kayar.</li>
+<li>Önce sonuç gösterilir: eğim, kazı ve dolgu (önce / sonra), en çok kot değişimi. <strong>Uygula</strong> düşeyi değiştirir, Ctrl+Z geri alır.</li>
+<li>Aralığın dışındaki düşey değişmez; sınırda kalan kot farkı tabloda yazılır. İstenirse komşu kırığa bağlanır.</li>
+<li>Denge yoksa nedeni yazılır (hep kazı, hep dolgu gibi). Dere ıslahında su kotunu ve eğim sınırlarını denetlemez: uygulamadan önce Hidrolik sekmesinden kontrol edin.</li>
+</ul>
+<h3 id="boy-profilde-kiyas-kotu">Boy profilde kıyas kotu<a class="anchor" href="#boy-profilde-kiyas-kotu" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>Boy profil ve plan-profil paftası sorulurken <strong>Kıyas kotu</strong> boş bırakılırsa her pafta için kendiliğinden seçilir. Tek kot (<code>1105</code>) ya da km aralığıyla (<code>0+000-0+400: 1105; 0+400-0+800: 1112</code>) yazılabilir. Kâğıda sığmayan kotta program uyarır ve o paftada otomatik kota döner. Yazılan kot projeyle saklanır, toplu çıktıda da geçerlidir.</p>
 <h3 id="brukner-kutle-diyagrami-kubaj-cikti-kubaj-brukner-komut-bruk">Brükner (kütle) diyagramı (Kübaj / Çıktı → Kübaj → Brükner, komut: BRUKNER)<a class="anchor" href="#brukner-kutle-diyagrami-kubaj-cikti-kubaj-brukner-komut-bruk" aria-label="Bu başlığa bağlantı">#</a></h3>
 <p>Etkin eksenin kübajından kütle diyagramı: kesit kesit kümülatif hacim eğrisi, denge noktaları, her döngü için taşınan hacim ve ortalama taşıma mesafesi.</p>
 <ul>
@@ -722,6 +787,7 @@
 <li>Her döngü için <strong>taşınan hacim</strong> (döngüdeki en büyük ordinat) ve <strong>ortalama taşıma mesafesi</strong> (eğri ile denge çizgisi arasındaki alan / taşınan hacim) ile yön (km artan ya da azalan) yazılır. Üstte hacimle ağırlıklı ortalama taşıma mesafesi görünür.</li>
 <li><strong>Net</strong> = kazı − dolgu × k: artıysa <strong>depoya giden</strong>, eksiyse <strong>ariyet</strong> (ödünç malzeme) gereken hacim. Son denge noktasından sona dengelenmeyen kalan da yazılır.</li>
 <li><strong>Grafik:</strong> denge çizgisinin üstü yeşil, altı kırmızı, denge noktaları işaretli (14'e kadar km yazısıyla). Altta döngü tablosu.</li>
+<li><strong>Ücretsiz taşıma mesafesi L</strong> boş gelir; yazınca her döngüde ücretsiz ve paralı hacim, ortalama paralı mesafe ve paralı moment (m³·m, m³·100 m ya da m³·km) çıkar, eğride L boyunda kiriş görünür. <strong>Birim bedel</strong> yazılırsa bedel de hesaplanır. L, birim ve bedel projeyle saklanır. Sonda dengelenmeyen kalan (depo ya da ariyet) paralı taşımaya girmez. Bir döngüde birden çok tepe varsa her tepe ayrı ölçülür ve uyarı yazılır.</li>
 <li><strong>Excel…</strong> kesit kesit kazı, dolgu, ordinat ve döngüleri yazar; <strong>Listeyi kopyala</strong> sekmeli metin verir; <strong>Görüntüyü kaydet…</strong> grafiği PNG yapar.</li>
 </ul>
 <p>Sınırlar:</p>
@@ -739,6 +805,15 @@
 <li><strong>Malik ve hisse</strong> sekmesi: her malike bir satır; hissesi, hissesine düşen parsel alanı ve kamulaştırma alanı. Maliki girilmemiş ya da hisse toplamı 1 etmeyen parsel notta yazar.</li>
 <li><strong>Sınırı çiz:</strong> iz sınırını <code>KAMULASTIRMA_SINIRI</code> katmanına ekler (öncekinin yerine geçer; plan DXF'ine yazılır). <strong>Excel…</strong> iki cetveli iki sayfa olarak yazar; <strong>Listeyi kopyala</strong> açık sekmenin listesini verir.</li>
 </ul>
+<p>İsteğe bağlı ekler (hiçbiri seçilmezse sonuç eskisiyle aynıdır; ayarlar projeyle, eksen eksen saklanır):</p>
+<ul>
+<li><strong>Şerit km'ye göre değişiyor:</strong> km başı, km sonu, sol ve sağ genişlik tablosu. Tablonun dışında genel genişlik geçerlidir.</li>
+<li><strong>Sınır nereden:</strong> kesitlerden ya da <strong>planda çizilen sınırdan</strong> (<code>KAMULASTIRMA_SINIRI</code> katmanındaki kapalı alanlar). &quot;Sınırı çiz&quot; ile çizdirip köşelerini elle düzeltebilir, ya da kendi kapalı çizginizi gösterebilirsiniz. Bu kaynakta emniyet şeridi ve km aralığı uygulanmaz.</li>
+<li><strong>Ek ve hariç alanlar:</strong> <code>KAMULASTIRMA_EK</code> katmanındaki alanlar eklenir, <code>KAMULASTIRMA_HARIC</code> katmanındakiler çıkarılır.</li>
+<li><strong>İrtifak:</strong> kamulaştırma sınırının dışına ikinci şerit ya da <code>IRTIFAK_SINIRI</code> katmanındaki alanlar; ayrı sütunda ve malik cetvelinde gösterilir. Kamulaştırma ile çakışan yer irtifak sayılmaz.</li>
+<li><strong>Kalan parçalar</strong> sekmesi: verdiğiniz m²'den küçük ya da verdiğiniz enden dar kalan parçaları bulur, <code>KAMULASTIRMA_ARTIK</code> katmanında tarar. İşaretledikleriniz kamulaştırmaya eklenir; kendiliğinden eklenmez.</li>
+<li><strong>Tapu alanına dengeleme:</strong> hesap ile tapu farkı yazdığınız yüzdenin içindeyse alınan, irtifak ve kalan alanlar aynı oranda ölçeklenip toplamı tapu alanına denk getirilir. Fark büyükse parsel dengelenmez, uyarı çıkar.</li>
+</ul>
 <p>Kurallar:</p>
 <ul>
 <li>Alınan alan %99,5 ve üstündeyse parsel <strong>tam</strong> sayılır.</li>
@@ -749,6 +824,40 @@
 <li>Proje çizgisi olmayan kesit ize katılmaz; şevi araziye ulaşmayan kesitte proje çizgisinin ucu kullanılır. İkisi de uyarıda sayılır.</li>
 </ul>
 <p><strong>Uyarı:</strong> Parsel Sorgu verisi bilgilendirme amaçlıdır; resmî kamulaştırma planı Kadastro Müdürlüğü verisine dayanmalıdır; mülkiyet bilgisi bu veride yoktur (elle girilir ya da listeden alınır). Kurumunuzun cetvel düzeni farklıysa Excel çıktısını ona göre düzenleyin.</p>
+<h3 id="ifraz-alan-bolme-kadastro-parsel-islemleri-ifraz-komut-ifraz">İfraz: alan bölme (Kadastro → Parsel işlemleri → İfraz, komut: IFRAZ)<a class="anchor" href="#ifraz-alan-bolme-kadastro-parsel-islemleri-ifraz-komut-ifraz" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>Bir parseli ya da planda çizilmiş kapalı alanı istediğiniz m²'ye göre böler. Alanın içinde boşluk olabilir, sınır girintili olabilir.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Bölme biçimi</th>
+<th>Ne yapar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kenara paralel</td>
+<td>Doğru, seçilen kenara paralel kayar; istenen alan ayrılınca durur</td>
+</tr>
+<tr>
+<td>Doğrultuya paralel</td>
+<td>Planda gösterdiğiniz iki noktanın doğrultusu kullanılır</td>
+</tr>
+<tr>
+<td>Sabit noktadan</td>
+<td>Doğru, sınırdaki bir nokta çevresinde döner; iki parça çıkar</td>
+</tr>
+<tr>
+<td>Kenara dik</td>
+<td>Cephe uzunlukları yazılır (<code>20; 20; 25</code>), alanlar buna göre oluşur</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Alanlar noktalı virgülle yazılır (<code>500; 750,5</code>), kalan yer son parçadır. <strong>Eşit parçalara</strong> seçilirse yalnız sayı istenir.</li>
+<li>Bölme çizimden hesaplanan alanla yapılır, tapu alanıyla değil. Parça alanı istenenden en çok 0,01 m² ayrılır.</li>
+<li>Doğru girintili sınırı birkaç yerden keserse bir parça ayrı yerlere düşebilir: pencere uyarır ve yerlerin alanını ayrı ayrı yazar.</li>
+<li><strong>Uygula</strong> parseli parçalarıyla değiştirir: ada, nitelik ve malikler geçer, tapu alanı boş kalır (tescilden sonra yazılır). Ctrl+Z tek seferde geri alır. <strong>Excel…</strong> alanları, köşe koordinatlarını ve bölme çizgilerini yazar.</li>
+</ul>
 <h3 id="cizgilerden-parsel-kadastro-parsel-islemleri-cizgilerden-par">Çizgilerden parsel (Kadastro → Parsel işlemleri → Çizgilerden parsel, komut: CIZGIPARSEL)<a class="anchor" href="#cizgilerden-parsel-kadastro-parsel-islemleri-cizgilerden-par" aria-label="Bu başlığa bağlantı">#</a></h3>
 <p>Kadastro paftası çizim olarak gelmişse (NCZ / DWG / DXF) sınır çizgilerinin kapattığı her alan, içindeki numara yazısıyla parsel olur. Önce sınırları ve yazıları seçerseniz yalnız onlara, seçmezseniz görünen bütün çizime bakılır.</p>
 <p>Pencere açılınca katmanlar ve yazılar çizime göre önerilir, parseller hemen aranır. Öneri uymuyorsa soldan değiştirip <strong>Parselleri bul</strong>'a basın.</p>
@@ -790,6 +899,10 @@
 <tr>
 <td>Enkesit paftaları</td>
 <td><code>&lt;proje&gt;_&lt;eksen&gt;_enkesit.pdf</code>, eksen başına ayrı; A1, 1/200 sabit</td>
+</tr>
+<tr>
+<td>A4 çıktı</td>
+<td><code>&lt;proje&gt;_&lt;eksen&gt;_A4.pdf</code>, eksen başına ayrı: kübaj cetveli tek A4'te, enkesitler sayfaya sığdığı kadar. Ayarları &quot;A4 çıktı&quot; penceresinde son seçilenlerdir; kutusu kapalı gelir</td>
 </tr>
 <tr>
 <td>Boy profil paftaları</td>
@@ -859,6 +972,57 @@
 </table></div>
 <p><strong>Projeye kaydet</strong> girdileri ve <strong>esas alınan yöntemin</strong> debilerini projeyle saklar (birden çok dere olabilir). Kanal boyutlandır, Düşey profil uzmanı ve Projeci pencerelerinde <strong>Debi hesabından al</strong> listesi çıkar; seçince Q100 ve Q500 dolar. <strong>Excel…</strong> debi tablosu, yöntemler, havza, yağış, süreler ve hidrografları ayrı sayfalara yazar.</p>
 <p><strong>Doğruluk:</strong> yöntemler yayımlanmış hesaplarla denenmiştir (Meteoroloji'nin Arhavi, DSİ yöntemiyle yayımlanan Ballıöz ve Sarıyer örnekleri; Netcad'in Eskipazar Çayı debileri, yayımlanmayan alan katsayıları sonuçlardan geri çözülerek %1 içinde). Araziden havza: Netcad'in 670 km² bulduğu Eskipazar'da, yaklaşık aynı çıkış noktasında 662 km²; DSİ'nin 1,41 km² verdiği küçük bir derede 1,59 km² (%13 fazla). Küçük havzada sınırı mutlaka planla denetleyin.</p>
+<h3 id="projesi-olmayan-derenin-taskini-hidrolik-taskin-dere-taskini">Projesi olmayan derenin taşkını (Hidrolik → Taşkın → Dere taşkını, komut: DERETASKINI)<a class="anchor" href="#projesi-olmayan-derenin-taskini-hidrolik-taskin-dere-taskini" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>Tip kesiti ve düşey profili olmayan derede su kotunu ve yayılımı bulur. Dere boyunca bir eksen ve siyah arazi yeter; projedeki kesitler ve kübaj değişmez.</p>
+<ul>
+<li><strong>Hesap:</strong> doğal kesitte, mansaptan membaya doğru kesitten kesite enerji denklemi (sürtünme Manning ile; daralmada 0,1, genişlemede 0,3 geçiş kaybı). Sol kıyı, yatak ve sağ kıyı ayrı n ile hesaplanır, debileri toplanır.</li>
+<li><strong>Başlangıç:</strong> mansapta normal derinlik (eğim yazılmazsa yataktan) ya da bilinen su kotu.</li>
+<li><strong>Kesitler:</strong> projedeki kesit listesi ya da araziden seçtiğiniz aralık ve genişlikte yeniden kesilen kesitler. Eksen dere yatağında değilse en alçak nokta arama mesafesi içinde bulunur.</li>
+<li>Su, aşamadığı sırtın arkasına geçirilmez (istenirse kutusu işaretlenir).</li>
+<li><strong>Notlar:</strong> <em>kritik</em>: o kesitte nehir akışı çözümü yok, kritik derinlik alındı. <em>sol / sağ açık</em>: kesit suyu tutmuyor, genişliği artırın. <em>ara kesit</em>: iki kesit arasında su çok değişiyor, aralığı küçültün.</li>
+<li><strong>Planda çiz</strong> her debi için <code>TASKIN_…</code> sınırını ve taralı alanı çizer; <strong>Excel…</strong> her debiyi ayrı sayfaya yazar.</li>
+<li><strong>HEC-RAS sonucu al</strong> (komut <code>HECRASSONUC</code>): HEC-RAS'ın <code>.sdf</code> dosyasını ya da Profile Summary Table'dan kopyalanan tabloyu okur, kotları km'ye bağlar, planda çizer; <strong>Kıyasla</strong> ProCAD hesabıyla farkı gösterir. <strong>Biçim HEC'in kılavuzundan alındı, gerçek bir HEC-RAS dosyasıyla henüz denenmedi: ilk kullanımda birkaç kotu karşılaştırın.</strong></li>
+<li><strong>Sınırlar:</strong> köprü ve menfezin suyu kabartması, sel rejimi (kritikten hızlı akım) ve zamanla değişen akım hesaplanmaz. Sonuç ön inceleme içindir; onaylı taşkın raporu yerine geçmez.</li>
+</ul>
+<h3 id="boru-hatti-hidrolik-boru-hatti-komut-boruhatti">Boru hattı (Hidrolik → Boru hattı, komut: BORUHATTI)<a class="anchor" href="#boru-hatti-hidrolik-boru-hatti-komut-boruhatti" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>Etkin eksen boyunca tek boru hattı kurar; güzergâhın kübajı ve tip kesiti değişmez. Girdiler eksen adıyla projede saklanır.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>Cazibeli</th>
+<th>Basınçlı (sulama ana borusu)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hesap</td>
+<td>Manning, boru kısmen dolu</td>
+<td>Hazen-Williams, yerel kayıp yüzde olarak</td>
+</tr>
+<tr>
+<td>Boru seçimi</td>
+<td>Doluluk ve hız sınırını sağlayan en küçük çap; mansaba doğru küçülmez</td>
+<td>Hız sınırını sağlayan çap; basınç sınıfı (PN) statik basınç + darbe payına göre</td>
+</tr>
+<tr>
+<td>Boru kotu</td>
+<td>En az örtüyü sağlayan en sığ yer; dik arazide düşülü baca</td>
+<td>En az örtüyle araziyi izler</td>
+</tr>
+<tr>
+<td>Yerleri bulunanlar</td>
+<td>Bacalar: baş, son, kırık, kurp, eklenen debi, aralık dolunca</td>
+<td>Vantuz (yüksek yer), tahliye (alçak yer)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Boru listesi örnektir:</strong> çapları ve basınç sınıflarını üreticinin kataloğundan düzeltin.</li>
+<li><strong>Hendek kazısı:</strong> taban = dış çap + 2 × çalışma payı ya da kendi tablonuz; şevli olabilir. Hacim ortalama alanla. Derinliğe göre ayırma <strong>katman katman</strong> ya da <strong>toplam derinliğe göre</strong> yapılır; sözleşmedeki tarife uyanı seçin.</li>
+<li><strong>Çıktı:</strong> planda çizim (<code>BORU</code>, <code>BORU_BACA</code>, <code>BORU_YAZI</code>), boy kesit paftası (PDF, DXF, DWG), Excel (hesap, bacalar, kazı, boru metrajı, girdiler).</li>
+<li><strong>Sınırlar:</strong> dallı şebeke, darbe (su koçu) hesabı, boru dayanımı ve zemin yükü hesabı yoktur. Darbe payını proje mühendisinden alın.</li>
+</ul>
 <h3 id="su-yuzu-km-km-kanal-ve-taskin-siniri-hidrolik-taskin-taskin">Su yüzü km km kanal ve Taşkın sınırı (Hidrolik → Taşkın → Taşkın sınırı, komut: TASKIN)<a class="anchor" href="#su-yuzu-km-km-kanal-ve-taskin-siniri-hidrolik-taskin-taskin" aria-label="Bu başlığa bağlantı">#</a></h3>
 <p><strong>Su yüzü</strong> (boy profildeki mavi çizgi) artık her km'de o km'nin <strong>tip kesitindeki kanal tanımıyla</strong> hesaplanır. Kanal tanımı olmayan tip kesitte debisi tanımlı ilk kanal kullanılır. Kanalın değiştiği yerde (ör. b × H farklı iki tip kesit) enerji denklemi iki kesit arasında kurulur ve <strong>geçiş kaybı</strong> eklenir: hız yüksekliği farkının daralmada 0,1, genişlemede 0,3 katı. Her geçiş notlarda ayrıca yazılır (&quot;Kanal geçişi …&quot;).</p>
 <p><strong>Debi:</strong> tip kesit kanalındaki <strong>denetim debisi (QCheck)</strong>; yoksa proje debisi. Debi ya da kanal tanımı yoksa Taşkın sınırı penceresi ne gerektiğini söyler (<strong>Hidrolik → Proje tasarımı → Kanal boyutlandır</strong> ya da <strong>Düşey profil uzmanı</strong>; sonra pencereyi yeniden açın).</p>
@@ -1224,6 +1388,10 @@
 <tr>
 <td>PAFTA (LAYOUT, PAFTADUZENI)</td>
 <td>Pafta düzeni (kağıt, antet, görüntü pencereleri; PDF / DXF)</td>
+</tr>
+<tr>
+<td>A4KESIT (A4, A4CIKTI)</td>
+<td>A4 çıktı: kübaj cetveli tek A4'te, enkesitler sayfaya sığdığı kadar (PDF / DXF / DWG)</td>
 </tr>
 <tr>
 <td>KENET (YAKALA, F3), ORTO (F8)</td>
@@ -2171,7 +2339,7 @@
 </tr>
 <tr>
 <td><strong>Kübaj / Çıktı</strong></td>
-<td><strong>Kübaj</strong> (Kübaj cetveli, Hacim hesabı, Kübajı onayla, Onaylı kübajlar, Yapı metrajı, Arazi şevi, Zemin sınıfları, Brükner) · <strong>Paftalar</strong> (Enkesit paftaları, Boy profil paftaları, Şablonlar, Pafta düzeni) · <strong>Çıktılar</strong> (Toplu çıktı, Aplikasyon, Netcad takımı, Güzergâh → KTB…, Tip kesit → PLX…, Plan (DXF)…, LandXML 1.2…, HEC-RAS geometri…)</td>
+<td><strong>Kübaj</strong> (Kübaj cetveli, Hacim hesabı, Kübajı onayla, Onaylı kübajlar, Yapı metrajı, Arazi şevi, Zemin sınıfları, Brükner) · <strong>Paftalar</strong> (Enkesit paftaları, A4 çıktı, Boy profil paftaları, Şablonlar, Pafta düzeni) · <strong>Çıktılar</strong> (Toplu çıktı, Aplikasyon, Netcad takımı, Güzergâh → KTB…, Tip kesit → PLX…, Plan (DXF)…, LandXML 1.2…, HEC-RAS geometri…)</td>
 </tr>
 <tr>
 <td><strong>Hidrolik</strong></td>
@@ -2289,6 +2457,11 @@
 <td>Enkesit paftaları</td>
 <td>PDF, DXF</td>
 <td>Varsayılan A1, 1/200. Her kesitte siyah, proje, kazı sonrası, kıyas çizgisi, arazi kotları ve ofsetler, km, kırmızı kot, alanlar. Antet sağ altta.</td>
+</tr>
+<tr>
+<td>A4 çıktı (<code>A4KESIT</code>)</td>
+<td>PDF, DXF, DWG</td>
+<td>Kübaj cetveli tek A4'te; enkesitler alt alta, bir A4'e sığdığı kadar, hepsi aynı ölçekte.</td>
 </tr>
 <tr>
 <td>Boy profil paftaları</td>
