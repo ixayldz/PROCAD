@@ -1,14 +1,15 @@
 {
-  "surum": "0.99.40",
+  "surum": "0.99.41",
   "tarih": "2026-12-26",
-  "ad": "ProCAD-0.99.40-kurulum.exe",
-  "boyut": 104483958,
-  "sha256": "73BA0301E85A4CCFD1ACDAF3E7AF19896707F5249AEFECE4990B42F8B35F25C1",
-  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.40/ProCAD-0.99.40-kurulum.exe",
+  "ad": "ProCAD-0.99.41-kurulum.exe",
+  "boyut": 104482958,
+  "sha256": "0BB5A8FF8DFA1B2A307FD25D2DB9DC620E2317D34749BD930CE1C89A97C94A82",
+  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.41/ProCAD-0.99.41-kurulum.exe",
   "notlar": [
-    "NCZ'nin zemin rengi projede kalır: Netcad çizimini açıp .procad olarak kaydedince, projeyi yeniden açtığınızda çizim aynı zemin rengiyle gelir.",
-    "Görünüm → Çizim Yöntemi → Arka Plan Rengini Seç ile başka renk seçerseniz proje artık programda seçtiğiniz zeminle açılır.",
-    "Rengi olmayan eski projeler, programda seçtiğiniz zeminle açılır; kübajları değişmez."
+    "NCZ ekrandaki zemin rengiyle kaydedilir: beyaz zeminde çalışıyorsanız çizim Netcad'de de beyaz zeminle açılır. Önceden her zaman siyahtı.",
+    "Beyaz zeminde kaydedilen NCZ'de güzergâh, nokta ve eğri gibi soluk renkler okunsun diye koyulaşır; kendi katman renkleriniz değişmez.",
+    "Farklı kaydet, Plan, Arazi modeli, Proje yüzeyi ve Seçileni kaydet çıktılarında geçerlidir. DWG, DXF ve kübaj değişmez.",
+    "NCZ, planda gördüğünüz yerden açılır. Önceden, çok uzakta unutulmuş bir nesne varsa kopya boş ekranla açılıyordu."
   ],
-  "imza": "qdgD+R30ARCXJDVGP/d1JVziIN6CkZTlYIfGbY7wy+Y5XGouY54aP7+Ytb8J3gU8OdHVt/F/dqx+JoJzvk8GwQ=="
+  "imza": "Ol0dsSRgYqA5wuv5OFmuzA9txrGgX1tuusOQlRjL9Fuix3scAmIZE3nKzbDkrI2ig8yHZk0qJrdEVDGIsCfXOw=="
 }
