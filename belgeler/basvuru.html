@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.41" defer></script>
+<script src="../assets/js/config.js?v=0.99.42" defer></script>
 <script src="../assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.41</span>
+      <span class="ver" data-surum>0.99.42</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -697,6 +697,8 @@
 <li>Uydu / ortofoto altlığı, nokta bulutu ve fark haritasının boyası çizim kopyasına girmez; program bunu kaydedince söyler.</li>
 <li>Netcad, alan taraması açıkken üçgenleri de boyar. Dosyada üçgen model varsa taramalar <strong>kapalı</strong> açılır: Netcad'de <strong>Görünüm → Alan Taramaları</strong> ile açın.</li>
 <li>NCZ'de blok ve ölçü, çizgi ve yazı olarak ayrılır; çizgi kalınlığı yazılmaz; katman adı en çok 20 harftir.</li>
+<li>Netcad'de nokta adı en çok <strong>10 harftir</strong>. Daha uzun adlar kısalır ama birbirine karışmaz: <code>0+120.00-SOL1</code> → <code>0+120-SOL1</code>, <code>1+022.66-SOL1</code> → <code>102266SOL1</code> (km santimetreyle), sığmayan <code>KOSEBINA~2</code> gibi sıra alır. Program kaç adın kısaldığını kaydedince söyler. Araziye giden NCN ve CSV'de adlar tamdır.</li>
+<li>Nokta bulutu projeye de kaydedilmez; gerekirse LAS / LAZ dosyasını yeniden açın.</li>
 <li>NCZ, ekranınızdaki zemin rengiyle açılır (beyaz çalışıyorsanız beyaz). Zemini <strong>Görünüm → Çizim Yöntemi → Arka Plan Rengini Seç</strong> ile kaydetmeden önce değiştirebilirsiniz. DWG ve DXF zemin rengi taşımaz. Netcad ayrıca çizimi, kaydederken ProCAD planında gördüğünüz yerden açar; tamamı için Netcad'de <strong>Limit Bul</strong>.</li>
 <li>Zemine göre okunmayacak renkler NCZ'de uyarlanır: siyah zeminde siyaha yakın renkler biraz açılır; beyaz zeminde güzergâh, nokta ve eğri gibi ProCAD'in kendi soluk renkleri koyulaşır. Sizin katman renkleriniz beyaz zeminde değişmez.</li>
 </ul>

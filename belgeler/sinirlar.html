@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.41" defer></script>
+<script src="../assets/js/config.js?v=0.99.42" defer></script>
 <script src="../assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.41</span>
+      <span class="ver" data-surum>0.99.42</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -97,7 +97,7 @@
 <p>Aşağıdakiler programda henüz yoktur ya da deneyseldir. Bunlara güvenerek iş teslim etmeyin; gerekirse Netcad ile doğrulayın.</p>
 <h2 id="dosya-bicimleri">Dosya biçimleri<a class="anchor" href="#dosya-bicimleri" aria-label="Bu başlığa bağlantı">#</a></h2>
 <ul>
-<li><strong>NCZ yazma</strong> Netcad 8.5 ile denendi. Yazılmayanlar: uydu / ortofoto altlığı, nokta bulutu, fark haritasının boyası, çizgi kalınlığı. Blok ve ölçü, çizgi ve yazı olarak ayrılır; katman adı en çok 20 harftir.</li>
+<li><strong>NCZ yazma</strong> Netcad 8.5 ile denendi. Yazılmayanlar: uydu / ortofoto altlığı, nokta bulutu, fark haritasının boyası, çizgi kalınlığı. Blok ve ölçü, çizgi ve yazı olarak ayrılır; katman adı en çok 20, nokta adı en çok 10 harftir (uzun nokta adları birbirine karışmadan kısalır).</li>
 <li><strong>DWG yazma AutoCAD 2004 sürümüdür.</strong> Daha eski ya da daha yeni sürüm yoktur (AutoCAD 2007 sürümü yazılamaz). DXF'te AutoCAD 2000 ve 2010 vardır; Netcad AutoCAD 2018 DXF'ini açmaz.</li>
 <li><strong>Shape (.shp) parsel tablosuna girmez.</strong> <code>SHPOKU</code> komutu onu çizim ya da kot olarak alır; parseller GeoJSON ya da KML olmalıdır (QGIS'te çevrilir).</li>
 <li><strong>ECW, MrSID</strong> için şimdilik bilgisayarda QGIS gerekir (JPEG 2000 ve öteki GDAL biçimleri QGIS'siz açılır). Dönük (dönme terimli) dünya dosyaları okunur; dönük GeoTIFF (ModelTransformation) okunmaz.</li>
