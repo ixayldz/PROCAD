@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
 <link rel="stylesheet" href="assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="assets/js/config.js?v=0.99.43" defer></script>
+<script src="assets/js/config.js?v=0.99.44" defer></script>
 <script src="assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="index.html" aria-label="ProCAD ana sayfa">
       <img src="assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.43</span>
+      <span class="ver" data-surum>0.99.44</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -45,6 +45,7 @@
       <a href="index.html#ozellikler">Özellikler</a>
       <a href="kullanim.html">Kullanım</a>
       <a href="belgeler/index.html">Belgeler</a>
+      <a href="fiyat.html">Fiyatlar</a>
       <a href="lisans.html" aria-current="page">Lisans</a>
       <a href="soru-cevap.html">Soru-Cevap</a>
       <a href="iletisim.html">İletişim</a>
@@ -62,7 +63,7 @@
   <div class="page-head">
     <div class="container">
       <h1>Lisans</h1>
-      <p>30 gün ücretsiz deneyin; beğenirseniz süresiz ya da yıllık lisans alın. Etkinleştirme internetsiz yapılır, program bir lisans sunucusuna bağlanmaz.</p>
+      <p>30 gün ücretsiz deneyin; beğenirseniz süresiz lisans alın. Etkinleştirme internetsiz yapılır, program bir lisans sunucusuna bağlanmaz.</p>
     </div>
   </div>
 
@@ -70,7 +71,7 @@
     <div class="container">
       <div class="stats">
         <div class="stat"><div class="big">30 gün</div><div class="lbl">Deneme</div><p>Tam sürüm. İlk açılışta başlar.</p></div>
-        <div class="stat"><div class="big">Süresiz / Yıllık</div><div class="lbl">İki lisans türü</div><p>Ürün anahtarıyla; yıllık lisans her yıl yenilenir.</p></div>
+        <div class="stat"><div class="big">5.000 TL</div><div class="lbl">+ KDV, süresiz lisans</div><p>Bir kez ödenir, süresi dolmaz.</p></div>
         <div class="stat"><div class="big">2</div><div class="lbl">Bilgisayar</div><p>Bir anahtar en çok iki bilgisayarda.</p></div>
         <div class="stat"><div class="big">Çevrimdışı</div><div class="lbl">Etkinleştirme</div><p>İstek kodu → etkinleştirme kodu.</p></div>
       </div>
@@ -104,24 +105,20 @@
       <ol class="steps">
         <li><strong>Yardım → Lisans…</strong> penceresini açın (deneme bittiyse açılışta kendisi gelir).</li>
         <li>Ürün anahtarını yazın.</li>
-        <li>Altta oluşan istek kodunu <em>Kopyala</em> ile alın ve e-posta ya da WhatsApp ile gönderin (<a href="iletisim.html">İletişim</a>).</li>
+        <li>Altta oluşan istek kodunu <em>Kopyala</em> ile alın ve <a href="mailto:destek@procad-ai.com">destek@procad-ai.com</a> adresine e-postayla gönderin.</li>
         <li>Gelen etkinleştirme kodunun tamamını kutuya yapıştırın ya da <code>.lic</code> dosyasını <em>Dosyadan yükle (.lic)…</em> ile seçin, <em>Etkinleştir</em>'e basın.</li>
       </ol>
       <p>Lisans <code>%ProgramData%\ProCAD\license.lic</code> dosyasına (yazılamazsa <code>%LOCALAPPDATA%\ProCAD\license.lic</code>) kaydedilir. Bir ürün anahtarı <strong>en çok 2 bilgisayarda</strong> (örneğin masaüstü + dizüstü) etkinleştirilebilir; her bilgisayar kendi istek kodunu gönderir.</p>
 
-      <h2 id="lisans-turleri">Lisans türleri ve yenileme</h2>
-      <ul>
-        <li><strong>Süresiz:</strong> bir kez etkinleştirilir, süresi dolmaz.</li>
-        <li><strong>Yıllık:</strong> etkinleştirme kodunda bitiş tarihi vardır. Bitişe 30 gün ya da daha az kalınca başlık çubuğunda "Lisans: 12 gün kaldı" yazar ve açılışta (günde en çok bir kez) hatırlatma çıkar. Süre dolunca program, deneme bitmiş gibi açılmaz; yalnızca lisans penceresi gelir. Bilgisayarın saatini geri almak süreyi uzatmaz.</li>
-        <li><strong>Yenileme / süresize geçiş:</strong> lisans penceresinden aynı ürün anahtarıyla istek kodunu gönderin; gelen yeni etkinleştirme kodunu yapıştırıp <em>Etkinleştir</em>'e basın, yeni kod eskisinin yerine geçer.</li>
-      </ul>
+      <h2 id="lisans-turleri">Lisansın süresi</h2>
+      <p>Lisans süresizdir: bir kez ödenir, bir kez etkinleştirilir, süresi dolmaz. 1.x sürümlerinin güncellemeleri lisansa dahildir.</p>
 
       <h2 id="bilgisayar-degisikligi">Bilgisayar değişikliği</h2>
       <p>Lisans bilgisayarın üç parçasına bağlıdır: Windows kimliği, anakart ve sistem diski. İkisi aynı kaldıkça lisans çalışır; yalnızca diski ya da yalnızca anakartı değiştirmek lisansı bozmaz.</p>
       <p>Yeni bilgisayar, Windows'un yeniden kurulması ya da anakart ile diskin birlikte değişmesi durumunda program yeniden deneme / kilitli duruma düşer. Bu durumda <strong>Yardım → Lisans…</strong> penceresinden yeni istek kodunu gönderin ve eski bilgisayarın artık kullanılmayacağını yazın; eski bilgisayarın hakkı iptal edilip yeni etkinleştirme kodu verilir.</p>
 
       <h2 id="fiyat">Fiyat ve satın alma</h2>
-      <p>Fiyat ve satın alma koşulları için <a href="iletisim.html">iletişime geçin</a>.</p>
+      <p>Süresiz lisans <strong>5.000 TL + KDV</strong>. Satın almak için <a href="mailto:destek@procad-ai.com">destek@procad-ai.com</a> adresine e-postayla yazın; ödemeden sonra ürün anahtarınız gönderilir. Adım adım satın alma ve yapay zekâ asistanının üyelikleri <a href="fiyat.html">Fiyatlar</a> sayfasındadır; asistan üyeliği lisanstan ayrıdır.</p>
     </div>
   </section>
 
@@ -135,7 +132,7 @@
         <li><strong>Taraflar.</strong> [Lisans veren: ünvan, adres, vergi no] ile programı kuran ya da kullanan gerçek veya tüzel kişi (Kullanıcı).</li>
         <li><strong>Konu.</strong> ProCAD yazılımının (program, belgeler ve güncellemeler) kullanım hakkının devri değil, kullanım izninin verilmesi.</li>
         <li><strong>Deneme.</strong> İlk kurulumdan itibaren 30 gün, ücretsiz ve tam işlevli değerlendirme kullanımı. [Ticari işte deneme kullanımına ilişkin hüküm.]</li>
-        <li><strong>Lisans kapsamı.</strong> Bir ürün anahtarı için süresiz ya da yıllık (etkinleştirme kodunda yazan bitiş tarihine kadar), devredilemez [ya da: devir koşulları], münhasır olmayan kullanım izni; en çok iki bilgisayarda etkinleştirme.</li>
+        <li><strong>Lisans kapsamı.</strong> Bir ürün anahtarı için süresiz, devredilemez [ya da: devir koşulları], münhasır olmayan kullanım izni; en çok iki bilgisayarda etkinleştirme.</li>
         <li><strong>Yasaklar.</strong> Tersine mühendislik, lisans denetimini aşma, anahtarı paylaşma, kiralama. [Yürürlükteki mevzuatın izin verdiği istisnalar saklıdır.]</li>
         <li><strong>Hesap sonuçlarının sorumluluğu.</strong> Program mühendislik hesaplarına yardımcı bir araçtır; kübaj, hidrolik ve tasarım önerilerinin kontrolü ve idareye sunulan belgelerin sorumluluğu Kullanıcıdadır. [Sorumluluk sınırlaması hükmü.]</li>
         <li><strong>Garanti.</strong> [Ayıplı ifa, destek süresi ve kapsamı; tüketici mevzuatı karşısındaki durum.]</li>
@@ -162,6 +159,7 @@
         <ul>
           <li><a href="index.html#ozellikler">Özellikler</a></li>
           <li><a href="index.html#bicimler">Dosya biçimleri</a></li>
+          <li><a href="fiyat.html">Fiyatlar</a></li>
           <li><a href="indir.html">İndir</a></li>
           <li><a href="indir.html#surum-notlari">Sürüm notları</a></li>
         </ul>

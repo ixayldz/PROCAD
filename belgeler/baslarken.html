@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.43" defer></script>
+<script src="../assets/js/config.js?v=0.99.44" defer></script>
 <script src="../assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.43</span>
+      <span class="ver" data-surum>0.99.44</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -45,6 +45,7 @@
       <a href="../index.html#ozellikler">Özellikler</a>
       <a href="../kullanim.html">Kullanım</a>
       <a href="../belgeler/index.html" aria-current="page">Belgeler</a>
+      <a href="../fiyat.html">Fiyatlar</a>
       <a href="../lisans.html">Lisans</a>
       <a href="../soru-cevap.html">Soru-Cevap</a>
       <a href="../iletisim.html">İletişim</a>
@@ -459,16 +460,27 @@
 <h2 id="yapay-zeka-asistani-istege-bagli">Yapay zekâ asistanı (isteğe bağlı)<a class="anchor" href="#yapay-zeka-asistani-istege-bagli" aria-label="Bu başlığa bağlantı">#</a></h2>
 <p><strong>Asistan</strong> sekmesi şeridin sonundadır. <strong>Ctrl+Boşluk</strong> veya <code>ASISTAN</code> komutu da sohbeti açar. Çizimde konuşarak çalışmak için önce istediğiniz nesneleri seçin ve örneğin “Seçtiğim çizgileri 2 metre doğuya taşı” deyin. Koordinat vererek çizgi, nokta, yazı, dikdörtgen, daire ve yay ekleyebilirsiniz. Asistan katman değiştirir, kopyalar, döndürür, ölçekler ve sınır gösterildiğinde Kes, Uzat ve Paralel işlemlerini yapar.</p>
 <ul>
-<li><strong>Taslak.</strong> Yeni ve düzenlenen nesneler pembe, eski konum ve silinen nesneler turuncu gösterilir. <strong>Taslağa git</strong> ile önizlemeye yakınlaşın. <strong>Uygula</strong> ile projeye alıp Ctrl+Z ile geri alabilirsiniz. <strong>Vazgeç</strong> taslağı bırakır.</li>
-<li><strong>Dosya ekle.</strong> NCZ, NCN, DWG, DXF ve Netcad proje takımını, DOCX, XLSX/XLS, PDF ve metin belgeleriyle birlikte seçin. <strong>Dosyaları incele</strong> ile belgelere dayanan yanıt isteyin. PDF sayfası, Excel sayfası veya Word madde başlığı mevcutsa kaynak olarak kullanılır. DOCX metni Word sayfalamasına bağlı değildir.</li>
+<li><strong>Taslak.</strong> Yeni ve düzenlenen nesneler pembe, eski konum ve silinen nesneler turuncu gösterilir. <strong>Taslağa git</strong> ile önizlemeye yakınlaşın. <strong>Uygula</strong> ile projeye alıp Ctrl+Z ile geri alabilirsiniz. <strong>Vazgeç</strong> taslağı bırakır. Sohbete “son söylediğimi geri al” ya da “hepsinden vazgeçtim, baştaki gibi olsun” da yazabilirsiniz: taslak tek adımda geri alınır, proje değişmez.</li>
+<li><strong>Dosya ekle.</strong> NCZ, NCN, DWG, DXF ve Netcad proje takımını, DOCX, XLSX/XLS, PDF, resim (PNG, JPG) ve metin belgeleriyle birlikte seçin. <strong>Dosyaları incele</strong> ile belgelere dayanan yanıt isteyin. PDF sayfası, Excel sayfası veya Word madde başlığı mevcutsa kaynak olarak kullanılır. DOCX metni Word sayfalamasına bağlı değildir.</li>
 <li><strong>Proje taslağı kur.</strong> Ekli CAD ve ölçü dosyaları yerelde tanınır. Tanıma raporunda arazi, güzergâh, profil ve tip kesit kaynaklarını ve eksikleri kontrol edin. Elverişli veriyle tam taslak, eksik veriyle arazi veya çizim taslağı çıkar. <strong>Uygula</strong> ayrı proje penceresi açar. Eklenen belgeler yeni proje ilk kez kaydedilirken <code>.procad</code> dosyasına yazılır.</li>
-<li><strong>Model ayarları.</strong> <strong>Yardım → Genel Ayarlar</strong> içinde bağlantıyı seçin: <strong>OpenRouter</strong> (varsayılan, kendi OpenRouter anahtarınızla; model olarak Qwen4 ya da DeepSeek V4.1 Flash), <strong>DeepSeek (kendi API'si)</strong> (platform.deepseek.com'dan alınan kendi DeepSeek anahtarınızla; bakiyeniz oradan düşer), <strong>Kendi sunucum</strong> (OpenAI uyumlu adres), <strong>Anthropic / uyumlu</strong> (kendi Anthropic anahtarınızla ya da Anthropic Messages uyumlu bir adresle) veya <strong>Kapalı</strong>. Anahtarı yazdıktan sonra <strong>Çizim ve AutoKTB testi</strong> bağlantıyı örnek veriyle dener. Sohbet, istenen belge içeriği ve araç sonuçları panelde gösterilen hizmete gider. DeepSeek'in kendi API'sinde veriler Çin'deki sunucularda işlenir ve saklanır: hakediş, fiyat ve kişisel bilgi içeren belge eklemeyin. Yerel taslak kurma için model bağlantısı gerekmez.</li>
+<li><strong>Model ayarları.</strong> <strong>Yardım → Genel Ayarlar</strong> içinde bağlantıyı seçin: <strong>OpenRouter</strong> (varsayılan, kendi OpenRouter anahtarınızla; model olarak Qwen4 ya da DeepSeek V4.1 Flash), <strong>DeepSeek (kendi API'si)</strong> (platform.deepseek.com'dan alınan kendi DeepSeek anahtarınızla; bakiyeniz oradan düşer), <strong>Kendi sunucum</strong> (OpenAI uyumlu adres), <strong>Anthropic / uyumlu</strong> (kendi Anthropic anahtarınızla ya da Anthropic Messages uyumlu bir adresle) veya <strong>Kapalı</strong>. Anahtarı yazdıktan sonra <strong>Çizim ve AutoKTB testi</strong> bağlantıyı örnek veriyle dener. Hesabın nasıl açılacağı ve ücretlerin nasıl işlediği <a href="https://procad-ai.com/fiyat.html#asistan-kullanim">Fiyatlar</a> sayfasında adım adım yazılıdır. Sohbet, istenen belge içeriği ve araç sonuçları panelde gösterilen hizmete gider. DeepSeek'in kendi API'sinde veriler Çin'deki sunucularda işlenir ve saklanır: hakediş, fiyat ve kişisel bilgi içeren belge eklemeyin. Yerel taslak kurma için model bağlantısı gerekmez.</li>
 <li><strong>Nokta işaretle.</strong> Planda seçilen konumlar N1, N2 gibi adlarla görünür. Nesne yakalama ayarları ve komut satırından <code>Y,X</code> girişi geçerlidir. “N1–N2 arasına çizgi çiz” veya “N1, N2 ve N3'ten yeni eksen kur” diyebilirsiniz. Seçili çizgiyi “N3 tarafına 2 metre paralelle” komutuyla da kullanabilirsiniz.</li>
 <li><strong>Saha paketi.</strong> Varsayılan paket etkin eksenin kübaj cetvelini, aplikasyon noktalarını, enkesit ve boy profil paftalarını ve imalat metrajını içerir. Sohbetten tüm eksenleri veya belirli çıktıları isteyebilirsiniz. Pencerede hedef klasör, biçimler ve dosya adları görülür. <strong>Yaz</strong> ile üretilir. Bekleyen taslağı önce uygulayın. Kaynak geometrisinde kalıp tanımı eksikse eksik aralıklar cetvelde belirtilir. Brüt menfez gövde kazısı ayrı satırdır.</li>
 <li><strong>Proje kararları.</strong> Debi, beton sınıfı ve ölçüm kuralı gibi kararları belge ve kaynak konumuyla onaylayın. <strong>Kaydet</strong> ile kararlar ve referans verilen ekli belge proje dosyasına yazılır. Yeni belgelerle karşılaştırırken eski kaynağa bağlı kararlar inceleme için listelenir.</li>
 <li><strong>Teslim denetimi ve Revizyon farkı.</strong> Denetim, eksik kot ve kesitleri, güzergâh ve menfez uyarılarını, temsilî yapı çakışmalarını ve aynı aralıktaki kazı kalemlerini listeler. Konumlu bulguyu seçip <strong>Planda göster</strong> deyin. Aynı koordinat sistemindeki NCZ, DWG veya DXF sürümlerini karşılaştırın. Metin farkı için iki belgede de çıkarılabilir metin gerekir.</li>
 <li><strong>İş akışları.</strong> Bir iş talimatını isimle kaydedip diğer projelerde tekrar sohbete alabilirsiniz. <strong>Teslim denetle ve paket seç</strong> hazır akışı yerelde çalışır. Kritik bulgular listelendikten sonra paketi ayrıca açabilirsiniz.</li>
 </ul>
+<h3 id="alimdan-odemeye-asistana-adim-adim-is-yaptirma">Alımdan ödemeye: asistana adım adım iş yaptırma<a class="anchor" href="#alimdan-odemeye-asistana-adim-adim-is-yaptirma" aria-label="Bu başlığa bağlantı">#</a></h3>
+<p>Dosyayı <strong>Dosya ekle</strong> ile verin, isteği yazın, sonucu planda görüp <strong>Uygula</strong> deyin. Sıra şöyledir:</p>
+<ol>
+<li><strong>Üçgen model.</strong> Alımı (NCN, TXT, NCZ, DWG, DXF) ekleyip “bu halihazırdan üçgen model oluştur” yazın. Direk, bina köşesi, yol gibi noktalar modele girmez, kendi katmanında çizilir. Kod ayrı alanda, nokta adının önünde (<code>ed12</code>) ya da arkasında (<code>12ed</code>) olabilir. Tanınmayan kodlar ve komşularına uymayan kotlar size sorulur. Yolun da modele girmesini istiyorsanız yazın. Şev üstü ve şev altı Netcad’de çizgiyle çizilmişse kırık hat olarak o çizgiler kullanılır; çizilmemişse kodlardan (sb, sd) çıkarılır.</li>
+<li><strong>Güzergâh.</strong> KTB, LandXML, NCZ, DWG ya da DXF dosyasını ekleyip “güzergâhı projeye al” deyin; siyah arazi yerinde kalır. Some tablosu (Excel, CSV, PDF, resim) da olur: program tablodaki T, L, TO, TF ve açı değerlerini hesapla karşılaştırır, tutmayan satırı söyler ve güzergâhı kurmaz. Tabloda PB ve PS koordinatı yoksa sorar. Some tablosunda düşey yoktur: boy profil verilene kadar kırmızı kot geçicidir.</li>
+<li><strong>Siyah enkesit.</strong> Güzergâhı planda denetledikten sonra “10 metre aralıklarla siyah enkesit al” yazın.</li>
+<li><strong>Kazı tip kesiti.</strong> PLX, DWG ya da DXF dosyasından, PDF paftadan veya resimden kurulur. Görüntüden okunan ölçüler taslağa hemen girmez: asistan ölçüleri yazar, siz onaylayınca kesit kurulur. Kazı tabanını program toplar (temelin toplam genişliği + iki yanda çalışma payı).</li>
+<li><strong>Duvar ve taş dolgu.</strong> Ölçülerini yazın ya da paftayı gösterin. Kazı tip kesitinin üstüne çizilir, kazı miktarını değiştirmez, metrajı ayrı çıkar. Kazı tabanına serilen taş dolgu, blokaj ve grobeton için genişlik ve kalınlık yeter: “tabana 7 m genişlikte 0,40 m taş dolgu ekle”. Genişlik yazmazsanız tabaka iki yanda kazı şevine kadar serilir. Duvar için “iç genişlik 4 m, yükseklik 2 m, üst 0,40, alt 1,00, temel kalınlığı 0,50” gibi yazın. Duvar arkası dolgu bazı kesitlerde siyahın üstünde kalıyorsa asistan iki metrajı da söyler, hangisinin sayılacağını siz seçersiniz.</li>
+<li><strong>Kazı alımı ve ödeme.</strong> Kazı sonrası alımı ekleyip “kazıyı hesapla” deyin; birkaç günlük nokta dosyası birlikte verilebilir. “Nerede fazla, nerede eksik kazılmış” sorusuna km km tabloyla yanıt gelir. Ödeme esasını (proje çizgisinin içi ya da kazılanın tamamı) siz seçersiniz. Taslak kartında yapılan, ödenecek, fazla ve eksik kazı ayrı satırlarda görünür. En uzun üçgen kenarı ayarı alımın kenarındaki üçgenleri, dolayısıyla yapılan kazıyı değiştirir; iki hesabı karşılaştırırken ayarın aynı olduğuna bakın.</li>
+</ol>
+<p><strong>PDF paftalar.</strong> AutoCAD tablo ve ölçü yazılarını PDF’e çoğu zaman çizgi olarak koyar; asistan bunları sayfanın görüntüsünden okur ve gereken bölgeyi büyütür. En doğru sonuç için yalnız some tablosunu ya da yalnız tip kesiti ayrı PDF veya resim olarak verin.</p>
 <h3 id="asistanla-bir-isi-yurutme">Asistanla bir işi yürütme<a class="anchor" href="#asistanla-bir-isi-yurutme" aria-label="Bu başlığa bağlantı">#</a></h3>
 <ol>
 <li><strong>Görevler</strong> ile adım listesini kaydedin veya sohbette iş için önce bir plan isteyin. Adımları sırayla çalıştırın, taslağı inceleyip uygulayın ve adımı tamamlandı olarak işaretleyin. Görev, sonuçlar ve işlem geçmişi proje dosyasında kalır. Asistan’dan yazılan saha dosyaları proje düzenlenince veya geri alınınca yenileme için işaretlenir.</li>
@@ -485,15 +497,11 @@
 <ol>
 <li><strong>Yardım → Lisans…</strong> penceresini açın (deneme bittiyse açılışta kendisi gelir).</li>
 <li>Satın alırken verilen <strong>ürün anahtarını</strong> yazın: <code>PRCD-XXXXX-XXXXX-XXXXX-XXXXX</code>. Yanlış yazılırsa pencere hemen söyler (O yerine 0, I/L yerine 1 yazmak sorun değildir).</li>
-<li>Altta oluşan <strong>İstek kodunu</strong> <strong>Kopyala</strong> ile alın ve e-posta ya da WhatsApp ile gönderin. Kodda ürün anahtarı, bilgisayar adı ve donanım özetleri vardır; başka kişisel bilgi yoktur.</li>
+<li>Altta oluşan <strong>İstek kodunu</strong> <strong>Kopyala</strong> ile alın ve <code>destek@procad-ai.com</code> adresine e-posta ile gönderin. Kodda ürün anahtarı, bilgisayar adı ve donanım özetleri vardır; başka kişisel bilgi yoktur.</li>
 <li>Gelen <strong>Etkinleştirme kodunu</strong> (<code>-----BEGIN PROCAD LISANS-----</code> ile başlayan bloğun tamamı) kutuya yapıştırın ya da gelen <code>.lic</code> dosyasını <strong>Dosyadan yükle (.lic)…</strong> ile seçin, <strong>Etkinleştir</strong>'e basın.</li>
 </ol>
-<p><strong>Lisans türleri.</strong> İki tür lisans vardır; ikisi de aynı yolla (istek kodu → etkinleştirme kodu) etkinleştirilir ve lisans penceresinde türü, müşteri adı ve (yıllıkta) bitiş tarihi görünür:</p>
-<ul>
-<li><strong>Süresiz:</strong> bir kez etkinleştirilir, süresi dolmaz.</li>
-<li><strong>Yıllık:</strong> etkinleştirme kodunda bir bitiş tarihi vardır (genellikle bir yıl sonrası). Bitişe <strong>30 gün ya da daha az</strong> kalınca başlık çubuğunda &quot;Lisans: 12 gün kaldı&quot; yazar ve program açılırken (günde en çok bir kez) bir hatırlatma çıkar. Süre dolunca program, deneme bitmiş gibi <strong>açılmaz</strong>: açılışta yalnızca lisans penceresi gelir, pencerede bitiş tarihi ve yenileme yolu yazar. Bilgisayarın saatini geri almak süreyi uzatmaz (program en son açıldığı zamanı korumalı olarak saklar).</li>
-</ul>
-<p><strong>Yenileme ve süresize geçiş:</strong> lisans penceresinde aynı ürün anahtarıyla oluşan istek kodunu gönderin; yeni bitiş tarihli (ya da süresiz) yeni bir etkinleştirme kodu gelir. Kodu 3. adımdaki kutuya yapıştırıp <strong>Etkinleştir</strong>'e basın: yeni kod eskisinin yerine geçer. Süre dolduktan sonra da aynı şekilde yenilenir. Bitiş tarihi geçmiş bir kod kabul edilmez.</p>
+<p><strong>Lisansın süresi.</strong> Satılan lisans süresizdir: bir kez etkinleştirilir, süresi dolmaz; 1.x sürümlerinin güncellemeleri dahildir. Lisans penceresinde türü ve müşteri adı görünür.</p>
+<p>Size özel olarak bitiş tarihli bir lisans verildiyse bitişe <strong>30 gün ya da daha az</strong> kalınca başlık çubuğunda &quot;Lisans: 12 gün kaldı&quot; yazar ve açılışta (günde en çok bir kez) hatırlatma çıkar. Süre dolunca açılışta yalnızca lisans penceresi gelir. Yenilemek için aynı ürün anahtarıyla istek kodunu gönderin, gelen yeni kodu yapıştırıp <strong>Etkinleştir</strong>'e basın.</p>
 <p>Lisans <code>%ProgramData%\ProCAD\license.lic</code> dosyasına (yazılamazsa <code>%LOCALAPPDATA%\ProCAD\license.lic</code>) kaydedilir. Bir ürün anahtarı <strong>en çok 2 bilgisayarda</strong> (örneğin masaüstü + dizüstü) etkinleştirilebilir; her bilgisayar kendi istek kodunu gönderir.</p>
 <p><strong>Bilgisayar değişince:</strong> lisans bilgisayarın üç parçasına bağlıdır (Windows kimliği, anakart, sistem diski); ikisi aynı kaldıkça lisans çalışır. Yalnızca diski değiştirmek ya da anakartı değiştirmek lisansı bozmaz. Yeni bilgisayar, Windows'un yeniden kurulması ya da anakart + disk birlikte değişirse program yeniden denemeye/kilitli duruma düşer: <strong>Yardım → Lisans…</strong> penceresinden yeni istek kodunu gönderin ve eski bilgisayarın artık kullanılmayacağını yazın; eski bilgisayarın hakkı iptal edilip yeni etkinleştirme kodu verilir.</p>
 
@@ -514,6 +522,7 @@
         <ul>
           <li><a href="../index.html#ozellikler">Özellikler</a></li>
           <li><a href="../index.html#bicimler">Dosya biçimleri</a></li>
+          <li><a href="../fiyat.html">Fiyatlar</a></li>
           <li><a href="../indir.html">İndir</a></li>
           <li><a href="../indir.html#surum-notlari">Sürüm notları</a></li>
         </ul>

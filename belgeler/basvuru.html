@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="stylesheet" href="../assets/css/site.css">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.43" defer></script>
+<script src="../assets/js/config.js?v=0.99.44" defer></script>
 <script src="../assets/js/site.js" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
@@ -36,7 +36,7 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.43</span>
+      <span class="ver" data-surum>0.99.44</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -45,6 +45,7 @@
       <a href="../index.html#ozellikler">Özellikler</a>
       <a href="../kullanim.html">Kullanım</a>
       <a href="../belgeler/index.html" aria-current="page">Belgeler</a>
+      <a href="../fiyat.html">Fiyatlar</a>
       <a href="../lisans.html">Lisans</a>
       <a href="../soru-cevap.html">Soru-Cevap</a>
       <a href="../iletisim.html">İletişim</a>
@@ -697,9 +698,9 @@
 <li>Uydu / ortofoto altlığı, nokta bulutu ve fark haritasının boyası çizim kopyasına girmez; program bunu kaydedince söyler.</li>
 <li>Netcad, alan taraması açıkken üçgenleri de boyar. Dosyada üçgen model varsa taramalar <strong>kapalı</strong> açılır: Netcad'de <strong>Görünüm → Alan Taramaları</strong> ile açın.</li>
 <li>NCZ'de blok ve ölçü, çizgi ve yazı olarak ayrılır; çizgi kalınlığı yazılmaz; katman adı en çok 20 harftir.</li>
-<li>Netcad'de nokta adı en çok <strong>10 harftir</strong>. Daha uzun adlar kısalır ama birbirine karışmaz: <code>0+120.00-SOL1</code> → <code>0+120-SOL1</code>, <code>1+022.66-SOL1</code> → <code>102266SOL1</code> (km santimetreyle), <code>0+120.50-SAGREF</code> → <code>0120.5SAGR</code>. Hiç sığmayan ad baş harfleri ve <code>~</code> ile başlayan bir takıyla biter (<code>POLI~JJY4J</code>; km'li adda <code>-</code> sol, <code>+</code> sağ: <code>0120-~…</code>). Kısa ad yalnız noktanın kendi adından gelir: nokta ekleyip çıkarınca ya da dosyayı yeniden kaydedince değişmez. Program kaç adın kısaldığını kaydedince söyler. Araziye giden NCN ve CSV'de adlar tamdır.</li>
+<li>Netcad'de nokta adı en çok <strong>10 harftir</strong>. Daha uzun adlar kısalır ama birbirine karışmaz: <code>0+120.00-SOL1</code> → <code>0+120-SOL1</code>, <code>1+022.66-SOL1</code> → <code>102266SOL1</code> (km santimetreyle), <code>0+120.50-SAGREF</code> → <code>0120.5SAGR</code>. Hiç sığmayan ad baş harfleri ve <code>~</code> ile başlayan bir takıyla biter (<code>POLI~JJY4J</code>; km'li adda <code>-</code> sol, <code>+</code> sağ: <code>0120-~…</code>). Kısa ad yalnız noktanın kendi adından gelir: nokta ekleyip çıkarınca ya da dosyayı yeniden kaydedince değişmez. Tek istisna: o kısa ad çizimde başka bir noktanın kendi adıysa uzun ad başka türlü kısalır, program bunu kaydederken söyler. Program kaç adın kısaldığını kaydedince söyler. Araziye giden NCN ve CSV'de adlar tamdır.</li>
 <li>Nokta bulutu projeye de kaydedilmez; gerekirse LAS / LAZ dosyasını yeniden açın.</li>
-<li>Yerel koordinatlı çizimde 0,0'daki nokta, kotu ya da kodu varsa NCZ'den geri okunur. Kotsuz ve kodsuz olanı Netcad'in boş kaydı sayılır; program kaydederken uyarır.</li>
+<li>Yerel koordinatlı çizimde 0,0'daki nokta; kotu, kodu ya da <code>PB</code> gibi bir adı varsa NCZ'den geri okunur. Kotsuz, kodsuz ve adı boş ya da yalnız rakam olanı Netcad'in boş kaydı sayılır; program kaydederken uyarır.</li>
 <li>NCZ, ekranınızdaki zemin rengiyle açılır (beyaz çalışıyorsanız beyaz). Zemini <strong>Görünüm → Çizim Yöntemi → Arka Plan Rengini Seç</strong> ile kaydetmeden önce değiştirebilirsiniz. DWG ve DXF zemin rengi taşımaz. Netcad ayrıca çizimi, kaydederken ProCAD planında gördüğünüz yerden açar; tamamı için Netcad'de <strong>Limit Bul</strong>.</li>
 <li>Zemine göre okunmayacak renkler NCZ'de uyarlanır: siyah zeminde siyaha yakın renkler biraz açılır; beyaz zeminde güzergâh, nokta ve eğri gibi ProCAD'in kendi soluk renkleri koyulaşır. Sizin katman renkleriniz beyaz zeminde değişmez.</li>
 </ul>
@@ -2299,6 +2300,12 @@
 <h2 id="yapay-zeka-asistani-asistan-sekmesi-ya-da-ctrl-bosluk">Yapay zekâ asistanı (Asistan sekmesi ya da Ctrl+Boşluk)<a class="anchor" href="#yapay-zeka-asistani-asistan-sekmesi-ya-da-ctrl-bosluk" aria-label="Bu başlığa bağlantı">#</a></h2>
 <p>Projeyle ilgili işi yazarak yaptırın. Aşağıdaki komutları deneyebilirsiniz.</p>
 <ul>
+<li><p>&quot;Bu halihazırdan üçgen model oluştur&quot; (alım dosyası ekliyken)</p>
+</li>
+<li><p>&quot;Güzergâhı projeye al&quot;, &quot;10 metre aralıklarla siyah enkesit al&quot;</p>
+</li>
+<li><p>&quot;Kazı alımını hesapla, projeden nerede fazla kazılmış?&quot;</p>
+</li>
 <li><p>&quot;Seçtiğim çizgileri 2 metre doğuya taşı ve MENFEZ katmanına al&quot;</p>
 </li>
 <li><p>&quot;Bu teknik şartnameye göre kanal tabanı için istenen genişliği kaynak sayfasıyla ver&quot;</p>
@@ -2311,9 +2318,13 @@
 </li>
 <li><p>&quot;uyarılı kesitleri açıkla&quot;</p>
 </li>
+<li><p>&quot;son söylediğimi geri al&quot; ya da &quot;hepsinden vazgeçtim, baştaki gibi olsun&quot; (taslak tek adımda geri alınır)</p>
+</li>
 <li><p>&quot;talvegden güzergâh öner&quot;</p>
 </li>
 <li><p><strong>Çizim taslağı.</strong> Pembe çizgiler yeni konumu, turuncu çizgiler önceki konumu veya silinecek nesneleri gösterir. <strong>Taslağa git</strong> ile değişikliklere yakınlaşın. <strong>Uygula</strong> değişiklikleri projeye geçirir ve Ctrl+Z ile geri alınabilir. <strong>Vazgeç</strong> taslağı bırakır.</p>
+</li>
+<li><p><strong>Alımdan ödemeye.</strong> Üçgen model, güzergâh, siyah enkesit, kazı tip kesiti, duvar ve taş dolgu, kazı alımı ve ödeme adımları için Rehber’de <strong>Alımdan ödemeye: asistana adım adım iş yaptırma</strong> bölümüne bakın. Paftadan ya da resimden okunan ölçüler siz onaylamadan projeye girmez.</p>
 </li>
 <li><p><strong>Yeni proje.</strong> <strong>Dosya ekle</strong> ile CAD ve ölçü dosyalarını belgelerle birlikte seçin. <strong>Proje taslağı kur</strong> yerel tanımayı başlatır. <strong>Uygula</strong> ayrı bir proje penceresi açar. Ekli belgeler, projenin ilk kaydında saklanır.</p>
 </li>
@@ -2932,6 +2943,7 @@
         <ul>
           <li><a href="../index.html#ozellikler">Özellikler</a></li>
           <li><a href="../index.html#bicimler">Dosya biçimleri</a></li>
+          <li><a href="../fiyat.html">Fiyatlar</a></li>
           <li><a href="../indir.html">İndir</a></li>
           <li><a href="../indir.html#surum-notlari">Sürüm notları</a></li>
         </ul>

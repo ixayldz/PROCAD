@@ -1,17 +1,21 @@
 {
-  "surum": "0.99.43",
-  "tarih": "2026-12-26",
-  "ad": "ProCAD-0.99.43-kurulum.exe",
-  "boyut": 104510003,
-  "sha256": "3BD8FCE28BEDC62F299C6A3C859988F3B9A892D360B3D25901CBA8E425807D81",
-  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.43/ProCAD-0.99.43-kurulum.exe",
+  "surum": "0.99.44",
+  "tarih": "2026-12-29",
+  "ad": "ProCAD-0.99.44-kurulum.exe",
+  "boyut": 104925689,
+  "sha256": "775BAA70D14945B0F93222D551B4AF2ED19CC4BBCAA943A420B606A73C960CF3",
+  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.44/ProCAD-0.99.44-kurulum.exe",
   "notlar": [
-    "NCZ'de kısalan nokta adı artık yalnız noktanın kendi adından gelir: nokta ekleyince, silince ya da sıra değişince başka noktaya geçmez. Sağ ve sol, km küsuratlı olsa da addan okunur (0+120.50-SAGREF → 0120.5SAGR).",
-    "0.99.42 ile verilmiş bir NCZ'yi yeniden kaydederseniz bazı kısa adlar değişebilir; eski teslimle ada göre karşılaştırırken buna dikkat edin. Araziye giden NCN ve CSV'de adlar tamdır, değişmedi.",
-    "Yerel koordinatlı çizimde 0,0'daki nokta, kotu ya da kodu varsa NCZ'den geri okunur. Netcad'in boş kayıtları yine alınmaz.",
-    "NCZ kaydederken gelen uyarılar blokların içini ve dış referansları da sayar. Arazi modelini NCZ verirken de kısalan adlar söylenir.",
-    "Afin dönüşümde blok ve dış referans içindeki daireler kayıyorsa program ne kadar kaydığını söyler.",
-    "Kübaj değişmedi."
+    "Asistan alımdan ödemeye bütün işi sırayla yapıyor: üçgen model, güzergâh, siyah enkesit, kazı tip kesiti, duvar ve taş dolgu, kazı alımı, ödenecek kazı. Adımlar Rehber'de \"Alımdan ödemeye\" bölümünde.",
+    "Üçgen model kurarken nokta kodu ayrı alanda, nokta adının önünde ya da arkasında olabilir. Direk, bina köşesi ve yol noktaları modele girmez, ayrı çizilir; tanınmayan kod size sorulur.",
+    "Some tablosu Excel, PDF ya da resimden okunur. T, L, TO, TF ve açı hesapla karşılaştırılır; tutmayan satır söylenir ve güzergâh kurulmaz.",
+    "Paftadan ya da resimden okunan ölçü siz onaylamadan projeye girmez. Kazı sonrası için km km fazla ve eksik kazı tablosu gelir.",
+    "Asistanın sohbet penceresi yenilendi. Uygula ve Vazgeç küçük ekranda da görünür, \"son söylediğimi geri al\" yazılabilir.",
+    "Aplikasyon dosyası yazılırken aynı adlı iki nokta ya da dosyaya yazılamayan harf varsa program durur ve hangi nokta olduğunu söyler; eski dosyanıza dokunmaz.",
+    "NCZ'de km 100'den büyük noktaların kısa adı küçük km'lerle karışmaz. Yerel koordinatlı çizimde 0,0'daki \"PB\" gibi adı olan nokta geri okunur.",
+    "Bütün noktaları modelden elle çıkarılmış bir hat, çizim düzenlenince kırık hat olarak geri gelmez.",
+    "Lisans penceresinde satış ve destek adresi yazıyor. Sitede fiyatları, satın almayı ve asistanın nasıl kullanılacağını anlatan yeni Fiyatlar sayfası var.",
+    "Eski projelerinizin kübajı değişmedi."
   ],
-  "imza": "ncu190gCbb3yhMDMt1oCC7ueSjRuHKF/XjGhz8o5PiT5hgJu0QZLTc6P3Q+OLe3LBGoJsROOACqp/wY85Gxzfw=="
+  "imza": "m5C26ivIP9KbmeKbeTEr6851u4PR8qJC7toETWu73z2gcgcAZRETmllaRO9U7yeDSeQR7tVwCQW0KM2RUQSaYA=="
 }

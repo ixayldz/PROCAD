@@ -2,7 +2,7 @@
 
 ProCAD, harita ve yapım işleri için geliştirilmiş bir Windows masaüstü uygulamasıdır. Arazi modelini, güzergâhı, boy profili, enkesitleri ve kübajı aynı projede bir arada tutar. Güzergâh değiştiğinde ona bağlı kesitler ve hacimler güncellenir.
 
-[ProCAD indir](https://procad-ai.com/indir.html) · [Türkçe sesli eğitim](https://procad-ai.com/kullanim.html) · [Web sitesi](https://procad-ai.com/) · [Kullanım rehberi](https://procad-ai.com/belgeler/) · [Sürüm notları](https://procad-ai.com/indir.html#surum-notlari) · [Soru-Cevap](https://procad-ai.com/soru-cevap.html)
+[ProCAD indir](https://procad-ai.com/indir.html) · [Türkçe sesli eğitim](https://procad-ai.com/kullanim.html) · [Web sitesi](https://procad-ai.com/) · [Fiyatlar](https://procad-ai.com/fiyat.html) · [Kullanım rehberi](https://procad-ai.com/belgeler/) · [Sürüm notları](https://procad-ai.com/indir.html#surum-notlari) · [Soru-Cevap](https://procad-ai.com/soru-cevap.html)
 
 ![ProCAD’de güzergâh planı ve enkesit görünümü](assets/img/ekran/plan-enkesit.webp)
 
@@ -23,6 +23,6 @@ Windows 10 (1809 veya sonrası) ya da Windows 11’in 64 bit sürümü gerekir. 
 
 ## Lisans ve destek
 
-ProCAD, yıllık ve süresiz lisans seçenekleri sunar. Etkinleştirme adımları [Lisans sayfasında](https://procad-ai.com/lisans.html) yer alıyor.
+Program lisansı süresizdir: bir kez 5.000 TL + KDV ödenir, en çok iki bilgisayarda etkinleştirilir. Yapay zekâ asistanı isteğe bağlıdır ve lisansa dahil değildir; Plus ve Pro üyelikleri yakında açılacak. Satın alma adımları ve modeller [Fiyatlar sayfasında](https://procad-ai.com/fiyat.html), etkinleştirme [Lisans sayfasında](https://procad-ai.com/lisans.html) yazılıdır.
 
-Lisans, kurulum ve teknik destek için **PROCAD CAD çözümleri** ile e-posta yoluyla iletişime geçebilirsiniz. [ixayldz@gmail.com](mailto:ixayldz@gmail.com) · [İletişim](https://procad-ai.com/iletisim.html)
+Lisans, kurulum ve teknik destek için **PROCAD CAD çözümleri** ile e-posta yoluyla iletişime geçebilirsiniz. [destek@procad-ai.com](mailto:destek@procad-ai.com) · [İletişim](https://procad-ai.com/iletisim.html)
