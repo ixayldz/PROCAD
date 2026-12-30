@@ -22,10 +22,10 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/icon-32.png">
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
-<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="stylesheet" href="../assets/css/site.css?v=0.99.45">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.44" defer></script>
-<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/config.js?v=0.99.45" defer></script>
+<script src="../assets/js/site.js?v=0.99.45" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
 <body>
@@ -36,7 +36,6 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.44</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -46,7 +45,6 @@
       <a href="../kullanim.html">Kullanım</a>
       <a href="../belgeler/index.html" aria-current="page">Belgeler</a>
       <a href="../fiyat.html">Fiyatlar</a>
-      <a href="../lisans.html">Lisans</a>
       <a href="../soru-cevap.html">Soru-Cevap</a>
       <a href="../iletisim.html">İletişim</a>
       <a class="btn btn-primary btn-sm" href="../indir.html">İndir</a>
@@ -287,7 +285,7 @@
 <p>Üç yoldan biri (başka bir ProCAD projesinde hazırsa oradan da alınır, aşağıda):</p>
 <p><strong>a) Dosyadan:</strong> <strong>Güzergâh / Kesit → Enkesit → Tip kesit oku (PLX / DWG)…</strong> (Netcad PLX ya da proje paftasındaki tip kesit çizimi; paftada hidrolik tablodan kanal ölçüleri, çizimden kazı çizgisi ve taramalardan beton / taş öğeleri okunur). PLX'in <strong>Şevler</strong> ve <strong>Duvarlar</strong> sekmesinde tanım varsa okunmaz ve uyarı çıkar: o şevi ya da duvarı tip kesitte kendiniz girin.</p>
 <p><strong>Başka projeden (<code>TIPKESITAL</code>):</strong> <strong>Güzergâh / Kesit → Enkesit → Başka projeden tip kesit…</strong> ya da editördeki <strong>Başka projeden al…</strong> düğmesi. ProCAD projesini (<code>.procad</code>) seçin; içindeki bütün eksenlerin tip kesitleri önizlemesiyle listelenir. İşaretledikleriniz editöre eklenir, <strong>+ Aralık…</strong> ile km verip <strong>Uygula</strong>'ya basın. Şev tablosu, malzeme grupları, kanal ölçüleri ve üstüne çizilmiş duvar / taş dolgu da gelir. Dolgu bölgeleri ve ödeme kuralı gelmez; bu işte ayrıca seçilir. Netcad <code>.PLX</code> dosyasından da aynı yolla seçerek alınır. Aynı adlı tip kesit varsa gelen &quot;Ad (2)&quot; olur, sizinki değişmez.</p>
-<p><strong>b) Elle tanımlamak için Netpro → Tip kesit editörü</strong> komutunu açın.</p>
+<p><strong>b) Elle tanımlamak için ProKesit → Tip kesit editörü</strong> komutunu açın.</p>
 <ol>
 <li><strong>Yeni</strong> veya <strong>Kopyala</strong> ile bir tanım oluşturun. Adını ve gerekiyorsa eksen kodunu girin.</li>
 <li><strong>Başlangıç yatay (m)</strong> eksenden dışa başlangıç mesafesidir; eksenden başlayan bir tabanda sıfır bırakın. <strong>Başlangıç düşey (m)</strong> tip kesitin kırmızı kotun ne kadar üstünden ya da altından başlayacağıdır: kazı KTB'deki kırmızı kotun 50 cm altından başlasın diye <code>-0.50</code> yazın. <strong>Simetrik</strong> açıkken sağ taraf da aynı değeri alır; kapalıysa sağın kutusuna da yazın. Enkesitte bu kot kırmızı kottan ayrı, <strong>Proje kazı kotu</strong> diye yazılır (adını değiştirmek için aşağıda <strong>Kot adları</strong>).</li>
@@ -1655,27 +1653,34 @@ Soldaki ekler isteğe bağlıdır; boş bırakılırsa sonuç değişmez. Ayarla
 <hr />
 <h2 id="senaryo-k-3b-koridor-gorunumu">Senaryo K: 3B koridor görünümü<a class="anchor" href="#senaryo-k-3b-koridor-gorunumu" aria-label="Bu başlığa bağlantı">#</a></h2>
 <h3 id="k1-3b-gorunum">K1. 3B görünüm<a class="anchor" href="#k1-3b-gorunum" aria-label="Bu başlığa bağlantı">#</a></h3>
-<p><strong>Araçlar → 3D → 3B görünüm</strong> (komut <code>3B</code>): arazi (kota göre renkli, uydu altlığı ya da altlık görüntüsü giydirilmiş; K3) ve etkin eksenin kanalı üç boyutlu görünür.</p>
+<p><strong>Araçlar → 3D → 3B görünüm</strong> (komut <code>3B</code>): arazi (kota göre renkli, uydu altlığı ya da altlık görüntüsü giydirilmiş; K3) ve etkin eksenin kanalı, güneş ışığı ve gölgeleriyle üç boyutlu görünür. Arazi kazı şevinin arazide bittiği çizgiden tam kesilir; şev, palye ve kanal yerine oturur.</p>
 <ul>
-<li><strong>Fare:</strong> sol tuşla sürükle döndürür, sağ ya da orta tuşla sürükle kaydırır, tekerlek yakınlaştırır.</li>
-<li><strong>Düşey abartı</strong> (1–10), <strong>Arazi</strong> ve <strong>Kanal</strong> kutuları, <strong>Sığdır</strong>, <strong>Üstten</strong>, <strong>Görüntüyü kaydet (PNG)…</strong>.</li>
-<li>Arazi 400 000 üçgenden fazlaysa yalnız eksenin iki yanında 400 m'lik şerit çizilir.</li>
+<li><strong>Fare:</strong> sol tuşla sürükle döndürür, sağ ya da orta tuşla sürükle kaydırır, tekerlek imlecin gösterdiği yere yaklaşır.</li>
+<li><strong>Bir yere tıklayın:</strong> o yerin km'si, eksene uzaklığı (sağ / sol) ve kotu yazar. İmlecin altındaki yer sağ altta sürekli görünür.</li>
+<li><strong>Üst satır</strong> kamera ve araçlardır: Baştan bak, Sondan bak, Kuş bakışı, Yandan, Üstten, Sığdır, Km'ye git, Göz, Uçuş, <strong>Ölç</strong>, <strong>Kesit al</strong>, Dört görünüm, Proje ağacı, <strong>Ayarlar</strong> (sağ paneli gizler).</li>
+<li><strong>Sağ panel</strong> ne gösterileceğini, zemini, çevreyi, km aralığını ve kaydetmeyi toplar.</li>
+<li><strong>Eşyükselti:</strong> arazi üstünde kot çizgileri. &quot;Otomatik&quot; yaklaştıkça sıklaşır; her beşinci çizgi kalındır. <strong>Işık</strong> sabah, öğle ya da ikindi güneşidir. <strong>Düşey abartı</strong> (1–10) kotları büyütür, ölçüleri değiştirmez.</li>
+<li>Çok büyük arazide (3 milyon üçgenden fazla) yalnız eksenin çevresi çizilir.</li>
 <li>Kanal için güzergâh ve tip kesit gerekir; yoksa alt çubukta &quot;kanal yok&quot; yazar. Arazisi hazır siyah kesit (KSE) olan projede yalnız kanal gösterilir.</li>
-<li>Sunum içindir, ölçü alınmaz. Pencere açıldığı andaki projenin görüntüsüdür; sonradan değişiklik yapınca kendiliğinden yenilenmez: pencereyi kapatıp yeniden açın.</li>
+<li>Projede yaptığınız değişiklik açık pencereye kendiliğinden yansır.</li>
+<li>Alt çubukta &quot;yalın çizim&quot; yazıyorsa bilgisayarda gölgeli çizim açılamamıştır (Microsoft Edge WebView2 yok ya da ekran kartı eski): pencere gölgesiz ve eşyükseltisiz çalışır.</li>
 </ul>
+<p><strong>Ölç:</strong> düğmeye basıp yüzeyde noktalara tıklayın. Her ayakta yatay ve eğik uzunluk, kot farkı ve eğim; çok noktada toplam boy yazar. Sağ tık bitirir, <strong>Esc</strong> siler.</p>
+<p><strong>Kesit al:</strong> düğmeye basıp iki noktaya tıklayın. Aradaki siyah arazi, proje ve kazı sonrası ölçüsü (varsa) üst üste çizilir; tablodan Excel'e ve DXF'e yazılır.</p>
+<p>Ölçü ve kesit ekrandaki modelden alınır, bakmak içindir. Kübaj ve hakediş kendi hesabından gelir.</p>
 <h3 id="k2-koridor-modeli-kati-model">K2. Koridor modeli (katı model)<a class="anchor" href="#k2-koridor-modeli-kati-model" aria-label="Bu başlığa bağlantı">#</a></h3>
 <p><strong>Araçlar → 3D → Koridor modeli</strong> (komut <code>KORIDOR3B</code>, <code>K3B</code>): ardışık kesitler arasında <strong>kapalı katılar</strong> kurulur.</p>
 <ol>
-<li>Pencerenin üstündeki kutular: <strong>Koridor modeli</strong> (kip açık / kapalı), <strong>Yapı öğeleri</strong> (tip kesitin beton, taş tahkimat, kaplama öğeleri; beton gri, taş kahve, diğer kum rengi), <strong>Kazı hacmi</strong> (siyah ile proje çizgisi arası, saydam turuncu; varsayılan kapalı), <strong>Su yüzü</strong> (taşkın hesabındaki su kotu; kanal tanımı ve debi gerekir), <strong>Sanat yapıları</strong> (düşü, menfez, brit, geçiş için yalın kutular).</li>
+<li>Sağ paneldeki <strong>Göster</strong> kutuları: <strong>Koridor modeli</strong> (kip açık / kapalı), <strong>Yapı öğeleri</strong> (tip kesitin beton, taş tahkimat, kaplama öğeleri; beton ve taş gri, diğer kum rengi), <strong>Kazı hacmi</strong> (siyah ile proje çizgisi arası, saydam turuncu; varsayılan kapalı), <strong>Su yüzü</strong> (taşkın hesabındaki su kotu; kanal tanımı ve debi gerekir), <strong>Sanat yapıları</strong> (düşü, menfez, brit, geçiş için yalın kutular).</li>
 <li>Sol üstteki <strong>Malzemeler</strong> tablosu her malzemeyi rengiyle ve kapalı katılarda hacmiyle (m³) gösterir.</li>
 <li><strong>OBJ olarak kaydet…</strong> (+ <code>.mtl</code>; Blender, CloudCompare, SketchUp açar; koordinatlar yerel başlangıca kaydırılır) ve <strong>DXF 3B…</strong> (her üçgen bir <code>3DFACE</code>, malzeme başına <code>KORIDOR_…</code> katmanı; AutoCAD 2000 ya da 2010). Dışa aktarma gerçek kotlarla yapılır, düşey abartıdan etkilenmez.</li>
 <li>LAS nokta bulutu yüklüyse aynı pencerede &quot;Nokta bulutu&quot; kutusu da çıkar (Senaryo H).</li>
 </ol>
 <p>Kutu menfezin açık gözleri, radyeleri ve 30° açılan kanat duvarları yapı ölçülerine göre çizilir. Kanatlarda girilen ortalama yükseklik kullanılır. Keskin kurplarda kanal kesimi az kayabilir. Model sunum ve aktarım içindir. Miktarlar kübaj ve yapı metrajından alınır.</p>
 <h3 id="k3-uydu-goruntusu-ustunde-proje-yuzeyiyle-u-kanal-duvar-bent">K3. Uydu görüntüsü üstünde, proje yüzeyiyle (U kanal, duvar, bent)<a class="anchor" href="#k3-uydu-goruntusu-ustunde-proje-yuzeyiyle-u-kanal-duvar-bent" aria-label="Bu başlığa bağlantı">#</a></h3>
-<p>Amaç: tip kesitteki U kanalı, duvarı ya da bendi koordinatlı yerinde, uydu görüntüsünün üstünde, kanalın başından ya da sonundan bakarak görmek. Pencerenin ikinci satırı <strong>Zemin</strong>, <strong>Renk</strong>, <strong>Çevre zemini</strong> ve <strong>Km</strong>; üçüncü satırı <strong>Kamera</strong> düğmeleridir.</p>
+<p>Amaç: tip kesitteki U kanalı, duvarı ya da bendi koordinatlı yerinde, uydu görüntüsünün üstünde, kanalın başından ya da sonundan bakarak görmek. Zemin, çevre ve km aralığı sağ panelde, kamera düğmeleri üst satırdadır.</p>
 <ol>
-<li><strong>Zemin:</strong>
+<li><strong>Yüzey:</strong>
 <ul>
 <li><strong>Proje yüzeyi</strong> (varsayılan): arazi proje çizgisi içinde oyulur. Kazı alınır, dolgu (bent, set) eklenir; kesitler arası doğrusal ara değerle. U kanal, duvar ve bent arazinin altında kalmaz, yerine oturur. Kazı şevleri toprak renginde görünür.</li>
 <li><strong>Mevcut arazi</strong>: ölçülen arazi olduğu gibi (kazıdaki kanal altında kalır, yalnız duvar üstleri görünür).</li>
@@ -1686,12 +1691,12 @@ Soldaki ekler isteğe bağlıdır; boş bırakılırsa sonuç değişmez. Ayarla
 <ul>
 <li><strong>Kot renkleri</strong>: eskisi gibi.</li>
 <li><strong>Uydu altlığı</strong>: Planda açık uydu altlığı, yoksa Altlık ayarlarındaki sağlayıcı (Sentinel-2, Google, Esri, OSM, özel sunucu). <strong>Projeksiyon tanımlı olmalı</strong> (Altlık → Projeksiyon tanımla). Karolar araziye köşe başına tam hesapla (TM → enlem / boylam → Mercator pikseli) giydirilir, eğme yoktur. Önbellek kuralları plandakiyle aynıdır: Sentinel-2, OSM ve özel sunucu ağsızken önbellekten gelir, Google ve Esri gelmez. İndirme ilerlemesi alt çubukta görünür; gelmeyen karo gri kalır. Sağlayıcının adı ve telif yazısı sağ altta her zaman görünür, kaydedilen görüntüde de bulunur.</li>
-<li><strong>Doku: düşük / orta / yüksek</strong> görüntü için ayrılan piksel miktarını belirler. Aynı ayarda daha kısa bir km aralığına inerek ayrıntıyı artırabilirsiniz. Durum satırı seçilen düzeyi ve m/piksel değerini gösterir.</li>
+<li><strong>Doku</strong> (Düşük, Orta, Yüksek) görüntü için ayrılan piksel miktarını belirler. Aynı ayarda daha kısa bir km aralığına inerek ayrıntıyı artırabilirsiniz. Durum satırı seçilen düzeyi ve m/piksel değerini gösterir.</li>
 <li><strong>Görünüm → Altlık → Uydu Üstünde 3B</strong> uydu görüntüsünü, proje yüzeyini ve tip kesitteki yapı öğelerini birlikte açar. Sentinel-2 ile kullanmak için önce <strong>Ücretsiz uyduyu aç</strong> düğmesine basın. <strong>Baştan bak</strong> ve <strong>Sondan bak</strong> düğmeleri seçili km aralığının iki ucundan eksene bakar.</li>
-<li><strong>Altlık görüntü (dosya)</strong>: plana eklenen ortofoto ya da yerine oturtulmuş görüntü (GeoTIFF, dünya dosyası, dönük dahil). Görüntünün dışında kalan arazi kot renkli çizilir.</li>
+<li><strong>Altlık görüntü (dosya)</strong>: plana eklenen ortofoto ya da yerine oturtulmuş görüntü (GeoTIFF, dünya dosyası, dönük dahil). Görüntünün dışında ve boş (beyaz ya da siyah) kenarında kalan arazi kot renkli çizilir.</li>
 </ul>
 </li>
-<li><strong>Çevre zemini</strong> (200 / 500 / 1000 m): ölçülen arazi çoğu zaman yalnız bir koridordur. Bu seçenek çevreye uydu görüntülü bir zemin ekler. Her durumda <strong>yaklaşıktır, ölçü değildir</strong>; sağ üstteki not kotun nereden geldiğini yazar. Yanındaki kutudan kot kaynağı seçilir:
+<li><strong>Çevre zemini</strong> (200 / 500 / 1000 m): ölçülen arazi çoğu zaman yalnız bir koridordur. Bu seçenek arazinin kenarından başlayan, kenarla aynı kotta bir çevre zemini ekler. Her durumda <strong>yaklaşıktır, ölçü değildir</strong>; sağ üstteki not kotun nereden geldiğini yazar. Yanındaki kutudan kot kaynağı seçilir:
 <ul>
 <li><strong>Tahmin (kenardan)</strong>: kotlar modelin kenar noktalarından uzatılır (internet gerekmez).</li>
 <li><strong>Yükseklik modeli (Copernicus 30 m)</strong>: ücretsiz küresel yükseklik modeli Copernicus DEM GLO-30 (AWS Açık Veri). Gereken 1° × 1° karoların yalnız çevre zeminine düşen parçaları indirilir (Bolu örneğinde ≈ 11 MB; bütün karo ≈ 40 MB) ve <code>%LOCALAPPDATA%\ProCAD\yukseklik-onbellek</code> altında saklanır; sonra internetsiz de çalışır. Önbellek sınırı altlık önbelleğinin sınırıyla aynıdır (Altlık ayarları → Disk sınırı). İndirme ilerlemesi alt çubukta görünür, <strong>Esc</strong> ile bırakılır (çevre zemini kenardan tahminle kurulur). Denizde karo yoktur: orada kenardan tahmin kalır. <strong>Projeksiyon tanımlı olmalı</strong>; tanımsızsa altlıktaki gibi sorulur.
@@ -1717,14 +1722,22 @@ Soldaki ekler isteğe bağlıdır; boş bırakılırsa sonuç değişmez. Ayarla
 <li><strong>Göz kipinde fare ve klavye:</strong> sol tuş etrafa bakar, sağ tuş kaydırır, tekerlek ileri / geri götürür. <strong>W A S D</strong> ya da oklar yürütür, <strong>Q / E</strong> yükseltir / alçaltır. <strong>Sığdır</strong>, <strong>Üstten</strong>, <strong>Kuş bakışı</strong> ve <strong>Yandan</strong> yörünge kipine döner.</li>
 </ul>
 </li>
-<li><strong>Kaydetme:</strong>
+<li><strong>Kaydet:</strong>
 <ul>
-<li><strong>Görüntüyü kaydet (PNG)…</strong>: yanındaki kutudan boyut seçilir (pencere boyutu, 1920 × 1080, 2560 × 1440, 3840 × 2160). Altlık telif yazısı ve sağ üst not görüntüye girer.</li>
-<li><strong>Video kareleri…</strong>: uçuşu km aralığı boyunca 25 kare/sn PNG dizisi olarak yazar (<code>kare_00001.png</code> …; en çok 9000 kare). Yeniden basınca durur. Videoya çevirmek için ör. <code>ffmpeg -framerate 25 -i kare_%05d.png -pix_fmt yuv420p ucus.mp4</code>.</li>
+<li><p><strong>Görüntüyü kaydet (PNG)…</strong>: üstündeki kutudan boyut seçilir (pencere boyutu, 1920 × 1080, 2560 × 1440, 3840 × 2160). Altlık telif yazısı ve sağ üst not görüntüye girer.</p>
+</li>
+<li><p><strong>Video kareleri…</strong>: uçuşu km aralığı boyunca 25 kare/sn PNG dizisi olarak yazar (<code>kare_00001.png</code> …; en çok 9000 kare). Yeniden basınca durur. Videoya çevirmek için ör. <code>ffmpeg -framerate 25 -i kare_%05d.png -pix_fmt yuv420p ucus.mp4</code>.</p>
+</li>
+<li><p><strong>Tarayıcı dosyası (HTML)…</strong>: müteahhide ya da idareye verilecek tek dosya. ProCAD gerekmez, internet gerekmez; çift tıklayınca tarayıcıda (Chrome, Edge, Firefox, Safari; telefonda da) açılır. Karşı taraf modeli döndürür, eksen boyunca uçar, km'ye gider, tıkladığı yerin km, ofset ve kotunu görür, ölçer, katmanları açıp kapar. O an ekranda ne görünüyorsa (km aralığı, koridor, çevre zemini) o yazılır.</p>
+<ul>
+<li>Dosyada arazi modeli, proje yüzeyi ve gerçek koordinatlar vardır: verdiğiniz kişi bunları görebilir.</li>
+<li>Google, Esri ve HBB görüntüsü başkasına verilemez; bunlar seçiliyken arazi dosyada kot renklidir. Kendi ortofotonuz, Sentinel-2 ve OpenStreetMap dosyaya girer. Özel sunucu görüntüsünü yalnız paylaşma izniniz varsa verin.</li>
+</ul>
+</li>
 </ul>
 </li>
 </ol>
-<p>Ekran kartı olmayan dizüstünde: büyük modelde eksen çevresi şeridi kullanılır. Uydu dokusu parçalara bölünür (parça kenarı ≈ 1024 piksel). Yavaşsa <strong>Doku: düşük</strong> seçin ya da km aralığını daraltın.</p>
+<p>Yavaş bilgisayarda <strong>Çizim → Düşük</strong> seçin, <strong>Doku</strong>yu düşürün ya da km aralığını daraltın.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -1747,7 +1760,15 @@ Soldaki ekler isteğe bağlıdır; boş bırakılırsa sonuç değişmez. Ayarla
 </tr>
 <tr>
 <td>Kanal arazinin altında</td>
-<td>Zemin <strong>Mevcut arazi</strong> seçili: <strong>Proje yüzeyi</strong> seçin</td>
+<td>Yüzey <strong>Mevcut arazi</strong> seçili: <strong>Proje yüzeyi</strong> seçin</td>
+</tr>
+<tr>
+<td>Alt çubukta &quot;yalın çizim&quot;</td>
+<td>Gölgeli çizim açılamadı: Windows ve ekran kartı sürücüsünü güncelleyin, Microsoft Edge WebView2 kurulu olsun</td>
+</tr>
+<tr>
+<td>Tarayıcı dosyası &quot;tarayıcı eski&quot; diyor</td>
+<td>Dosyayı güncel Chrome, Edge, Firefox ya da Safari ile açın</td>
 </tr>
 <tr>
 <td>Çevre zemini kanal kotuyla uyuşmuyor</td>
@@ -1996,7 +2017,7 @@ Soldaki ekler isteğe bağlıdır; boş bırakılırsa sonuç değişmez. Ayarla
 </tbody>
 </table></div>
 
-<nav class="pager" aria-label="Önceki ve sonraki sayfa"><a class="prev" href="baslarken.html"><small>← Önceki</small>Başlarken</a><a class="next" href="komut-listesi.html"><small>Sonraki →</small>Komut listesi</a></nav>
+<nav class="pager" aria-label="Önceki ve sonraki sayfa"><a class="prev" href="baslarken.html"><small>Önceki</small>Başlarken</a><a class="next" href="komut-listesi.html"><small>Sonraki</small>Komut listesi</a></nav>
   </main>
 </div>
 
@@ -2006,10 +2027,10 @@ Soldaki ekler isteğe bağlıdır; boş bırakılırsa sonuç değişmez. Ayarla
     <div class="footer-grid">
       <div>
         <a class="brand" href="../index.html"><img src="../assets/img/icon-192.png" width="32" height="32" alt=""><span>ProCAD</span></a>
-        <p class="muted" style="margin-top:10px">Dere ıslahı ve taşkın koruma projeleri için arazi modeli, güzergâh, enkesit, kübaj ve hakediş kesiti. Windows masaüstü programı.</p>
+        <p class="tanitim">Dere ıslahı ve taşkın koruma projeleri için arazi modeli, güzergâh, enkesit, kübaj ve hakediş kesiti. Windows masaüstü programı.</p>
       </div>
       <div>
-        <h2>Ürün</h2>
+        <h2>Program</h2>
         <ul>
           <li><a href="../index.html#ozellikler">Özellikler</a></li>
           <li><a href="../index.html#bicimler">Dosya biçimleri</a></li>
@@ -2029,7 +2050,7 @@ Soldaki ekler isteğe bağlıdır; boş bırakılırsa sonuç değişmez. Ayarla
         </ul>
       </div>
       <div>
-        <h2>Kurumsal</h2>
+        <h2>Destek ve koşullar</h2>
         <ul>
           <li><a href="../lisans.html">Lisans</a></li>
           <li><a href="../soru-cevap.html">Soru-Cevap</a></li>

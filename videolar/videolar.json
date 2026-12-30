@@ -5,10 +5,10 @@
     "aciklama": "Arazide alınan ölçü noktalarından siyah arazi modelini (üçgen model) kurmak, düzeltmek, eş yükselti eğrilerini geçirmek ve modeli denetlemek.",
     "dosya": "01-arazi-modeli.mp4",
     "kapak": "01-arazi-modeli.jpg",
-    "saniye": 111,
-    "boyut": 3307530,
+    "saniye": 107,
+    "boyut": 3125657,
     "adimlar": [
-      "Arazi Modeli sekmesinde Siyah Arazi’yi açın. İşe, arazide topladığınız ölçüleri yükleyerek başlayın.",
+      "İşe, arazide topladığınız ölçüleri yükleyerek başlayın.",
       "Elinizdeki dosya türünü seçin. Hazır üçgenler varsa, noktaları yeniden üçgenlemeden de modeli açabilirsiniz.",
       "Örneğimizde ölçü noktalarını kullandık. Modelin sınırını görmek için çizimin tamamına yaklaşın.",
       "Şev başı ve dere yatağı boyunca uzanan beyaz çizgilere bakın. Üçgen kenarları bu kırık hatları kesmemeli.",
@@ -22,16 +22,16 @@
     ],
     "zamanlar": [
       7.6,
-      17.0,
-      27.2,
-      36.8,
-      46.6,
-      56.8,
-      66.8,
-      75.2,
-      82.2,
-      92.2,
-      100.6
+      13,
+      23.2,
+      32.8,
+      42.6,
+      52.8,
+      62.8,
+      71.2,
+      78.2,
+      88.2,
+      96.6
     ]
   },
   {
@@ -41,7 +41,7 @@
     "dosya": "02-altlik.mp4",
     "kapak": "02-altlik.jpg",
     "saniye": 77,
-    "boyut": 2356508,
+    "boyut": 2119610,
     "adimlar": [
       "Görünüm sekmesinde Altlık grubunu bulun. Buradan çevrimiçi harita veya yerel bir görüntü seçebilirsiniz.",
       "Önce projenizin koordinat sistemini tanımlayın. Datum ve dilim bilgilerini ölçü dosyanızla karşılaştırın.",
@@ -57,8 +57,8 @@
       27.6,
       37.4,
       47.4,
-      57.0,
-      67.0
+      57,
+      67
     ]
   },
   {
@@ -68,7 +68,7 @@
     "dosya": "03-guzergah.mp4",
     "kapak": "03-guzergah.jpg",
     "saniye": 78,
-    "boyut": 2186268,
+    "boyut": 2288591,
     "adimlar": [
       "Bir güzergâh dosyanız varsa içeri alın. Sıfırdan çizmek için Eksen Çiz komutunu seçin.",
       "İlk noktayı kilometrenin başladığı uçta gösterin. Sonraki kırık noktalarını güzergâh yönünde işaretleyin.",
@@ -80,9 +80,9 @@
       "Güzergâh denetiminde sınırı aşan satırları inceleyin. Onaydan önce ilgili kilometreye dönüp planı kontrol edin."
     ],
     "zamanlar": [
-      7.0,
+      7,
       15.6,
-      25.0,
+      25,
       34.4,
       42.8,
       51.4,
@@ -97,7 +97,7 @@
     "dosya": "04-siyah-kesitler.mp4",
     "kapak": "04-siyah-kesitler.jpg",
     "saniye": 101,
-    "boyut": 2466913,
+    "boyut": 2870835,
     "adimlar": [
       "Önce doğru eksenin ve siyah arazi modelinin etkin olduğunu kontrol edin.",
       "Düzenli kesitler için aralığı metre olarak girin. Özel bir listeyle çalışıyorsanız sonuçtaki kilometreleri listeyle karşılaştırın.",
@@ -113,12 +113,12 @@
     "zamanlar": [
       6.8,
       13.4,
-      24.0,
-      34.0,
+      24,
+      34,
       42.4,
       52.4,
-      62.0,
-      71.0,
+      62,
+      71,
       81.4,
       91.8
     ]
@@ -130,7 +130,7 @@
     "dosya": "05-boy-profil.mp4",
     "kapak": "05-boy-profil.jpg",
     "saniye": 81,
-    "boyut": 2435721,
+    "boyut": 2318514,
     "adimlar": [
       "Siyah profil eksendeki arazi kotlarından oluşur. Profilin başlangıç ve bitişini planla karşılaştırın.",
       "Profil üzerinde bir kilometre seçin. Planda ve enkesitte aynı konuma geçtiğinizi kontrol edin.",
@@ -148,7 +148,7 @@
       36.4,
       43.8,
       53.6,
-      61.0,
+      61,
       71.2
     ]
   },
@@ -159,7 +159,7 @@
     "dosya": "06-tip-kesit.mp4",
     "kapak": "06-tip-kesit.jpg",
     "saniye": 72,
-    "boyut": 2155175,
+    "boyut": 2061939,
     "adimlar": [
       "Hazır tip kesit dosyanızı yükleyebilir veya Tip Kesit Editörü’nde yeni bir kesit tanımlayabilirsiniz.",
       "Sol ve sağ tarafı eksenden dışarı doğru düzenleyin. Taban genişliğini ve şev oranını önizlemede kontrol edin.",
@@ -173,10 +173,10 @@
       7.4,
       15.4,
       25.2,
-      35.0,
+      35,
       42.6,
       50.8,
-      61.0
+      61
     ]
   },
   {
@@ -186,7 +186,7 @@
     "dosya": "07-kesit-ust-uste.mp4",
     "kapak": "07-kesit-ust-uste.jpg",
     "saniye": 71,
-    "boyut": 1982293,
+    "boyut": 2021249,
     "adimlar": [
       "Plan ve enkesiti yan yana açın. Planda seçtiğiniz kesitin kilometresi sağdaki görünümle eşleşmeli.",
       "Kırmızı kotu, etkin tip kesiti ve kazı dolgu alanlarını doğrudan kesit üzerinden okuyun.",
@@ -213,7 +213,7 @@
     "dosya": "08-kubaj-cikti.mp4",
     "kapak": "08-kubaj-cikti.jpg",
     "saniye": 91,
-    "boyut": 2607947,
+    "boyut": 2751431,
     "adimlar": [
       "Kübaj tablosunda iki ardışık kesiti seçin. Alanlar metrekare, aralıktaki hacim ise metreküp olarak gösterilir.",
       "Kübaj ve Çıktı bölümünden cetveli veya paftaları seçin. Önce etkin ekseni ve kilometre aralığını doğrulayın.",
@@ -227,13 +227,13 @@
     ],
     "zamanlar": [
       7.4,
-      18.0,
+      18,
       27.6,
       35.4,
       42.8,
       52.6,
       62.4,
-      72.0,
+      72,
       81.6
     ]
   }

@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ProCAD — Yapım işleri için arazi modeli, enkesit ve kübaj</title>
+<title>ProCAD: arazi modeli, enkesit, kübaj ve hakediş kesiti</title>
 <meta name="description" content="ProCAD, yapım işleri için arazi modeli, güzergâh, boy profil, enkesit, kübaj ve hakediş kesiti hazırlayan Windows programıdır. Netcad dosya biçimleriyle çalışır. 30 gün ücretsiz deneyin.">
 <!-- ORTAK:BASLA -->
 <link rel="canonical" href="https://procad-ai.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ProCAD">
 <meta property="og:locale" content="tr_TR">
-<meta property="og:title" content="ProCAD — Yapım işleri için arazi modeli, enkesit ve kübaj">
+<meta property="og:title" content="ProCAD: arazi modeli, enkesit, kübaj ve hakediş kesiti">
 <meta property="og:description" content="ProCAD, yapım işleri için arazi modeli, güzergâh, boy profil, enkesit, kübaj ve hakediş kesiti hazırlayan Windows programıdır. Netcad dosya biçimleriyle çalışır. 30 gün ücretsiz deneyin.">
 <meta property="og:url" content="https://procad-ai.com/">
 <meta property="og:image" content="https://procad-ai.com/assets/img/og-procad.png">
@@ -22,10 +22,10 @@
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/img/icon-32.png">
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
-<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/site.css?v=0.99.45">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="assets/js/config.js?v=0.99.44" defer></script>
-<script src="assets/js/site.js" defer></script>
+<script src="assets/js/config.js?v=0.99.45" defer></script>
+<script src="assets/js/site.js?v=0.99.45" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
 <body>
@@ -36,7 +36,6 @@
     <a class="brand" href="index.html" aria-label="ProCAD ana sayfa">
       <img src="assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.44</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -46,7 +45,6 @@
       <a href="kullanim.html">Kullanım</a>
       <a href="belgeler/index.html">Belgeler</a>
       <a href="fiyat.html">Fiyatlar</a>
-      <a href="lisans.html">Lisans</a>
       <a href="soru-cevap.html">Soru-Cevap</a>
       <a href="iletisim.html">İletişim</a>
       <a class="btn btn-primary btn-sm" href="indir.html">İndir</a>
@@ -62,210 +60,160 @@
 <main id="icerik">
   <section class="hero" aria-labelledby="hero-baslik">
     <div class="container">
-      <div class="hero-copy">
-        <span class="eyebrow">Sürüm <span data-surum>0.99.44</span> · Windows 10 / 11</span>
-        <h1 id="hero-baslik">Yapım işleri, <span class="accent">siyah alımdan hakedişe</span> tek programda.</h1>
-        <p class="lead">ProCAD, üçgen arazi modeli, güzergâh, boy profil, enkesit, tip kesit ve kübajı birbirine bağlı tutar. Güzergâhı değiştirdiğinizde kesitler ve kübaj kendiliğinden yenilenir. <a href="kullanim.html">Sekiz sesli derste örnek projeyi izleyin.</a></p>
-        <div class="hero-cta">
-          <a class="btn btn-primary" href="indir.html">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>
-            Ücretsiz dene — 30 gün
-          </a>
-          <a class="btn btn-ghost" href="belgeler/index.html">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2V5z"/><path d="M8 7h6M8 11h6"/></svg>
-            Belgeler
-          </a>
+      <div>
+        <h1 id="hero-baslik">Siyah alımdan hakediş kesitine tek program</h1>
+        <p class="lead">ProCAD, dere ıslahı ve taşkın koruma işlerinin arazi modelini, güzergâhını, enkesitlerini ve kübajını aynı projede tutar. Kırmızı kotu ya da güzergâhı değiştirin, kübaj kendiliğinden yenilensin.</p>
+        <div class="acts">
+          <a class="btn btn-primary" href="indir.html">Windows için indir</a>
+          <a href="kullanim.html">Önce dersleri izleyin</a>
         </div>
-        <p class="hero-note">Kayıt gerekmez · 30 günlük tam sürüm · Süresiz lisans 5.000 TL + KDV, 2 bilgisayar</p>
+        <p class="kosul">30 gün boyunca bütün özellikler açıktır, kayıt istenmez. Süresiz lisans 5.000 TL + KDV.</p>
       </div>
-      <div class="hero-shot">
-        <button type="button" data-lightbox="assets/img/ekran/plan-enkesit.webp" data-alt="ProCAD ana penceresi: solda plan görünümünde güzergâh ve kesit çizgileri, sağda seçili kesitin enkesiti" data-caption="Plan + Enkesit düzeni: planda güzergâh ve kesit çizgileri, sağda seçili kesit (km 0+880). Örnek proje verisi.">
-          <img src="assets/img/ekran/plan-enkesit.webp" width="1600" height="806" fetchpriority="high"
-               alt="ProCAD ana penceresi: solda plan görünümünde güzergâh ve kesit çizgileri, sağda seçili kesitin enkesiti, altta komut satırı ve toplam kazı bilgisi">
-        </button>
-      </div>
+      <figure class="kesit">
+        <svg viewBox="0 0 620 354" role="img" aria-label="Örnek enkesit: siyah arazi çizgisi, kırmızı proje çizgisi ve aralarında kalan kazı alanı"><path class="kazi" d="M254.4 85.7L259.2 87.0L298.7 141.0L319.1 157.2L330.6 166.3L362.5 172.7L382.9 159.6L394.3 152.2L431.3 96.3L444.3 92.2L444.3 92.2L431.3 117.4L394.3 189.5L382.9 211.8L362.5 211.8L330.6 211.8L319.1 211.8L298.7 172.1L259.2 95.0L254.4 85.7Z"/><path class="eksen" d="M351.0 14V270"/><path class="siyah" d="M96.0 39.6L153.4 56.0L210.8 73.9L259.2 87.0L298.7 141.0L330.6 166.3L362.5 172.7L394.3 152.2L431.3 96.3L481.1 80.6L542.3 67.2L606.0 47.8"/><path class="kirmizi" d="M254.4 85.7L319.1 211.8L382.9 211.8L444.3 92.2"/><text x="101.1" y="30.4">Siyah (arazi)</text><text class="k" text-anchor="middle" x="351.0" y="230.8">Kırmızı (proje)</text><path class="ince" d="M0 270H620"/><text class="s" x="12" y="288">Uzaklık</text><text class="s" text-anchor="middle" x="159.8" y="288">-15,00</text><text class="s" text-anchor="middle" x="255.4" y="288">-7,50</text><text class="s" text-anchor="middle" x="351.0" y="288">0,00</text><text class="s" text-anchor="middle" x="446.6" y="288">7,50</text><text class="s" text-anchor="middle" x="542.3" y="288">15,00</text><path class="ince" d="M0 298H620"/><text class="" x="12" y="316">Siyah kot</text><text class="" text-anchor="middle" x="159.8" y="316">104,13</text><text class="" text-anchor="middle" x="255.4" y="316">103,38</text><text class="" text-anchor="middle" x="351.0" y="316">101,11</text><text class="" text-anchor="middle" x="446.6" y="316">103,23</text><text class="" text-anchor="middle" x="542.3" y="316">103,88</text><path class="ince" d="M0 326H620"/><text class="k" x="12" y="344">Kırmızı kot</text><text class="k" text-anchor="middle" x="159.8" y="344"></text><text class="k" text-anchor="middle" x="255.4" y="344">103,33</text><text class="k" text-anchor="middle" x="351.0" y="344">100,00</text><text class="k" text-anchor="middle" x="446.6" y="344"></text><text class="k" text-anchor="middle" x="542.3" y="344"></text></svg>
+        <div class="ayar" hidden>
+          <div>
+            <label for="kirmizi-kot">Kırmızı kot <span data-kot>100,00</span></label>
+            <input id="kirmizi-kot" type="range" min="99.2" max="100.6" step="0.05" value="100">
+          </div>
+          <div class="alan"><span>Kazı alanı</span><output for="kirmizi-kot" data-alan>13,15 m²</output></div>
+        </div>
+        <figcaption>Örnek kesit. Kotu kaydırın: ProCAD bunu güzergâhtaki bütün kesitlerde birden yapar.</figcaption>
+      </figure>
     </div>
   </section>
 
-  <section id="ozellikler" aria-labelledby="ozellikler-baslik">
+  <section class="ana-ekran" aria-label="Program penceresi">
+    <div class="container">
+        <figure class="ekran">
+          <button type="button" data-lightbox="assets/img/ekran/plan-enkesit.webp" data-alt="ProCAD ana penceresi: solda planda güzergâh ve kesit çizgileri, sağda seçili kesitin enkesiti" data-caption="Plan ve enkesit yan yana. Planda bir kesit çizgisine tıklayınca o kilometrenin enkesiti gelir.">
+            <img src="assets/img/ekran/plan-enkesit.webp" srcset="assets/img/ekran/plan-enkesit-k.webp 800w, assets/img/ekran/plan-enkesit.webp 1600w" sizes="(max-width: 940px) 100vw, 1180px" width="1600" height="800" fetchpriority="high" alt="ProCAD ana penceresi: solda planda güzergâh ve kesit çizgileri, sağda seçili kesitin enkesiti">
+          </button>
+          <figcaption>Plan ve enkesit yan yana. Planda bir kesit çizgisine tıklayınca o kilometrenin enkesiti gelir.</figcaption>
+        </figure>
+    </div>
+  </section>
+
+  <section id="ozellikler" class="section-soft" aria-labelledby="ozellikler-baslik">
     <div class="container">
       <div class="section-head">
-        <span class="kicker">Özellikler</span>
-        <h2 id="ozellikler-baslik">Arazi ölçüsünden saha teslimine</h2>
-        <p>Ölçü noktalarından arazi modeli oluşturun. Güzergâh değiştiğinde kesitler ve kübaj yeniden hesaplansın. Sahadan dönen ölçülerle projeyi karşılaştırın.</p>
+        <h2 id="ozellikler-baslik">Bir dere ıslahı işi ProCAD'de nasıl ilerler</h2>
+        <p>Sıra zorunlu değildir. Geri dönüp güzergâhı değiştirdiğinizde sonraki adımlar güncellenir.</p>
       </div>
-      <div class="grid grid-3">
-        <article class="card feature">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M3 19L9 5l5 9 7-6-3 11z"/><path d="M9 5l5 9-11 5M14 14l4 5"/></svg></div>
-          <h3>Üçgen arazi modeli</h3>
-          <p>Kodlu nokta dosyasından (NCN / TXT), AutoCAD halihazırdan ya da Netcad NCZ'den model. Model karnesi ve model denetimi bozuk üçgenleri yerleriyle listeler; kırık hat, sınır, delik ve eş yükselti eğrileri.</p>
-        </article>
-        <article class="card feature">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18c4 0 4-6 8-6s4-6 10-6"/><rect x="9.5" y="10.5" width="3" height="3"/><path d="M5 14l2 4M15 6l2 4"/></svg></div>
-          <h3>Güzergâh ve kesitler</h3>
-          <p>KTB ya da LandXML'den okuyun veya planda çizin. Kırık noktasını sürükleyince kesitler canlı yenilenir. Şöme tablosu, km listesi (LIS), kurp başı / sonu kesitleri ve öneri veren güzergâh uzmanı.</p>
-        </article>
-        <article class="card feature">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 16l5-3 4 1 4-4 5-2"/><path d="M3 19l6-2 5 0 7-4" stroke-dasharray="2 2"/><circle cx="8" cy="13" r="1.2"/><circle cx="16" cy="10" r="1.2"/></svg></div>
-          <h3>Boy profil ve düşey</h3>
-          <p>Kırmızı kotu profilde sürükleyerek düzenleyin. Düşey profil uzmanı eğimleri ve düşüleri talvegi en az kazıyla izleyecek şekilde önerir; onaylı KSP'lerle karşılaştırma.</p>
-        </article>
-        <article class="card feature">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h4l3 9h6l3-9h4"/><path d="M9 17V13h6v4" opacity=".6"/></svg></div>
+
+      <article class="asama yan">
+        <div class="metin">
+          <h3>Ölçüden arazi modeli</h3>
+          <p>Kodlu nokta dosyasını, Netcad çizimini, AutoCAD halihazırını ya da drone nokta bulutunu okutun; üçgen model kurulsun. Model denetimi bozuk üçgenleri yerleriyle listeler.</p>
+          <ul>
+            <li>NCN, TXT, NCZ, DWG, DXF, LAS ve LAZ okur</li>
+            <li>Kırık hat, sınır, delik ve eş yükselti eğrileri</li>
+            <li>Direk, bina köşesi gibi noktaları modelden ayırır</li>
+          </ul>
+        </div>
+        <figure class="ekran">
+          <button type="button" data-lightbox="assets/img/ekran/arazi-modeli.webp" data-alt="Üçgen arazi modeli ve yarım metrede bir eş yükselti eğrileri" data-caption="Ölçü noktalarından kurulan model ve 0,50 m aralıklı eş yükselti eğrileri.">
+            <img src="assets/img/ekran/arazi-modeli-k.webp" width="1000" height="510" loading="lazy" alt="Üçgen arazi modeli ve yarım metrede bir eş yükselti eğrileri">
+          </button>
+          <figcaption>Ölçü noktalarından kurulan model ve 0,50 m aralıklı eş yükselti eğrileri.</figcaption>
+        </figure>
+      </article>
+
+      <article class="asama genis">
+        <div class="metin">
+          <div>
+            <h3>Güzergâh, boy profil ve enkesitler</h3>
+            <p>Güzergâhı KTB ya da LandXML dosyasından okuyun, paftadaki some tablosundan aldırın veya planda çizin. Kırık noktasını sürüklerken kesitler canlı yenilenir. Kırmızı kotu profilde fareyle düzenlersiniz.</p>
+          </div>
+          <ul>
+            <li>Some tablosu ve km listesi (LIS)</li>
+            <li>Az kazılı düşey öneren profil uzmanı</li>
+            <li>Ana dere, yan dere ve kollar için ayrı eksenler</li>
+          </ul>
+        </div>
+        <figure class="ekran">
+          <button type="button" data-lightbox="assets/img/ekran/boy-profil.webp" data-alt="Boy profil: siyah arazi çizgisi, kırmızı kot, düşey kırıklar ve eğimler" data-caption="Boy profil. Kırmızı noktalar sürüklenir, eğimler ve toplam kazı hemen değişir.">
+            <img src="assets/img/ekran/boy-profil.webp" srcset="assets/img/ekran/boy-profil-k.webp 800w, assets/img/ekran/boy-profil.webp 1600w" sizes="(max-width: 940px) 100vw, 1180px" width="1600" height="800" loading="lazy" alt="Boy profil: siyah arazi çizgisi, kırmızı kot, düşey kırıklar ve eğimler">
+          </button>
+          <figcaption>Boy profil. Kırmızı noktalar sürüklenir, eğimler ve toplam kazı hemen değişir.</figcaption>
+        </figure>
+      </article>
+
+      <article class="asama yan ters">
+        <div class="metin">
           <h3>Tip kesit ve kübaj</h3>
-          <p>PLX'ten okuyun ya da tip kesit editöründe kurun (şev tablosu, km aralıkları). Kübaj cetveli Excel, PDF ve CSV; onaylanan kübaj projede dondurulur, sonradan değişmez.</p>
-        </article>
-        <article class="card feature">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7h5l3 9h4l3-9h5"/><path d="M4 9l3 2 3 5h4l3-5 3-2" stroke-dasharray="2.5 2"/></svg></div>
-          <h3>Hakediş kesiti</h3>
-          <p>Kazı sonrası ölçüyü ek yüzey olarak ekleyin: her kesitte yapılan, kalan, aşırı ve hakedişe giren kazı. Hakediş kesiti Netcad'e <code>_HAKEDIS.KSE</code> olarak da yazılır.</p>
-        </article>
-        <article class="card feature">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M3 18h18"/><path d="M6 18V8h3v10"/><path d="M9 18l6-8h4v8z" fill="currentColor" fill-opacity=".18"/></svg></div>
-          <h3>Dolgu bölgeleri</h3>
-          <p>Duvar arkası taş dolgu gibi özel kalemleri sınırlarını seçerek tanımlayın; kübaj cetvelinde ve enkesit paftalarında ayrı kalem olarak çıkar.</p>
-        </article>
-        <article class="card feature">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 20c5-2 6-8 9-11s6-5 9-6"/><path d="M11 10c-2 1-5 1-8 0"/><path d="M15 6c1 3 1 6-1 9"/></svg></div>
-          <h3>Çoklu eksen</h3>
-          <p>Ortak arazi üstünde ana dere, yan dere ve kollar için ayrı güzergâhlar. Toplu çıktı bütün eksenlerin cetvel, pafta ve aplikasyon dosyalarını tek klasöre yazar.</p>
-        </article>
-        <article class="card feature">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="9" width="16" height="9" rx="1"/><path d="M8 18v-5h8v5"/><path d="M4 9l8-5 8 5"/></svg></div>
-          <h3>Sanat yapıları ve metraj</h3>
-          <p>Sanat yapıları ve metrajı, zemin sınıflı kübaj ve sıyırma, Brückner (kütle) diyagramı ve paralı taşıma cetveli. Kadastro parselleriyle (GeoJSON / KML) kamulaştırma tablosu, irtifak ve ifraz.</p>
-        </article>
-        <article class="card feature">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M2 9c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M2 14c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M2 19c2-2 4-2 6 0s4 2 6 0 4-2 6 0" opacity=".55"/></svg></div>
-          <h3>Hidrolik</h3>
-          <p>Debiden kanal boyutlandırma, su yüzü profili, projesiz derede taşkın alanı, enkesitte taşkın su kotu, sulama boru hattı ve HEC-RAS geometri dosyası. Projeci, arazi ve debiden ön tasarım önerir; sonucu mühendis denetler.</p>
-        </article>
-        <article class="card feature">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 0 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg></div>
-          <h3>Aplikasyon</h3>
-          <p>Kesitlerden araziye çakılacak noktalar: Netcad NCN, total station / GNSS için CSV (ad, Y, X, Z, kod) ve Excel listesi.</p>
-        </article>
-        <article class="card feature">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5" cy="15" r="1.2"/><circle cx="8" cy="12" r="1.2"/><circle cx="11" cy="14" r="1.2"/><circle cx="14" cy="10" r="1.2"/><circle cx="17" cy="12" r="1.2"/><circle cx="20" cy="9" r="1.2"/><circle cx="7" cy="18" r="1.2"/><circle cx="12" cy="18" r="1.2"/><circle cx="17" cy="17" r="1.2"/><circle cx="12" cy="6" r="1.2" opacity=".5"/><circle cx="18" cy="5" r="1.2" opacity=".5"/></svg></div>
-          <h3>Drone nokta bulutu</h3>
-          <p>LAS ve LAZ okuma, zemin süzgeci ve ızgara seyreltme ile siyah arazi. Koordinat dönüşümüyle farklı sistemdeki bulutları projeye taşıma.</p>
-        </article>
-        <article class="card feature">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20L20 4"/><rect x="2.5" y="18.5" width="3" height="3"/><rect x="18.5" y="2.5" width="3" height="3"/><path d="M12 3v3M3 12h3M12 21v-3M21 12h-3" opacity=".6"/></svg></div>
-          <h3>CAD çizim ve düzenleme</h3>
-          <p>Netcad alışkanlığına uygun komutlar, kısayollar ve nesne yakalama (YAKALA, F3–F11). Çoklu doğru, yay, blok, ölçü, tablo, dış referans ve katman yöneticisi.</p>
-        </article>
-        <article class="card feature">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="1"/><path d="M3 16h18M13 16v4"/><path d="M6 12l3-4 3 3 3-2 3 3" stroke-linecap="round"/></svg></div>
-          <h3>Pafta ve çıktı</h3>
-          <p>Netcad / DSİ kesit paftası şablonu (bantlar, paftada kübaj cetveli, DSİ anteti), boy profil paftaları, lejantlı pafta düzeni ve A4'e sığan kesit çıktısı. PDF, DXF, DWG ve Excel.</p>
-        </article>
-        <article class="card feature">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/></svg></div>
-          <h3>3B koridor</h3>
-          <p>Arazi, kanal, yapı öğeleri, kazı hacmi ve su yüzüyle 3B koridor modeli. OBJ ve DXF 3B olarak dışa aktarma.</p>
-        </article>
-        <article class="card feature">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h10l6 6v10H4z"/><path d="M14 4v6h6"/><path d="M8 14l2 2 4-4"/></svg></div>
-          <h3>Proje tanıt</h3>
-          <p>Projecinin DWG paftaları, LandXML, KTB, PLX, KSP, KSE, LIS ve KUB dosyalarını birlikte okur, kübajı kendisi hesaplar ve projecinin tablosuyla km km karşılaştırır.</p>
-        </article>
-        <article class="card feature">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18V9Q6 5 11 5H18M3 18h6v4H3zM16 3h5v5h-5zM13 16h8M17 12v8"/></svg></div>
-          <h3>AutoKTB ile güzergâh</h3>
-          <p>PDF veya CAD paftasından yatay some tablosunu ve düşey profili okuyun. Bulunan değerleri kontrol edip güzergâhı KTB olarak kaydedin.</p>
-          <a href="belgeler/basvuru.html#autoktb-ile-guzergah-olusturma">AutoKTB adımları</a>
-        </article>
-        <article class="card feature">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v13H9l-6 4zM7 9h10M7 13h6"/></svg></div>
-          <h3>ProCAD Asistan</h3>
-          <p>Yapmak istediğinizi yazın: alımdan üçgen model, siyah enkesit, tip kesit, kazı hesabı. Sonucu önce taslakta görür, onaylarsanız projeye alırsınız. İsteğe bağlıdır, bir yapay zekâ modeli bağlantısı gerekir.</p>
-          <a href="fiyat.html#asistan-kullanim">Asistanı nasıl kullanırım</a>
-        </article>
-        <article class="card feature">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11a8 8 0 1 1 16 0M3 11a8 8 0 0 0 8 8M11 1v5M1 11h5M13 17l3 3 6-7"/></svg></div>
-          <h3>Saha ve teslim</h3>
-          <p>Ölçülen noktaları aplikasyon hedefleriyle karşılaştırın. Revizyonda değişen hedefleri belirleyip sahaya gönderilecek NCN veya CSV dosyasını hazırlayın.</p>
-          <a href="belgeler/saha-ve-teslim.html#revizyon-ve-aplikasyon">Saha kontrolü</a>
-        </article>
-      </div>
+          <p>Tip kesiti PLX'ten okuyun ya da editörde çizin; km aralıklarına farklı tip kesit verin. Kübaj cetveli Netcad gibi ortalama alanla toplanır.</p>
+          <ul>
+            <li>Taş dolgu, sıyırma ve zemin sınıfları ayrı kalem</li>
+            <li>Uyarılı kesitler listede gösterilir</li>
+            <li>Onaylanan kübaj dondurulur, sonradan değişmez</li>
+            <li>Excel, PDF ve CSV cetveli</li>
+          </ul>
+        </div>
+        <figure class="ekran">
+          <button type="button" data-lightbox="assets/img/ekran/kubaj-tablosu.webp" data-alt="Kübaj tablosu: km, kırmızı kot, kazı alanı, ara mesafe, kazı ve toplam hacim sütunları" data-caption="Kübaj tablosu. Her satır bir kesittir, toplam kazı altta sürekli görünür.">
+            <img src="assets/img/ekran/kubaj-tablosu-k.webp" width="1050" height="521" loading="lazy" alt="Kübaj tablosu: km, kırmızı kot, kazı alanı, ara mesafe, kazı ve toplam hacim sütunları">
+          </button>
+          <figcaption>Kübaj tablosu. Her satır bir kesittir, toplam kazı altta sürekli görünür.</figcaption>
+        </figure>
+      </article>
+
+      <article class="asama yan">
+        <div class="metin">
+          <h3>Hakediş kesiti ve saha</h3>
+          <p>Kazı sonrası ölçüyü ekleyin. Her kesitte yapılan, kalan, fazla ve hakedişe giren kazı ayrı hesaplanır: proje çizgisinin dışına taşan kazı ödenmez.</p>
+          <ul>
+            <li>Hakediş kesitini Netcad KSE dosyası olarak yazar</li>
+            <li>Aplikasyon noktaları: NCN, CSV ve Excel</li>
+            <li>Ölçülen noktayı aplikasyon hedefiyle karşılaştırır</li>
+          </ul>
+        </div>
+        <figure class="ekran">
+          <button type="button" data-lightbox="assets/img/ekran/hakedis-kesiti.webp" data-alt="Enkesit görünümü: siyah arazi, proje kazı kesiti ve kazı sonrası ölçü çizgisi" data-caption="Siyah, proje ve kazı sonrası ölçü aynı kesitte. Kazı sonrası çizgisi örnektir.">
+            <img src="assets/img/ekran/hakedis-kesiti-k.webp" width="1000" height="430" loading="lazy" alt="Enkesit görünümü: siyah arazi, proje kazı kesiti ve kazı sonrası ölçü çizgisi">
+          </button>
+          <figcaption>Siyah, proje ve kazı sonrası ölçü aynı kesitte. Kazı sonrası çizgisi örnektir.</figcaption>
+        </figure>
+      </article>
     </div>
   </section>
 
-  <section id="ekran-goruntuleri" class="section-soft" aria-labelledby="galeri-baslik">
+  <section class="uc-boyut" aria-labelledby="uc-boyut-baslik">
     <div class="container">
-      <div class="section-head">
-        <span class="kicker">Ekran görüntüleri</span>
-        <h2 id="galeri-baslik">ProCAD ekranları</h2>
-        <p>Yeni şerit menüyü ve önceki sürümlerde örnek bir dere ıslahı projesinden alınan görüntüleri büyütmek için tıklayın.</p>
-      </div>
-      <div class="gallery">
-        <figure>
-          <button type="button" data-lightbox="assets/img/ekran/serit-022.png" data-alt="ProCAD Giriş sekmesindeki çizim ve düzenleme araçları" data-caption="Giriş sekmesinde çizim, sorgu ve düzenleme araçları. Dar pencerede fare tekerleğiyle şeridi kaydırabilirsiniz.">
-            <img src="assets/img/ekran/serit-022.png" width="1280" height="760" loading="lazy" alt="ProCAD şerit menüsü ve dört bölmeli çalışma alanı">
+      <h2 id="uc-boyut-baslik">Projeyi yapılmadan önce yerinde görün</h2>
+      <p>Arazi, şevin bittiği çizgiden tam kesilir; kanal, duvar ve su yerine oturur. Üstünde ölçü ve kesit alabilir, modeli tek dosya olarak müteahhide verebilirsiniz: ProCAD ve internet olmadan tarayıcıda açılır.</p>
+    </div>
+        <figure class="ekran">
+          <button type="button" data-lightbox="assets/img/ekran/koridor-3b.webp" data-alt="Üç boyutlu görünüm: gölgeli arazi içinde kazı şevleri ve proje kanalı" data-caption="3B görünüm: arazi modeli, kazı şevleri ve kanal.">
+            <img src="assets/img/ekran/koridor-3b.webp" srcset="assets/img/ekran/koridor-3b-k.webp 800w, assets/img/ekran/koridor-3b.webp 1920w" sizes="(max-width: 940px) 100vw, 100vw" width="1920" height="1000" loading="lazy" alt="Üç boyutlu görünüm: gölgeli arazi içinde kazı şevleri ve proje kanalı">
           </button>
-          <figcaption><strong>Yeni şerit menü</strong> — Kullanım ve Yardım en sağda.</figcaption>
         </figure>
-        <figure>
-          <button type="button" data-lightbox="assets/img/ekran/enkesit-dolgu-bolgesi.webp" data-alt="Enkesit görünümü: siyah arazi, kazı tip kesiti, kazı sonrası çizgisi ve taranmış taş dolgu bölgesi" data-caption="Enkesit: siyah arazi, kazı tip kesiti, örnek kazı sonrası çizgisi ve duvar arkası taş dolgu bölgesi.">
-            <img src="assets/img/ekran/enkesit-dolgu-bolgesi-k.webp" width="720" height="363" loading="lazy" alt="Enkesit görünümü: siyah arazi, kazı tip kesiti, kazı sonrası çizgisi ve taranmış taş dolgu bölgesi">
-          </button>
-          <figcaption><strong>Enkesit ve dolgu bölgesi</strong> — kazı alanı, taş dolgu ayrı kalem.</figcaption>
-        </figure>
-        <figure>
-          <button type="button" data-lightbox="assets/img/ekran/plan-guzergah.webp" data-alt="Plan görünümü: üçgen model, güzergâh, kırık noktaları ve kurp bilgileri" data-caption="Plan: üçgen arazi modeli, güzergâh (sarı), kırık noktaları ve kurp bilgileri, kesit çizgileri.">
-            <img src="assets/img/ekran/plan-guzergah-k.webp" width="720" height="363" loading="lazy" alt="Plan görünümü: üçgen model, güzergâh, kırık noktaları ve kurp bilgileri">
-          </button>
-          <figcaption><strong>Plan ve güzergâh</strong> — kırık noktaları, R / ∆ / T / L yazıları.</figcaption>
-        </figure>
-        <figure>
-          <button type="button" data-lightbox="assets/img/ekran/boy-profil.webp" data-alt="Boy profil görünümü: siyah arazi ve kırmızı kot, düşey noktalar ve eğimler" data-caption="Boy profil: siyah arazi ve kırmızı kot; kırmızı noktalar sürüklenerek düzenlenir.">
-            <img src="assets/img/ekran/boy-profil-k.webp" width="720" height="363" loading="lazy" alt="Boy profil görünümü: siyah arazi ve kırmızı kot, düşey noktalar ve eğimler">
-          </button>
-          <figcaption><strong>Boy profil</strong> — düşey noktalar ve eğimler.</figcaption>
-        </figure>
-        <figure>
-          <button type="button" data-lightbox="assets/img/ekran/kubaj-tablosu.webp" data-alt="Kübaj tablosu: km, kırmızı kot, kazı alanı, ara mesafe, kazı ve kümülatif hacim sütunları" data-caption="Kübaj tablosu ve Kübaj / Çıktı sekmesi: cetvel, paftalar, Netcad takımı, LandXML ve HEC-RAS çıktıları.">
-            <img src="assets/img/ekran/kubaj-tablosu-k.webp" width="720" height="363" loading="lazy" alt="Kübaj tablosu: km, kırmızı kot, kazı alanı, ara mesafe, kazı ve kümülatif hacim sütunları">
-          </button>
-          <figcaption><strong>Kübaj tablosu</strong> — her kesit, her değişiklikte güncel.</figcaption>
-        </figure>
-        <figure>
-          <button type="button" data-lightbox="assets/img/ekran/koridor-3b.webp" data-alt="3B koridor modeli: arazi yüzeyi, beton kanal, taş tahkimat ve kazı hacmi" data-caption="3B koridor: arazi, kanal yapı öğeleri ve kazı hacmi; OBJ ve DXF 3B olarak kaydedilir.">
-            <img src="assets/img/ekran/koridor-3b-k.webp" width="720" height="452" loading="lazy" alt="3B koridor modeli: arazi yüzeyi, beton kanal, taş tahkimat ve kazı hacmi">
-          </button>
-          <figcaption><strong>3B koridor</strong> — malzemeler ve hacimler.</figcaption>
-        </figure>
-        <figure>
-          <button type="button" data-lightbox="assets/img/ekran/pafta-duzeni.webp" data-alt="Pafta düzeni penceresi: A3 kâğıtta görüntü pencereleri ve antet" data-caption="Pafta düzeni: kâğıt, antet ve ölçekli görüntü pencereleri; PDF ya da DXF / DWG olarak kaydedilir.">
-            <img src="assets/img/ekran/pafta-duzeni-k.webp" width="720" height="440" loading="lazy" alt="Pafta düzeni penceresi: A3 kâğıtta görüntü pencereleri ve antet">
-          </button>
-          <figcaption><strong>Pafta düzeni</strong> — antet ve ölçekli pencereler.</figcaption>
-        </figure>
-        <figure>
-          <button type="button" data-lightbox="assets/img/ekran/brukner.webp" data-alt="Brückner diyagramı penceresi: kümülatif hacim eğrisi" data-caption="Brückner (kütle) diyagramı: kümülatif hacim, denge noktaları, taşınan hacim.">
-            <img src="assets/img/ekran/brukner-k.webp" width="720" height="458" loading="lazy" alt="Brückner diyagramı penceresi: kümülatif hacim eğrisi">
-          </button>
-          <figcaption><strong>Brückner diyagramı</strong> — denge ve taşıma.</figcaption>
-        </figure>
-        <figure>
-          <button type="button" data-lightbox="assets/img/ekran/rehber.webp" data-alt="Programın içindeki kullanım rehberi penceresi: solda içindekiler, sağda senaryo metni" data-caption="F1 ile açılan yerleşik kullanım rehberi: içindekiler ve arama. Aynı rehber bu sitede de var.">
-            <img src="assets/img/ekran/rehber-k.webp" width="720" height="471" loading="lazy" alt="Programın içindeki kullanım rehberi penceresi: solda içindekiler, sağda senaryo metni">
-          </button>
-          <figcaption><strong>Yerleşik rehber</strong> — F1, içindekiler ve arama.</figcaption>
-        </figure>
-      </div>
+  </section>
+
+  <section id="diger-araclar" aria-labelledby="diger-baslik">
+    <div class="container">
+      <div class="section-head"><h2 id="diger-baslik">Aynı programda bunlar da var</h2></div>
+      <dl class="tanimlar">
+        <div><dt>Pafta ve çıktı</dt><dd>DSİ kesit paftası şablonu, boy profil paftaları, lejantlı pafta düzeni ve A4'e sığan kesit. PDF, DXF, DWG ve Excel.</dd></div>
+        <div><dt>Hidrolik</dt><dd>Debiden kanal boyutlandırma, su yüzü profili, taşkın alanı, sulama boru hattı ve HEC-RAS geometri dosyası. Ön tasarım önerir, sonucu mühendis denetler.</dd></div>
+        <div><dt>Sanat yapıları ve metraj</dt><dd>Düşü, menfez ve duvar metrajı, Brückner diyagramı ve taşıma cetveli.</dd></div>
+        <div><dt>Kamulaştırma</dt><dd>Kadastro parsellerinden (GeoJSON, KML) kamulaştırma tablosu, irtifak ve ifraz.</dd></div>
+        <div><dt>Proje tanıt</dt><dd>Projecinin DWG, LandXML, KTB, PLX, KSP, KSE, LIS ve KUB dosyalarını birlikte okur, kübajı kendisi hesaplar ve projecinin tablosuyla km km karşılaştırır.</dd></div>
+        <div><dt>Paftadan güzergâh</dt><dd>PDF ya da CAD paftasından some tablosunu ve düşey profili okur; siz kontrol edince KTB olarak kaydeder. <a href="belgeler/basvuru.html#autoktb-ile-guzergah-olusturma">Adımları</a></dd></div>
+        <div><dt>Çizim ve düzenleme</dt><dd>Netcad alışkanlığına uygun komutlar, kısayollar ve nesne yakalama; blok, ölçü, tablo, dış referans ve katmanlar.</dd></div>
+        <div><dt>Revizyon ve teslim</dt><dd>Revizyonda değişen aplikasyon noktalarını bulur, sahaya gidecek dosyayı hazırlar. <a href="belgeler/saha-ve-teslim.html#revizyon-ve-aplikasyon">Saha kontrolü</a></dd></div>
+        <div><dt>Yapay zekâ asistanı</dt><dd>İşi yazarak anlatırsınız, hesabı ProCAD yapar; onaylamadığınız hiçbir şey projeye girmez. İsteğe bağlıdır ve ayrıca bir model hesabı gerekir. <a href="fiyat.html#asistan-kullanim">Nasıl kullanılır</a></dd></div>
+      </dl>
     </div>
   </section>
 
-  <section id="bicimler" aria-labelledby="bicim-baslik">
+  <section id="bicimler" class="section-soft" aria-labelledby="bicim-baslik">
     <div class="container">
       <div class="section-head">
-        <span class="kicker">Birlikte çalışma</span>
-        <h2 id="bicim-baslik">Netcad dosyalarıyla çalışır</h2>
-        <p>ProCAD, Netcad dosya biçimlerini okur ve yazar; işinizi yarıda bırakmadan iki program arasında gidip gelebilirsiniz.</p>
+        <h2 id="bicim-baslik">Netcad dosyalarınızla çalışır</h2>
+        <p>Netcad'deki işinizi ProCAD'e alıp geri verebilirsiniz. Her biçimin sınırı tabloda yazılıdır.</p>
       </div>
-      <div class="table-wrap">
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Dosya biçimleri tablosu">
         <table class="formats">
           <caption class="sr-only">Dosya biçimleri: okuma ve yazma desteği</caption>
           <thead><tr><th scope="col">Biçim</th><th scope="col">İçerik</th><th scope="col">Okuma</th><th scope="col">Yazma</th><th scope="col">Not</th></tr></thead>
@@ -290,52 +238,29 @@
           </tbody>
         </table>
       </div>
-      <p class="muted" style="margin-top:14px;font-size:.9rem">Programın yapamadıkları <a href="belgeler/sinirlar.html">Sınırlar</a> sayfasında tek tek yazılıdır.</p>
-    </div>
-  </section>
-
-  <section id="is-akisi" class="section-soft" aria-labelledby="akis-baslik">
-    <div class="container">
-      <div class="section-head">
-        <span class="kicker">İş akışı</span>
-        <h2 id="akis-baslik">Siyah alımdan hakedişe</h2>
-        <p>Sıra zorunlu değildir; geri dönüp güzergâhı değiştirdiğinizde sonraki adımlar kendiliğinden güncellenir.</p>
-      </div>
-      <ol class="flow">
-        <li><h3>Siyah alım</h3><p>NCN / TXT, NCZ, DWG / DXF ya da LAS / LAZ ölçünüzü okuyun.</p></li>
-        <li><h3>Arazi modeli</h3><p>Üçgenleri kurun, model karnesi ve denetimiyle temizleyin.</p></li>
-        <li><h3>Güzergâh</h3><p>KTB / LandXML okuyun ya da eksen çizin; km listesini verin.</p></li>
-        <li><h3>Kesit ve düşey</h3><p>Enkesitler, boy profil, kırmızı kot ve tip kesitler.</p></li>
-        <li><h3>Kübaj</h3><p>Cetvel, uyarılı kesitler, onaylayıp dondurma.</p></li>
-        <li><h3>Hakediş ve çıktı</h3><p>Kazı sonrası ölçü, hakediş kesiti, paftalar, Netcad takımı.</p></li>
-      </ol>
+      <p class="muted" style="margin:16px 0 0">Programın yapamadıkları <a href="belgeler/sinirlar.html">Sınırlar</a> sayfasında tek tek yazılıdır.</p>
     </div>
   </section>
 
   <section id="lisans-ozeti" aria-labelledby="lisans-baslik">
-    <div class="container">
+    <div class="container iki-sutun">
       <div class="section-head">
-        <span class="kicker">Lisans</span>
-        <h2 id="lisans-baslik">Önce deneyin, sonra bir kez alın</h2>
-        <p>Deneme sürümü tam sürümdür. Lisans etkinleştirmesi internetsiz yapılır; program bir lisans sunucusuna bağlanmaz.</p>
+        <h2 id="lisans-baslik">Bir kez alınır, süresi dolmaz</h2>
+        <p><a href="fiyat.html">Fiyatlar ve satın alma</a></p>
       </div>
-      <div class="stats">
-        <div class="stat"><div class="big">30 gün</div><div class="lbl">Ücretsiz deneme</div><p>İlk açılışta başlar; kayıt, e-posta ya da internet gerekmez.</p></div>
-        <div class="stat"><div class="big">5.000 TL</div><div class="lbl">+ KDV, süresiz lisans</div><p>Bir kez ödenir, süresi dolmaz. Ürün anahtarıyla en çok iki bilgisayarda etkinleştirilir.</p></div>
-        <div class="stat"><div class="big">2</div><div class="lbl">Bilgisayar</div><p>Bir ürün anahtarı en çok iki bilgisayarda (ör. masaüstü + dizüstü) çalışır.</p></div>
-        <div class="stat"><div class="big">0</div><div class="lbl">İnternet bağlantısı</div><p>İstek kodu / etkinleştirme kodu ile e-posta üzerinden etkinleştirme.</p></div>
-      </div>
-      <p class="center" style="margin-top:24px"><a href="fiyat.html">Fiyatlar ve satın alma →</a> &nbsp;·&nbsp; <a href="lisans.html">Lisans nasıl çalışır →</a></p>
+      <dl class="kosullar">
+        <div><dt>Deneme</dt><dd>30 gün, tam sürüm. İlk açılışta başlar.</dd></div>
+        <div><dt>Süresiz lisans</dt><dd><strong>5.000 TL + KDV</strong>, bir kez. 1.x sürümlerinin güncellemeleri dahildir.</dd></div>
+        <div><dt>Bilgisayar</dt><dd>Bir ürün anahtarı en çok iki bilgisayarda çalışır, örneğin masaüstü ve dizüstü.</dd></div>
+        <div><dt>İnternet</dt><dd>Etkinleştirme ve hesaplar için gerekmez. <a href="lisans.html">Lisans nasıl çalışır</a></dd></div>
+      </dl>
     </div>
   </section>
 
   <section id="sss" class="section-soft" aria-labelledby="sss-baslik">
-    <div class="container">
-      <div class="section-head">
-        <span class="kicker">Sık sorulanlar</span>
-        <h2 id="sss-baslik">Sorular ve yanıtlar</h2>
-      </div>
-      <div class="faq">
+    <div class="container iki-sutun">
+      <div class="section-head"><h2 id="sss-baslik">Sık sorulanlar</h2></div>
+<div class="faq">
         <details>
           <summary>Netcad'in yerine mi geçer?</summary>
           <div><p>ProCAD, dere ıslahı işinin kesit, kübaj ve hakediş kısmına odaklanır ve Netcad dosyalarıyla birlikte çalışır: NCZ, NCN, KTB, LIS, KSE, KSP, PLX okur; NCZ, KTB, LIS, KSE, KSP, PLX yazar. İdareye teslim etmeden önce sonuçları gerekirse Netcad ile doğrulayın; programın yapamadıkları <a href="belgeler/sinirlar.html">Sınırlar</a> sayfasında yazılıdır.</p></div>
@@ -376,16 +301,13 @@
     </div>
   </section>
 
-  <section aria-labelledby="son-cta">
+  <section class="kapanis" aria-labelledby="son-cta">
     <div class="container">
-      <div class="cta-band">
-        <h2 id="son-cta">Kendi projenizde deneyin</h2>
-        <p>30 gün boyunca bütün özellikler açık. Netcad dosyalarınızı okutun, kübajı karşılaştırın.</p>
-        <div class="hero-cta" style="margin:0">
-          <a class="btn btn-primary" href="indir.html">İndir — sürüm <span data-surum>0.99.44</span></a>
-          <a class="btn btn-ghost" href="belgeler/senaryolar.html">Senaryo A: Netcad dosyalarından proje</a>
-        </div>
+      <div>
+        <h2 id="son-cta">Bitmiş bir işinizle deneyin</h2>
+        <p>Netcad dosyalarınızı okutun, ProCAD'in kübajını elinizdeki cetvelle karşılaştırın. Adımlar <a href="belgeler/senaryolar.html">Senaryolar</a> sayfasında.</p>
       </div>
+      <a class="btn btn-primary" href="indir.html"><span>Sürüm <span data-surum>0.99.45</span> indir</span></a>
     </div>
   </section>
 </main>
@@ -396,10 +318,10 @@
     <div class="footer-grid">
       <div>
         <a class="brand" href="index.html"><img src="assets/img/icon-192.png" width="32" height="32" alt=""><span>ProCAD</span></a>
-        <p class="muted" style="margin-top:10px">Dere ıslahı ve taşkın koruma projeleri için arazi modeli, güzergâh, enkesit, kübaj ve hakediş kesiti. Windows masaüstü programı.</p>
+        <p class="tanitim">Dere ıslahı ve taşkın koruma projeleri için arazi modeli, güzergâh, enkesit, kübaj ve hakediş kesiti. Windows masaüstü programı.</p>
       </div>
       <div>
-        <h2>Ürün</h2>
+        <h2>Program</h2>
         <ul>
           <li><a href="index.html#ozellikler">Özellikler</a></li>
           <li><a href="index.html#bicimler">Dosya biçimleri</a></li>
@@ -419,7 +341,7 @@
         </ul>
       </div>
       <div>
-        <h2>Kurumsal</h2>
+        <h2>Destek ve koşullar</h2>
         <ul>
           <li><a href="lisans.html">Lisans</a></li>
           <li><a href="soru-cevap.html">Soru-Cevap</a></li>
@@ -435,5 +357,6 @@
   </div>
 </footer>
 <!-- ALT:BITIR -->
+<script src="assets/js/kesit.js?v=0.99.45"></script>
 </body>
 </html>

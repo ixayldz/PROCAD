@@ -22,10 +22,10 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/icon-32.png">
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
-<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="stylesheet" href="../assets/css/site.css?v=0.99.45">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.44" defer></script>
-<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/config.js?v=0.99.45" defer></script>
+<script src="../assets/js/site.js?v=0.99.45" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
 <body>
@@ -36,7 +36,6 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.44</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -46,7 +45,6 @@
       <a href="../kullanim.html">Kullanım</a>
       <a href="../belgeler/index.html" aria-current="page">Belgeler</a>
       <a href="../fiyat.html">Fiyatlar</a>
-      <a href="../lisans.html">Lisans</a>
       <a href="../soru-cevap.html">Soru-Cevap</a>
       <a href="../iletisim.html">İletişim</a>
       <a class="btn btn-primary btn-sm" href="../indir.html">İndir</a>
@@ -110,7 +108,7 @@
 </tr>
 <tr>
 <td>Şerit menü</td>
-<td>Sekmeler Netcad 8.5 sırasıyla: <strong>Giriş, Düzenle, Araçlar, Detaylar, Görünüm</strong>, ardından ProCAD modülleri <strong>Arazi Modeli, Güzergâh / Kesit, Kübaj / Çıktı, Hidrolik, Kadastro, Yardım, Kullanım</strong>. Grup ve düğme adları Netcad'deki gibidir (Çizim Araçları, Sorgu Araçları, Limit Bul, Alan Sor, Cetvel, Tabaka Değiştir, Uzat/Kes …). En sağdaki <strong>Kullanım</strong> sekmesi bu rehberi ayrı pencerede açar: <strong>Kullanım rehberi</strong> düğmesi, <strong>F1</strong> tuşu ya da <code>KULLANIM</code> (<code>REHBER</code>) komutu; <strong>Başlarken, Senaryolar, Komut listesi, Kısayollar, Sorun giderme, Sınırlar</strong> düğmeleri doğrudan o bölüme gider (<code>KULLANIM KISAYOLLAR</code> gibi komutla da). Rehber penceresinde solda içindekiler, üstte arama kutusu vardır (Enter / F3 sonraki eşleşme, Shift+Enter önceki). Her sekmede adı altta yazan gruplar vardır. Sekmeye çift tıklayınca şerit daralır, yine çift tıklayınca açılır</td>
+<td>Sekmeler Netcad 8.5 sırasıyla: <strong>Giriş, Düzenle, Araçlar, Detaylar, Görünüm</strong>, ardından ProCAD modülleri <strong>Arazi Modeli (ProSurf), Güzergâh / Kesit (ProKesit), Kübaj / Çıktı, Hidrolik, Kadastro, Yardım, Kullanım</strong>. Grup ve düğme adları Netcad'deki gibidir (Çizim Araçları, Sorgu Araçları, Limit Bul, Alan Sor, Cetvel, Tabaka Değiştir, Uzat/Kes …). En sağdaki <strong>Kullanım</strong> sekmesi bu rehberi ayrı pencerede açar: <strong>Kullanım rehberi</strong> düğmesi, <strong>F1</strong> tuşu ya da <code>KULLANIM</code> (<code>REHBER</code>) komutu; <strong>Başlarken, Senaryolar, Komut listesi, Kısayollar, Sorun giderme, Sınırlar</strong> düğmeleri doğrudan o bölüme gider (<code>KULLANIM KISAYOLLAR</code> gibi komutla da). Rehber penceresinde solda içindekiler, üstte arama kutusu vardır (Enter / F3 sonraki eşleşme, Shift+Enter önceki). Her sekmede adı altta yazan gruplar vardır. Sekmeye çift tıklayınca şerit daralır, yine çift tıklayınca açılır</td>
 </tr>
 <tr>
 <td><strong>ProCAD menüsü</strong></td>
@@ -496,8 +494,8 @@
 <p><strong>Etkinleştirme (internetsiz):</strong></p>
 <ol>
 <li><strong>Yardım → Lisans…</strong> penceresini açın (deneme bittiyse açılışta kendisi gelir).</li>
-<li>Satın alırken verilen <strong>ürün anahtarını</strong> yazın: <code>PRCD-XXXXX-XXXXX-XXXXX-XXXXX</code>. Yanlış yazılırsa pencere hemen söyler (O yerine 0, I/L yerine 1 yazmak sorun değildir).</li>
-<li>Altta oluşan <strong>İstek kodunu</strong> <strong>Kopyala</strong> ile alın ve <code>destek@procad-ai.com</code> adresine e-posta ile gönderin. Kodda ürün anahtarı, bilgisayar adı ve donanım özetleri vardır; başka kişisel bilgi yoktur.</li>
+<li><strong>İstek kodu</strong> kutusu dolu gelir. <strong>Kopyala</strong> ile alın ve <code>destek@procad-ai.com</code> adresine e-posta ile gönderin. Kodda bilgisayar adı, donanım özetleri ve yazdıysanız ürün anahtarı vardır; başka kişisel bilgi yoktur.
+Size <code>PRCD-XXXXX-XXXXX-XXXXX-XXXXX</code> biçiminde bir <strong>ürün anahtarı</strong> verildiyse kopyalamadan önce altındaki kutuya yazın, koda eklenir. Yanlış yazılırsa pencere hemen söyler (O yerine 0, I/L yerine 1 yazmak sorun değildir).</li>
 <li>Gelen <strong>Etkinleştirme kodunu</strong> (<code>-----BEGIN PROCAD LISANS-----</code> ile başlayan bloğun tamamı) kutuya yapıştırın ya da gelen <code>.lic</code> dosyasını <strong>Dosyadan yükle (.lic)…</strong> ile seçin, <strong>Etkinleştir</strong>'e basın.</li>
 </ol>
 <p><strong>Lisansın süresi.</strong> Satılan lisans süresizdir: bir kez etkinleştirilir, süresi dolmaz; 1.x sürümlerinin güncellemeleri dahildir. Lisans penceresinde türü ve müşteri adı görünür.</p>
@@ -505,7 +503,7 @@
 <p>Lisans <code>%ProgramData%\ProCAD\license.lic</code> dosyasına (yazılamazsa <code>%LOCALAPPDATA%\ProCAD\license.lic</code>) kaydedilir. Bir ürün anahtarı <strong>en çok 2 bilgisayarda</strong> (örneğin masaüstü + dizüstü) etkinleştirilebilir; her bilgisayar kendi istek kodunu gönderir.</p>
 <p><strong>Bilgisayar değişince:</strong> lisans bilgisayarın üç parçasına bağlıdır (Windows kimliği, anakart, sistem diski); ikisi aynı kaldıkça lisans çalışır. Yalnızca diski değiştirmek ya da anakartı değiştirmek lisansı bozmaz. Yeni bilgisayar, Windows'un yeniden kurulması ya da anakart + disk birlikte değişirse program yeniden denemeye/kilitli duruma düşer: <strong>Yardım → Lisans…</strong> penceresinden yeni istek kodunu gönderin ve eski bilgisayarın artık kullanılmayacağını yazın; eski bilgisayarın hakkı iptal edilip yeni etkinleştirme kodu verilir.</p>
 
-<nav class="pager" aria-label="Önceki ve sonraki sayfa"><a class="prev" href="index.html"><small>← Önceki</small>Belgeler</a><a class="next" href="senaryolar.html"><small>Sonraki →</small>Senaryolar</a></nav>
+<nav class="pager" aria-label="Önceki ve sonraki sayfa"><a class="prev" href="index.html"><small>Önceki</small>Belgeler</a><a class="next" href="senaryolar.html"><small>Sonraki</small>Senaryolar</a></nav>
   </main>
 </div>
 
@@ -515,10 +513,10 @@
     <div class="footer-grid">
       <div>
         <a class="brand" href="../index.html"><img src="../assets/img/icon-192.png" width="32" height="32" alt=""><span>ProCAD</span></a>
-        <p class="muted" style="margin-top:10px">Dere ıslahı ve taşkın koruma projeleri için arazi modeli, güzergâh, enkesit, kübaj ve hakediş kesiti. Windows masaüstü programı.</p>
+        <p class="tanitim">Dere ıslahı ve taşkın koruma projeleri için arazi modeli, güzergâh, enkesit, kübaj ve hakediş kesiti. Windows masaüstü programı.</p>
       </div>
       <div>
-        <h2>Ürün</h2>
+        <h2>Program</h2>
         <ul>
           <li><a href="../index.html#ozellikler">Özellikler</a></li>
           <li><a href="../index.html#bicimler">Dosya biçimleri</a></li>
@@ -538,7 +536,7 @@
         </ul>
       </div>
       <div>
-        <h2>Kurumsal</h2>
+        <h2>Destek ve koşullar</h2>
         <ul>
           <li><a href="../lisans.html">Lisans</a></li>
           <li><a href="../soru-cevap.html">Soru-Cevap</a></li>

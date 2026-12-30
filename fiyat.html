@@ -22,10 +22,10 @@
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/img/icon-32.png">
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
-<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/site.css?v=0.99.45">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="assets/js/config.js?v=0.99.44" defer></script>
-<script src="assets/js/site.js" defer></script>
+<script src="assets/js/config.js?v=0.99.45" defer></script>
+<script src="assets/js/site.js?v=0.99.45" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
 <body>
@@ -36,7 +36,6 @@
     <a class="brand" href="index.html" aria-label="ProCAD ana sayfa">
       <img src="assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.44</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -46,7 +45,6 @@
       <a href="kullanim.html">Kullanım</a>
       <a href="belgeler/index.html">Belgeler</a>
       <a href="fiyat.html" aria-current="page">Fiyatlar</a>
-      <a href="lisans.html">Lisans</a>
       <a href="soru-cevap.html">Soru-Cevap</a>
       <a href="iletisim.html">İletişim</a>
       <a class="btn btn-primary btn-sm" href="indir.html">İndir</a>
@@ -70,8 +68,8 @@
   <section style="padding-top:48px" aria-labelledby="planlar">
     <div class="container">
       <h2 id="planlar" class="sr-only">Program ve asistan fiyatları</h2>
-      <div class="grid grid-3">
-        <article class="card plan">
+      <div class="planlar">
+        <article class="plan">
           <h3>ProCAD programı</h3>
           <div class="price">5.000 TL <small>+ KDV</small></div>
           <p class="per">Bir kez ödenir, süresiz lisans</p>
@@ -84,7 +82,7 @@
           </ul>
           <div class="acts"><a class="btn btn-primary" href="#satin-al">Nasıl alınır</a><a class="btn btn-ghost" href="indir.html">Ücretsiz dene</a></div>
         </article>
-        <article class="card plan">
+        <article class="plan">
           <h3>Asistan Plus <span class="tag">Yakında</span></h3>
           <div class="price">500 TL <small>+ KDV / ay</small></div>
           <p class="per">Ayda 500 soru hakkı</p>
@@ -97,7 +95,7 @@
           </ul>
           <div class="acts"><a class="btn btn-ghost" href="#uyelik">Nasıl işleyecek</a></div>
         </article>
-        <article class="card plan">
+        <article class="plan">
           <h3>Asistan Pro <span class="tag">Yakında</span></h3>
           <div class="price">1.500 TL <small>+ KDV / ay</small></div>
           <p class="per">Ayda 200 soru hakkı</p>
@@ -124,7 +122,7 @@
         <li><strong>Önce deneyin.</strong> <a href="indir.html">Programı indirin</a>; 30 gün boyunca bütün özellikleri açıktır. Kayıt ya da kart bilgisi istenmez.</li>
         <li><strong>Bize yazın.</strong> <a href="mailto:destek@procad-ai.com?subject=ProCAD%20lisans%C4%B1%20almak%20istiyorum">destek@procad-ai.com</a> adresine adınızı, varsa firmanızı ve kaç lisans istediğinizi yazın. Ödeme bilgisi e-postayla gelir.</li>
         <li><strong>Ödemeyi yapın.</strong> Lisans 5.000 TL + KDV, bir kez. Ödemeden sonra <strong>ürün anahtarınız</strong> e-postanıza gönderilir.</li>
-        <li><strong>İstek kodunu gönderin.</strong> Programda <strong>Yardım → Lisans…</strong> penceresini açın, ürün anahtarını yazın, altta oluşan istek kodunu <em>Kopyala</em> ile alıp aynı adrese gönderin.</li>
+        <li><strong>İstek kodunu gönderin.</strong> Programda <strong>Yardım → Lisans…</strong> penceresini açın. İstek kodu hazır gelir; ürün anahtarınızı altındaki kutuya yazın, kodu <em>Kopyala</em> ile alıp aynı adrese gönderin.</li>
         <li><strong>Etkinleştirin.</strong> Gelen etkinleştirme kodunu aynı pencereye yapıştırıp <em>Etkinleştir</em>'e basın. İkinci bilgisayarınız için aynı anahtarla 4. ve 5. adımı yineleyin.</li>
       </ol>
       <p>Denemede hazırladığınız projeler olduğu gibi kalır; programı yeniden kurmanız gerekmez. Bilgisayar değişikliği ve diğer ayrıntılar <a href="lisans.html">Lisans</a> sayfasındadır.</p>
@@ -159,7 +157,6 @@
   <section class="section-soft" aria-labelledby="asistan-kullanim">
     <div class="container">
       <div class="section-head">
-        <span class="kicker">Asistan</span>
         <h2 id="asistan-kullanim">Asistanı kullanmak için ne yapmalıyım?</h2>
         <p>Asistan için internet bağlantısı gerekir. Bugün kendi hesabınızla, üyelikler açılınca doğrudan ProCAD üyeliğiyle kullanılır.</p>
       </div>
@@ -167,7 +164,7 @@
         <div class="card">
           <h3 id="bugun">Bugün: kendi hesabınızla</h3>
           <p>Bir model hizmetinde hesap açar, oradan aldığınız anahtarı programa yazarsınız. Kullandığınız kadarını o hizmete ödersiniz; ProCAD ayrıca ücret almaz.</p>
-          <ol class="steps" style="margin-top:16px">
+          <ol class="steps">
             <li><a href="https://openrouter.ai/settings/keys" rel="noopener">openrouter.ai</a> adresinde hesap açın, bakiye yükleyin ve bir anahtar oluşturun. Anahtara küçük bir harcama sınırı koymanızı öneririz.</li>
             <li>ProCAD'de <strong>Yardım → Genel Ayarlar</strong> içinde <strong>Yapay zekâ</strong> bölümünü açın. Bağlantı olarak <strong>OpenRouter</strong>, model olarak <strong>Qwen4 35B</strong> seçin ve anahtarı yapıştırın.</li>
             <li><strong>Çizim ve AutoKTB testi</strong> düğmesiyle bağlantıyı deneyin, sonra <strong>Tamam</strong> deyin.</li>
@@ -178,7 +175,7 @@
         <div class="card">
           <h3 id="uyelik">Üyelikler açılınca: Plus ve Pro <span class="tag">Yakında</span></h3>
           <p>Anahtar, başka hesap ya da ayar gerekmeyecek; her şey programın içinden yapılacak.</p>
-          <ol class="steps" style="margin-top:16px">
+          <ol class="steps">
             <li><strong>Asistan</strong>'ı açıp <strong>Kayıt ol</strong> deyin: ad soyad, e-posta ve şifre. E-postanıza gelen 6 haneli kodu yazın.</li>
             <li>Oturum açın. 30 ücretsiz deneme sorunuz hemen başlar (bir bilgisayarda bir kez).</li>
             <li>Beğenirseniz profil sayfanızdan <strong>Plus üyelik al</strong> ya da <strong>Pro üyelik al</strong> deyin. Ödeme bilgisi e-postanıza gelir.</li>
@@ -186,14 +183,13 @@
           </ol>
         </div>
       </div>
-      <p class="center" style="margin-top:28px"><a href="belgeler/basvuru.html#yapay-zeka-asistani-asistan-sekmesi-ya-da-ctrl-bosluk">Asistanla neler yapılır: kullanım kılavuzu →</a></p>
+      <p style="margin:28px 0 0"><a href="belgeler/basvuru.html#yapay-zeka-asistani-asistan-sekmesi-ya-da-ctrl-bosluk">Asistanla neler yapılır</a></p>
     </div>
   </section>
 
   <section aria-labelledby="fiyat-sss">
     <div class="container">
       <div class="section-head">
-        <span class="kicker">Sık sorulanlar</span>
         <h2 id="fiyat-sss">Fiyat ve üyelik soruları</h2>
       </div>
       <div class="faq">
@@ -218,7 +214,7 @@
           <div><p>Yazdığınız istek, asistanın okuduğu proje bilgileri ve eklediğiniz belge sayfaları yanıt için model hizmetine gider. Hakediş, fiyat ve kişisel bilgi içeren belgeleri eklemeyin. Ayrıntı <a href="gizlilik.html">Gizlilik</a> sayfasındadır.</p></div>
         </details>
       </div>
-      <p class="muted center" style="margin-top:28px;font-size:.88rem">Claude, Anthropic'in; Qwen, Alibaba'nın; DeepSeek ve OpenRouter kendi sahiplerinin markasıdır. ProCAD bağımsız bir yazılımdır, bu şirketlerle ortaklığı yoktur.</p>
+      <p class="muted" style="margin:28px 0 0;max-width:50rem">Claude, Anthropic'in; Qwen, Alibaba'nın; DeepSeek ve OpenRouter kendi sahiplerinin markasıdır. ProCAD bağımsız bir yazılımdır, bu şirketlerle ortaklığı yoktur.</p>
     </div>
   </section>
 </main>
@@ -229,10 +225,10 @@
     <div class="footer-grid">
       <div>
         <a class="brand" href="index.html"><img src="assets/img/icon-192.png" width="32" height="32" alt=""><span>ProCAD</span></a>
-        <p class="muted" style="margin-top:10px">Dere ıslahı ve taşkın koruma projeleri için arazi modeli, güzergâh, enkesit, kübaj ve hakediş kesiti. Windows masaüstü programı.</p>
+        <p class="tanitim">Dere ıslahı ve taşkın koruma projeleri için arazi modeli, güzergâh, enkesit, kübaj ve hakediş kesiti. Windows masaüstü programı.</p>
       </div>
       <div>
-        <h2>Ürün</h2>
+        <h2>Program</h2>
         <ul>
           <li><a href="index.html#ozellikler">Özellikler</a></li>
           <li><a href="index.html#bicimler">Dosya biçimleri</a></li>
@@ -252,7 +248,7 @@
         </ul>
       </div>
       <div>
-        <h2>Kurumsal</h2>
+        <h2>Destek ve koşullar</h2>
         <ul>
           <li><a href="lisans.html">Lisans</a></li>
           <li><a href="soru-cevap.html">Soru-Cevap</a></li>

@@ -22,10 +22,10 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/icon-32.png">
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
-<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="stylesheet" href="../assets/css/site.css?v=0.99.45">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.44" defer></script>
-<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/config.js?v=0.99.45" defer></script>
+<script src="../assets/js/site.js?v=0.99.45" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
 <body>
@@ -36,7 +36,6 @@
     <a class="brand" href="../index.html" aria-label="ProCAD ana sayfa">
       <img src="../assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.44</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -46,7 +45,6 @@
       <a href="../kullanim.html">Kullanım</a>
       <a href="../belgeler/index.html" aria-current="page">Belgeler</a>
       <a href="../fiyat.html">Fiyatlar</a>
-      <a href="../lisans.html">Lisans</a>
       <a href="../soru-cevap.html">Soru-Cevap</a>
       <a href="../iletisim.html">İletişim</a>
       <a class="btn btn-primary btn-sm" href="../indir.html">İndir</a>
@@ -629,9 +627,9 @@
 <li>Dış referans yerleştirilirken önizleme yoktur; <strong>yeniden yükleme geri alınmaz</strong> (dosyadaki değişiklik çizim düzenlemesi sayılmaz).</li>
 </ul>
 <h3 id="3b-koridor-modeli-ve-nokta-bulutu">3B koridor modeli ve nokta bulutu<a class="anchor" href="#3b-koridor-modeli-ve-nokta-bulutu" aria-label="Bu başlığa bağlantı">#</a></h3>
-<p><strong>Koridor modeli (Araçlar → 3D → Koridor modeli, komut KORIDOR3B).</strong> 3B görünümün katı model kipidir: ardışık kesitler arasında <strong>kapalı katılar</strong> kurulur. Seçenekler pencerenin üstündeki kutulardadır:</p>
+<p><strong>Koridor modeli (Araçlar → 3D → Koridor modeli, komut KORIDOR3B).</strong> 3B görünümün katı model kipidir: ardışık kesitler arasında <strong>kapalı katılar</strong> kurulur. Seçenekler sağ paneldedir:</p>
 <ul>
-<li><strong>Koridor modeli:</strong> kip açık / kapalı. <strong>Yapı öğeleri:</strong> tip kesitin beton, taş tahkimat ve kaplama öğeleri (malzemeye göre renk: beton gri, taş kahve, diğer kum rengi). <strong>Kazı hacmi:</strong> siyah ile proje çizgisi arasındaki kazı, saydam turuncu (varsayılan kapalı). <strong>Su yüzü:</strong> taşkın hesabındaki su kotu ve ıslak genişlik (kanal tanımı ve debi gerekir). <strong>Sanat yapıları:</strong> düşü, menfez, brit, geçiş ölçülerinden yalın kutular.</li>
+<li><strong>Koridor modeli:</strong> kip açık / kapalı. <strong>Yapı öğeleri:</strong> tip kesitin beton, taş tahkimat ve kaplama öğeleri (malzemeye göre renk: beton ve taş gri, diğer kum rengi). <strong>Kazı hacmi:</strong> siyah ile proje çizgisi arasındaki kazı, saydam turuncu (varsayılan kapalı). <strong>Su yüzü:</strong> taşkın hesabındaki su kotu ve ıslak genişlik (kanal tanımı ve debi gerekir). <strong>Sanat yapıları:</strong> düşü, menfez, brit, geçiş ölçülerinden yalın kutular.</li>
 <li>Sol üstteki <strong>Malzemeler</strong> tablosu her malzemeyi rengiyle ve kapalı katılarda <strong>hacmiyle</strong> (m³) gösterir; su yüzünde şerit sayısı yazar.</li>
 <li><strong>OBJ olarak kaydet…</strong> (+ <code>.mtl</code>; Blender, CloudCompare, SketchUp açar; koordinatlar yerel başlangıca kaydırılır, başlangıç dosyanın başında yazar) ve <strong>DXF 3B…</strong> (her üçgen bir <code>3DFACE</code>, malzeme başına <code>KORIDOR_…</code> katmanı; AutoCAD 2000 ya da 2010 sürümü seçilir). <strong>Dışa aktarma gerçek kotlarla yapılır, düşey abartıdan etkilenmez</strong>; seçili öğelerle yazılır.</li>
 <li><strong>Kesintisiz kabuk:</strong> bir yapı öğesi (aynı ad ve köşe sayısı) ardışık kesitlerde sürdükçe tek kapalı kabuktur; kesitlerde ortak köşeler paylaşılır, arada kapak yoktur. Kurpsuz kırıkta kesit iki kolun açıortayındadır (gönye; öğe kalınlığı korunur). Ekranda normaller kırışık açısıyla hesaplanır (kurpta yumuşak, öğe köşelerinde keskin): eski sürümdeki kesit kesit bant / basamak görüntüsü yoktur. Tip kesit değişen yerde kabuk kapanır, yenisi başlar. Görünen basamaklar düşey profildeki gerçek düşülerdir.</li>
@@ -644,7 +642,7 @@
 <li><strong>Zemin seçimi:</strong> <strong>Otomatik</strong> (dosyada sınıf 2 varsa onu kullanır, yoksa filtre uygular), <strong>Filtre</strong> (sınıfa bakmadan zemini süzer) ya da <strong>Sınıflar</strong> (aşağıdaki sınıf süzgeci). <strong>Filtre ayarları:</strong> hücre 1 m, eğim %25, pencere 16 m, yükseklik eşiği 0,4 m (varsayılanlar).</li>
 <li><strong>Pencere:</strong> dosya bilgisi (sürüm, biçim, nokta sayısı, kutu); <strong>sınıf süzgeci</strong> (varsayılan 2 Zemin; ayrıca 1, 3, 4, 5, 6, 9); <strong>ızgara aralığı</strong> (seyreltme: her hücrede <strong>en alçak nokta</strong> kalır; önerilen 0.5–5 m, varsayılan 1; 0: seyreltme yok); isteğe bağlı <strong>eksen koridoruyla kırp ± m</strong>; <strong>en uzun üçgen kenarı</strong>. Sınıflanmamış bulutta Otomatik kip filtreyi kullanır; yine de bitki ve bina tümüyle ayıklanmayabilir, model denetlenmelidir.</li>
 <li><strong>Ne yapılacağı:</strong> <strong>Siyah arazi olarak kur</strong> (mevcut durum), <strong>Kazı sonrası olarak kur</strong> (yapılan / kalan / aşırı kazı sütunları dolar), <strong>Ek alım olarak kur</strong> (üçüncü ve sonraki uçuşlar: siyah ve kazı sonrası değişmez, yüzey ek ölçü yüzeylerine eklenir) ya da <strong>Yalnız 3B'de göster</strong>. Hacim hesabı, Alımları karşılaştır ve Ek ölçü yüzeyleri pencerelerinden LAS / LAZ seçilince aynı pencere tek düğmeyle (<strong>Yüzeyi kur</strong>) açılır.</li>
-<li>Sınırlar: seyreltmesiz okumada en çok 20 milyon nokta; 3B görünümde en çok 2 milyon nokta gösterilir. <strong>Nokta bulutu projeye kaydedilmez:</strong> proje kapanınca 3B'deki bulut gider (kurulan arazi modeli kalır); gerekirse dosyayı yeniden okutun.</li>
+<li>Sınırlar: seyreltmesiz okumada en çok 20 milyon nokta; 3B görünümde en çok 5 milyon nokta gösterilir (yalın çizimde 2 milyon). <strong>Nokta bulutu projeye kaydedilmez:</strong> proje kapanınca 3B'deki bulut gider (kurulan arazi modeli kalır); gerekirse dosyayı yeniden okutun.</li>
 <li><strong>3B'de:</strong> bulut yüklüyse 3B görünümde &quot;Nokta bulutu&quot; kutusu ve renk seçimi (&quot;Sınıfa göre&quot;, &quot;Kota göre&quot;, &quot;Dosya rengi (RGB)&quot;) çıkar.</li>
 </ul>
 <h3 id="ek-olcu-yuzeyleri-arazi-modeli-kazi-sonrasi-ek-olcu-yuzeyler">Ek ölçü yüzeyleri (Arazi Modeli → Kazı sonrası ▾ → Ek ölçü yüzeyleri…, komut: YUZEYLER)<a class="anchor" href="#ek-olcu-yuzeyleri-arazi-modeli-kazi-sonrasi-ek-olcu-yuzeyler" aria-label="Bu başlığa bağlantı">#</a></h3>
@@ -1192,16 +1190,19 @@
 <li>Yapı ölçüleri <strong>Sanat yapıları</strong> penceresinden değişir. Plan, profil ve 3B görünüm aynı ölçüleri kullanır.</li>
 </ul>
 <h3 id="3b-gorunum-araclar-3d-3b-gorunum-komut-3b">3B görünüm (Araçlar → 3D → 3B görünüm, komut: 3B)<a class="anchor" href="#3b-gorunum-araclar-3d-3b-gorunum-komut-3b" aria-label="Bu başlığa bağlantı">#</a></h3>
-<p>Arazi modeli ve etkin eksenin kanalı üç boyutlu gösterilir: arazi kota göre renkli (alçak yeşil, yüksek açık), kanal proje kesitlerinden örülür (ardışık proje kesitleri arasında yüzey).</p>
+<p>Arazi modeli ve etkin eksenin projesi güneş ışığı ve gölgeleriyle üç boyutlu gösterilir. Arazi kazı şevinin arazide bittiği çizgiden tam kesilir; şev, palye ve kanal ardışık kesitlerin noktalarından örülür.</p>
 <ul>
-<li><strong>Fare:</strong> sol tuşla sürükle döndürür, orta tuşla sürükle kaydırır, tekerlek yakınlaştırır.</li>
-<li><strong>Düşey abartı</strong> (1–10): kotları büyütür. <strong>Arazi</strong> ve <strong>Kanal</strong> kutuları ikisini ayrı ayrı açıp kapar. Kanal açıkken kanalın planda kapladığı şeritte arazi çizilmez (kazıda arazi kanalın üstünü örtmesin).</li>
-<li><strong>Sığdır</strong> kamerayı başa alır, <strong>Üstten</strong> kuşbakışı yapar, <strong>Görüntüyü kaydet…</strong> çizim alanını PNG olarak yazar.</li>
-<li><strong>Büyük model:</strong> arazi 400 000 üçgenden fazlaysa yalnız eksenin iki yanında 400 m'lik şerit çizilir (üçgen sayısı sınıra inene kadar şerit yarıya indirilir); alt çubukta &quot;eksenin ... m çevresi; model ... üçgen&quot; yazar.</li>
+<li><strong>Fare:</strong> sol tuşla sürükle döndürür, sağ ya da orta tuşla sürükle kaydırır, tekerlek imlecin gösterdiği yere yaklaşır.</li>
+<li><strong>Tıklanan yer:</strong> km, eksene uzaklık (sağ / sol) ve kot yazar; imlecin altındaki yer sağ altta sürekli görünür.</li>
+<li><strong>Üst satır:</strong> kamera düğmeleri, Km'ye git, Göz, Uçuş, <strong>Ölç</strong> (yatay ve eğik uzunluk, kot farkı, eğim, toplam; sağ tık bitirir, Esc siler), <strong>Kesit al</strong> (iki tık: siyah, proje ve kazı sonrası üst üste; Excel ve DXF), Dört görünüm, Proje ağacı, Ayarlar.</li>
+<li><strong>Sağ panel:</strong> Göster (arazi, kanal, km yazıları, koridor modeli), Zemin (yüzey, renk, doku, eşyükselti, düşey abartı), Çevre (çevre zemini, ışık, çizim kalitesi), Km aralığı (ilerleme ve imalat takvimiyle), Kaydet.</li>
+<li><strong>Tarayıcı dosyası (HTML)…</strong> görünen sahneyi tek dosyaya yazar: ProCAD ve internet olmadan tarayıcıda açılır, döndürülür, uçulur, ölçülür. Google, Esri ve HBB görüntüsü dosyaya konmaz (arazi kot renkli yazılır).</li>
+<li><strong>Büyük model:</strong> arazi 3 milyon üçgenden fazlaysa (yalın çizimde 400 000) yalnız eksenin çevresi çizilir; alt çubukta &quot;eksenin ... m çevresi; model ... üçgen&quot; yazar.</li>
+<li><strong>Yalın çizim:</strong> Microsoft Edge WebView2 ya da ekran kartı desteği yoksa pencere gölgesiz ve eşyükseltisiz çalışır; neden alt çubukta yazar.</li>
 <li>Kanal için güzergâh ve tip kesit gerekir; yoksa alt çubukta &quot;kanal yok&quot; yazar. Arazisi hazır siyah kesit (KSE) olan projede yalnız kanal gösterilir.</li>
 <li><strong>Koridor modeli</strong> (Araçlar → 3D → Koridor modeli, komut KORIDOR3B) aynı pencerenin katı model kipidir (yapı öğeleri, kazı hacmi, su yüzü, OBJ / DXF 3B çıktı); LAS nokta bulutu yüklüyse &quot;Nokta bulutu&quot; kutusu da çıkar. Ayrıntı: &quot;3B koridor modeli ve nokta bulutu&quot;.</li>
 <li><strong>Çevre zemini</strong> (ölçülen arazinin çevresine 200 / 500 / 1000 m yaklaşık zemin) kotu: <strong>Tahmin (kenardan)</strong>, <strong>Yükseklik modeli (Copernicus 30 m)</strong> ya da <strong>Dosyadan yükseklik modeli…</strong> (GeoTIFF). Copernicus DEM GLO-30 (AWS Açık Veri, <code>copernicus-dem-30m</code>) karolarının yalnız gereken parçaları HTTP aralık istekleriyle indirilir, <code>%LOCALAPPDATA%\ProCAD\yukseklik-onbellek</code> altında saklanır (sınır: altlık önbelleğiyle aynı MB), sonra internetsiz çalışır; ilerleme alt çubukta, <strong>Esc</strong> bırakır; karo yoksa (deniz) kenardan tahmin. Yüzey modelidir (DSM: bina, ağaç dahil), kotlar EGM2008: model kenarındaki ortalama farka göre kaydırılır (uçtaki %10'lar atılır), ilk 50 m kenar tahminiyle harmanlanır. Projeksiyon gerekir (tanımsızsa sorulur). Kullanıldığında lisans yazısı (&quot;produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved&quot;) telif kutusunda ve kaydedilen PNG'de görünür.</li>
-<li><strong>Sunum içindir, ölçü alınmaz.</strong> Pencere açıldığı andaki projenin görüntüsüdür; sonradan değişiklik yapınca kendiliğinden yenilenmez: pencereyi kapatıp yeniden açın.</li>
+<li>Buradaki ölçü ve kesit ekrandaki modelden alınır, bakmak içindir; kübaj ve hakediş kendi hesabından gelir. Projedeki değişiklik açık pencereye kendiliğinden yansır.</li>
 </ul>
 <h3 id="olcme-ve-sorgu-araclari-giris-sorgu-yakalama-f3">Ölçme ve sorgu araçları (Giriş → Sorgu, yakalama F3)<a class="anchor" href="#olcme-ve-sorgu-araclari-giris-sorgu-yakalama-f3" aria-label="Bu başlığa bağlantı">#</a></h3>
 <p><strong>Giriş → Sorgu</strong> grubunda üç ölçme aracı vardır; komut satırından da çağrılır (MESAFE, ALAN, OLCU). Yanlarında Obje özellikleri ve Koordinat hesap (KHM) durur. Nesne yakalama durum çubuğundaki <strong>YAKALA</strong> grubundan ve F tuşlarından yönetilir (bkz. &quot;Netcad gibi çalışma&quot;); modlar başlangıçta kapalıdır. Eski <strong>Ofset</strong> aracı <strong>Paralel</strong> adıyla Giriş → Düzenleme grubundadır.</p>
@@ -1656,11 +1657,11 @@
 <p><strong>Kübaj / Çıktı → Aplikasyon</strong> ile NCN veya CSV kaydedildiğinde sahaya verilen nokta listesi proje kaydına eklenir. Varsa <strong>Proje revizyonu</strong> alanına işte kullanılan revizyon adını girin. Program verilen geometri için ayrıca bir kimlik üretir. Kutu menfezin giriş ve çıkış akar noktalarını almak için <strong>Menfez akar noktaları</strong> seçeneğini açın. Projeyi kaydederek paketleri ve saha ölçülerini <code>.procad</code> dosyasında saklayın.</p>
 <p><strong>Aplikasyon Kontrolü</strong> (<code>APLIKASYONKONTROL</code>) penceresinden paketi seçip sahadan gelen NCN veya CSV’yi açın. İşin yatay ve kot toleranslarını metre olarak girin. Bir hedef için birden çok ölçü bulunduğunda <strong>Eşleştir</strong> ile hedefi elle belirtebilir veya <strong>Eşleştirme dışı / otomatik</strong> ile fazladan ölçüyü eşleştirmenin dışında bırakabilirsiniz. Ölçü tablosundaki satır planı ve ilgili enkesiti açar. Yeşil kabul, kırmızı tolerans dışı, mavi kare ölçülmemiş, turuncu inceleme gerektiren kayıttır. <strong>Güncel projeyle revizyon farkı</strong> sekmesi yeniden gönderilecek ve listeden çıkan noktaları, <strong>Excel / PDF</strong> düğmesi saha kontrol raporunu verir.</p>
 <p>Nokta Editörü’ndeki bir grup saha ölçüsünü kullanmak için satırları seçip <strong>Dosya → Seçili noktalarla aplikasyon kontrolü</strong> komutunu açın.</p>
-<p>Netpro → Modelden enkesit penceresinde yalnızca aralığı değiştirirseniz özgün kesit genişlikleri korunur. Sol veya sağ genişliği değiştirirseniz girilen iki genişlik tüm kesitlere uygulanır.</p>
+<p>ProKesit → Modelden enkesit penceresinde yalnızca aralığı değiştirirseniz özgün kesit genişlikleri korunur. Sol veya sağ genişliği değiştirirseniz girilen iki genişlik tüm kesitlere uygulanır.</p>
 <h3 id="klasik-proje-ve-kontrol-araclari">Klasik proje ve kontrol araçları<a class="anchor" href="#klasik-proje-ve-kontrol-araclari" aria-label="Bu başlığa bağlantı">#</a></h3>
 <ul>
-<li><strong>Netsurf → Otomatik sınırlar</strong> (<code>OTOSINIR</code>) yakınlık mesafesine göre ayrı halkaları MODEL_SINIR katmanına çizer. Çizgileri tutamaklarla düzenleyin. Modeli güncellemek için Kapalı alanı seç komutunu kullanın. Tüm ölçü / ayarlar yeni modelin üçgen sayısını onaydan önce gösterir. Birden fazla halka çıkarsa tek bir halkanın dışındaki veriyi atmamak için yakınlıkla tek sınır oluşturma durur.</li>
-<li><strong>Netpro → Proje yöneticisi</strong> içinde Dosyalar ve bağlantılar dalını açın. Çift tıkla güzergâh okuma, KTB kaydı, modelden kesit üretimi, KSE, proje referansları ve hacim raporuna ulaşın. Yatay ve Düşey Editör'de araya eklenen satır komşu değerlerin ortalamasıyla başlar. Gerçek koordinat ve kotu girin. PB ve PS silinemez.</li>
+<li><strong>ProSurf → Otomatik sınırlar</strong> (<code>OTOSINIR</code>) yakınlık mesafesine göre ayrı halkaları MODEL_SINIR katmanına çizer. Çizgileri tutamaklarla düzenleyin. Modeli güncellemek için Kapalı alanı seç komutunu kullanın. Tüm ölçü / ayarlar yeni modelin üçgen sayısını onaydan önce gösterir. Birden fazla halka çıkarsa tek bir halkanın dışındaki veriyi atmamak için yakınlıkla tek sınır oluşturma durur.</li>
+<li><strong>ProKesit → Proje yöneticisi</strong> içinde Dosyalar ve bağlantılar dalını açın. Çift tıkla güzergâh okuma, KTB kaydı, modelden kesit üretimi, KSE, proje referansları ve hacim raporuna ulaşın. Yatay ve Düşey Editör'de araya eklenen satır komşu değerlerin ortalamasıyla başlar. Gerçek koordinat ve kotu girin. PB ve PS silinemez.</li>
 <li><strong>Tip kesit editörü</strong> içinde sol ve sağ yarma, dolgu kutularının yanındaki üç noktaya basın. Her kademeye yükseklik ve yatay mesafe veya şev oranı girin. Son satır yalnızca araziye uzanacak oranı taşır. Malzeme grupları düğmesiyle ofset ve göreli kot çiftlerinden yapı elemanları oluşturun. Çakışan öğelerin hacimleri ayrı toplanır.</li>
 <li><strong>Şevli kotlu plan</strong> (<code>SEVLIKOTLUPLAN</code>) proje ve siyah kesit uçlarının kot farkı en fazla 0,03 m olduğunda kotu yazar. Bu eşik çizim içindir. Uygulama kabul toleransı olarak kullanmayın. Şev uçları arasındaki bağlantılar eksik aralıklarda kesilir. <strong>Km yazı aralığı</strong> 0 ise her hesap kesitine, örneğin 20 ise ilk kesitten başlayarak 20 m arayla eksene dik bir işaret ve kilometre yazısı eklenir. Son kesit de etiketlenir. <code>PROCAD_SEV_KM</code> çizim katmanıdır. Km yazısı görünür bir yazıya denk gelirse önce eksenin diğer tarafı, sonra kesit doğrultusunda daha uzak yerler denenir. Eksen işareti yerinde kalır. Uzak etiketlerin bağlantıları <code>PROCAD_SEV_KM_BAG</code> katmanında çizilir. İşaretler yeni ölçü veya hesap kesiti oluşturmaz. Otomatik yenileme açıksa aralık proje değiştiğinde korunur. <strong>Ara çizgiler</strong> 1 yapılırsa proje çizgisinin iki kesitte ortak kırıkları (kanal üstü, platform kenarı, seki) <code>PROCAD_SEV_ARA</code> katmanında birleştirilir.</li>
 <li><strong>Hacimler Excel</strong> altı sayfa üretir. K, birim sıkışmış dolgu için gereken yerinde kazı katsayısıdır. Brükner penceresindeki oturum değeri kullanılır ve ilk değer 1'dir. Kabarma ve dağılım zemin sınıflarından gelir. Bir aralık tamamen sınıflandırılmadıysa kabarmış hacim boş kalır. Malzeme metrajı ortalama alanlar yöntemiyle proje öğelerine göre hesaplanır. Kazı ve dolgudan ayrı gösterilir.</li>
@@ -1669,7 +1670,7 @@
 <li><strong>Hesap → Rasat ve Poligon</strong> içinde Excel raporu hem koordinat sonuçlarını hem de rasat karnesini içerir. Kanava yenilenirken kullanıcı çizimleri ve üretim işareti olmayan eski kayıtlar korunur.</li>
 </ul>
 <h3 id="autoktb-ile-guzergah-olusturma">AutoKTB ile güzergâh oluşturma<a class="anchor" href="#autoktb-ile-guzergah-olusturma" aria-label="Bu başlığa bağlantı">#</a></h3>
-<p><strong>Netpro → Proje → AutoKTB oluştur (klasik sekmeler kapalıysa Güzergâh / Kesit)</strong> (<code>AUTOKTB</code>) penceresinde yatay some tablosunu ve düşey boy profili ayrı ayrı seçin. Birden fazla paftayı aynı seçimde açabilirsiniz. Kaynak olarak PDF, DWG, DXF, NCZ, LandXML, KTB ve başlıklı CSV kullanılabilir. Civil 3D’nin canlı nesneleri için LandXML, çizilmiş tablolar için patlatılmış pafta kullanın. Netcad Netpro'nun kendi çizdirdiği plan ve boy profil (NCZ ya da DWG / DXF'e çevrilmişi) tablo olmadan da okunur: aşağıdaki &quot;Netcad paftasından okuma&quot;.</p>
+<p><strong>ProKesit → Proje → AutoKTB oluştur (klasik sekmeler kapalıysa Güzergâh / Kesit)</strong> (<code>AUTOKTB</code>) penceresinde yatay some tablosunu ve düşey boy profili ayrı ayrı seçin. Birden fazla paftayı aynı seçimde açabilirsiniz. Kaynak olarak PDF, DWG, DXF, NCZ, LandXML, KTB ve başlıklı CSV kullanılabilir. Civil 3D’nin canlı nesneleri için LandXML, çizilmiş tablolar için patlatılmış pafta kullanın. Netcad ProKesit'nun kendi çizdirdiği plan ve boy profil (NCZ ya da DWG / DXF'e çevrilmişi) tablo olmadan da okunur: aşağıdaki &quot;Netcad paftasından okuma&quot;.</p>
 <ul>
 <li><strong>Yatay some tablosu</strong> nokta adını, Y doğu, X kuzey, R ve varsa kaynak TO/TF bilgilerini gösterir. Eksik PB/PS için plan geometrisi veya uç kurbun teğet bilgileri kullanılabilir. Belirsiz yönü seçebilir veya uç koordinatını ekleyebilirsiniz.</li>
 <li><strong>Düşey km ve kot</strong> paftadaki kırmızı kotlardan, doğrulanabilen boy profil çizgisinden veya düşey geometri bandından bulunur. Ölçek ve kot işaretleri otomatik eşleşmediyse <strong>Boy profil çizgisini kalibre et</strong> ile çizgiyi ve iki km ile iki kot referansını seçin.</li>
@@ -1677,7 +1678,7 @@
 <li><strong>Önizle ve denetle</strong> hesaplanan TO/TF’yi ve yatay-düşey km farkını gösterir. <strong>KTB kaydet</strong> iki güzergâhı tek dosyaya yazar. Farklı revizyonlardan gelen kaynaklarda önce farkları denetim tablosunda çözün.</li>
 </ul>
 <h4 id="netcad-paftasindan-okuma">Netcad paftasından okuma<a class="anchor" href="#netcad-paftasindan-okuma" aria-label="Bu başlığa bağlantı">#</a></h4>
-<p>Netpro'nun çizdirdiği plan ve boy profil katmanlarından güzergâh ve düşey geri kurulur; AutoKTB, <strong>Proje tanıt</strong>, güzergâhı dosyadan değiştirme ve Asistan aynı okuyucuyu kullanır.</p>
+<p>Netcad Netpro'nun çizdirdiği plan ve boy profil katmanlarından güzergâh ve düşey geri kurulur; AutoKTB, <strong>Proje tanıt</strong>, güzergâhı dosyadan değiştirme ve Asistan aynı okuyucuyu kullanır.</p>
 <ul>
 <li><strong>Yatay:</strong> <code>PL_ALİNMAN</code> çizgileri ve <code>PL_KURP</code> yayları. Yön ve km <code>PL_TOTFKM</code> yazısından (PB / PS), o yoksa <code>PL_KM</code> km çizgilerinden alınır. Eksenin boyu ile yazılı km'ler tutmuyorsa eksen alınmaz, nedeni yazılır.</li>
 <li><strong>Düşey:</strong> <code>PR_ALINMAN</code> çizgileri. Kot <code>PR_KIYAS</code> çizgileri ile yanlarındaki kot yazılarından, yatay ölçek yazılı eğimlerden (%), km plandaki eksenden ya da km yazılarından bulunur. &quot;KM= / KOT=&quot; yazıları varsa sağlama yapılır.</li>
@@ -1775,8 +1776,8 @@
 </ul>
 <p>Her kod kendi katmanında ve renginde çizilir. Sol panelin Katmanlar sekmesinde &quot;Çizim katmanları&quot; altında ayrı ayrı açılıp kapanır.</p>
 <p>Şev dibi varsa <strong>dere akarı</strong> (şev diplerinin arasında modelin en alçak yolu) çizilir. Güzergâh seçilmediyse geçici eksen olur.</p>
-<p>Netsurf → Üçgen oluştur ile alanı çevirin ve Enter ile kapatın. Mevcut bir çizgi için Kapalı alanı seç komutunu kullanın. Sınırı koru başlangıçta açıktır ve ön seçimi kullanır. Bu seçeneği kapatırsanız çizgiyi tekrar seçmeniz gerekir. Başarılı üçgenlemede çizgi kaldırılır. Çalışma sırasında çizim değişirse program eski veriden hesaplanan modeli uygulamaz.</p>
-<p><strong>Netsurf → Tüm ölçü / ayarlar</strong></p>
+<p>ProSurf → Üçgen oluştur ile alanı çevirin ve Enter ile kapatın. Mevcut bir çizgi için Kapalı alanı seç komutunu kullanın. Sınırı koru başlangıçta açıktır ve ön seçimi kullanır. Bu seçeneği kapatırsanız çizgiyi tekrar seçmeniz gerekir. Başarılı üçgenlemede çizgi kaldırılır. Çalışma sırasında çizim değişirse program eski veriden hesaplanan modeli uygulamaz.</p>
+<p><strong>ProSurf → Tüm ölçü / ayarlar</strong></p>
 <ul>
 <li>Önce analiz: kullanılan nokta sayısı, Z aralığı, modeldeki en kısa / en uzun / ortalama / ortanca kenar.</li>
 <li><strong>En uzun üçgen kenarı:</strong> bundan uzun kenarlı üçgenler atılır (Netcad BOZUK_UCGEN).</li>
@@ -2926,7 +2927,7 @@
 <li><strong>Siyah arazi:</strong> Netcad'in üçgen modelinden (NCZ) güncel güzergâha göre kesiliyor.</li>
 </ul>
 
-<nav class="pager" aria-label="Önceki ve sonraki sayfa"><a class="prev" href="saha-ve-teslim.html"><small>← Önceki</small>Saha ve Teslim</a><a class="next" href="ucuncu-taraf.html"><small>Sonraki →</small>Üçüncü taraf bildirimleri</a></nav>
+<nav class="pager" aria-label="Önceki ve sonraki sayfa"><a class="prev" href="saha-ve-teslim.html"><small>Önceki</small>Saha ve Teslim</a><a class="next" href="ucuncu-taraf.html"><small>Sonraki</small>Üçüncü taraf bildirimleri</a></nav>
   </main>
 </div>
 
@@ -2936,10 +2937,10 @@
     <div class="footer-grid">
       <div>
         <a class="brand" href="../index.html"><img src="../assets/img/icon-192.png" width="32" height="32" alt=""><span>ProCAD</span></a>
-        <p class="muted" style="margin-top:10px">Dere ıslahı ve taşkın koruma projeleri için arazi modeli, güzergâh, enkesit, kübaj ve hakediş kesiti. Windows masaüstü programı.</p>
+        <p class="tanitim">Dere ıslahı ve taşkın koruma projeleri için arazi modeli, güzergâh, enkesit, kübaj ve hakediş kesiti. Windows masaüstü programı.</p>
       </div>
       <div>
-        <h2>Ürün</h2>
+        <h2>Program</h2>
         <ul>
           <li><a href="../index.html#ozellikler">Özellikler</a></li>
           <li><a href="../index.html#bicimler">Dosya biçimleri</a></li>
@@ -2959,7 +2960,7 @@
         </ul>
       </div>
       <div>
-        <h2>Kurumsal</h2>
+        <h2>Destek ve koşullar</h2>
         <ul>
           <li><a href="../lisans.html">Lisans</a></li>
           <li><a href="../soru-cevap.html">Soru-Cevap</a></li>

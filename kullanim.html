@@ -22,10 +22,10 @@
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/img/icon-32.png">
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
-<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/site.css?v=0.99.45">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="assets/js/config.js?v=0.99.44" defer></script>
-<script src="assets/js/site.js" defer></script>
+<script src="assets/js/config.js?v=0.99.45" defer></script>
+<script src="assets/js/site.js?v=0.99.45" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
 <body>
@@ -36,7 +36,6 @@
     <a class="brand" href="index.html" aria-label="ProCAD ana sayfa">
       <img src="assets/img/icon-192.png" width="32" height="32" alt="">
       <span>ProCAD</span>
-      <span class="ver" data-surum>0.99.44</span>
     </a>
     <button class="icon-btn menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç/kapat">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -46,7 +45,6 @@
       <a href="kullanim.html" aria-current="page">Kullanım</a>
       <a href="belgeler/index.html">Belgeler</a>
       <a href="fiyat.html">Fiyatlar</a>
-      <a href="lisans.html">Lisans</a>
       <a href="soru-cevap.html">Soru-Cevap</a>
       <a href="iletisim.html">İletişim</a>
       <a class="btn btn-primary btn-sm" href="indir.html">İndir</a>
@@ -71,10 +69,10 @@
   <section style="padding-top:48px">
     <div class="container">
       <div class="note" style="margin-bottom:28px">
-        <p>Videolardaki bazı menüler güncel sürümde farklı görünebilir. Anlatımda yapay ses kullanıldı. Bir bölüme dönmek için “Adımları göster” seçeneğini açıp süreye tıklayın. Ayrıntılı anlatım için <a href="belgeler/senaryolar.html">Senaryolar</a> ve <a href="belgeler/index.html">Kullanım rehberi</a>.</p>
+        <p>Görüntüler 0.99.45 sürümündendir. Anlatımda yapay ses kullanıldı. Bir bölüme dönmek için “Adımları göster” seçeneğini açıp süreye tıklayın. Ayrıntılı anlatım için <a href="belgeler/senaryolar.html">Senaryolar</a> ve <a href="belgeler/index.html">Kullanım rehberi</a>.</p>
       </div>
 <!-- VIDEOLAR:BASLA -->
-<nav aria-label="Videolar" class="note" style="margin-bottom:36px"><p><strong>Sırayla izleyin:</strong></p><ol style="margin:.4em 0 0;padding-left:1.3em">
+<nav aria-label="Videolar"><ol class="ders-listesi">
 <li><a href="#video-1">Arazi ölçüsünden üçgen model</a></li>
 <li><a href="#video-2">Altlık: projeksiyon, harita ve görüntü</a></li>
 <li><a href="#video-3">Güzergâh: eksen çizmek ya da okumak</a></li>
@@ -85,43 +83,43 @@
 <li><a href="#video-8">Kübaj ve çıktılar</a></li>
 </ol></nav>
 <div class="videos">
-<article class="card video-card" id="video-1">
-  <video controls preload="none" playsinline width="1600" height="1000" poster="videolar/01-arazi-modeli.jpg?v=3307530" aria-label="Video 1: Arazi ölçüsünden üçgen model">
-    <source src="videolar/01-arazi-modeli.mp4?v=3307530" type="video/mp4">
-    <track kind="captions" src="videolar/01-arazi-modeli.vtt?v=3307530" srclang="tr" label="Türkçe">
+<article class="video-card" id="video-1">
+  <video controls preload="none" playsinline width="1600" height="1000" poster="videolar/01-arazi-modeli.jpg?v=3125657" aria-label="Video 1: Arazi ölçüsünden üçgen model">
+    <source src="videolar/01-arazi-modeli.mp4?v=3125657" type="video/mp4">
+    <track kind="captions" src="videolar/01-arazi-modeli.vtt?v=3125657" srclang="tr" label="Türkçe">
     Tarayıcınız videoyu oynatamıyor: <a href="videolar/01-arazi-modeli.mp4">MP4 dosyasını indirin</a>.
   </video>
   <div>
-    <h2><span class="no">1</span>Arazi ölçüsünden üçgen model</h2>
-    <p class="meta">1:51 · 11 adım · 3,2 MB · Türkçe seslendirme · altyazı</p>
+    <h2>1. Arazi ölçüsünden üçgen model</h2>
+    <p class="meta">Süre 1:47, 11 adım, 3,0 MB. Türkçe ses ve altyazı.</p>
     <p>Arazide alınan ölçü noktalarından siyah arazi modelini (üçgen model) kurmak, düzeltmek, eş yükselti eğrilerini geçirmek ve modeli denetlemek.</p>
     <details>
       <summary>Adımları göster</summary>
       <ol>
-        <li><button type="button" class="video-seek" data-seconds="7.6" aria-label="1. adımı oynat">0:07</button> Arazi Modeli sekmesinde Siyah Arazi’yi açın. İşe, arazide topladığınız ölçüleri yükleyerek başlayın.</li>
-        <li><button type="button" class="video-seek" data-seconds="17" aria-label="2. adımı oynat">0:17</button> Elinizdeki dosya türünü seçin. Hazır üçgenler varsa, noktaları yeniden üçgenlemeden de modeli açabilirsiniz.</li>
-        <li><button type="button" class="video-seek" data-seconds="27.2" aria-label="3. adımı oynat">0:27</button> Örneğimizde ölçü noktalarını kullandık. Modelin sınırını görmek için çizimin tamamına yaklaşın.</li>
-        <li><button type="button" class="video-seek" data-seconds="36.8" aria-label="4. adımı oynat">0:36</button> Şev başı ve dere yatağı boyunca uzanan beyaz çizgilere bakın. Üçgen kenarları bu kırık hatları kesmemeli.</li>
-        <li><button type="button" class="video-seek" data-seconds="46.6" aria-label="5. adımı oynat">0:46</button> Üçgen Oluştur penceresinde kenar uzunluklarını ölçü sıklığına göre ayarlayın. Ayrı alım bölgelerini birbirine bağlamayın.</li>
-        <li><button type="button" class="video-seek" data-seconds="56.8" aria-label="6. adımı oynat">0:56</button> Hatalı bir bağlantı görürseniz Model Düzelt araçlarından uygun olanı seçin. Değişen üçgenleri yakından inceleyin.</li>
-        <li><button type="button" class="video-seek" data-seconds="66.8" aria-label="7. adımı oynat">1:06</button> Kırık hat çizmek için ölçü noktalarını sırayla seçin. Hattı tamamlamak için sağ tıklayın.</li>
-        <li><button type="button" class="video-seek" data-seconds="75.2" aria-label="8. adımı oynat">1:15</button> Eğri Geçir komutunda kot aralığını ve kaç eğride bir ana eğri çizileceğini belirleyin.</li>
-        <li><button type="button" class="video-seek" data-seconds="82.2" aria-label="9. adımı oynat">1:22</button> Bu örnekte eğriler yarım metre aralıkla çizildi. Ani kırılmaların olduğu yerleri ölçü noktalarıyla karşılaştırın.</li>
-        <li><button type="button" class="video-seek" data-seconds="92.2" aria-label="10. adımı oynat">1:32</button> Model Karnesi’ni açın. Üst üste binen üçgenleri ve kırık hat çelişkilerini inceleyin.</li>
-        <li><button type="button" class="video-seek" data-seconds="100.6" aria-label="11. adımı oynat">1:40</button> Son olarak üç boyutlu görünümde modeli döndürün. Renk geçişleri, beklenmeyen kot sıçramalarını fark etmenizi kolaylaştırır.</li>
+        <li><button type="button" class="video-seek" data-seconds="7.6" aria-label="1. adımı oynat">0:07</button> İşe, arazide topladığınız ölçüleri yükleyerek başlayın.</li>
+        <li><button type="button" class="video-seek" data-seconds="13" aria-label="2. adımı oynat">0:13</button> Elinizdeki dosya türünü seçin. Hazır üçgenler varsa, noktaları yeniden üçgenlemeden de modeli açabilirsiniz.</li>
+        <li><button type="button" class="video-seek" data-seconds="23.2" aria-label="3. adımı oynat">0:23</button> Örneğimizde ölçü noktalarını kullandık. Modelin sınırını görmek için çizimin tamamına yaklaşın.</li>
+        <li><button type="button" class="video-seek" data-seconds="32.8" aria-label="4. adımı oynat">0:32</button> Şev başı ve dere yatağı boyunca uzanan beyaz çizgilere bakın. Üçgen kenarları bu kırık hatları kesmemeli.</li>
+        <li><button type="button" class="video-seek" data-seconds="42.6" aria-label="5. adımı oynat">0:42</button> Üçgen Oluştur penceresinde kenar uzunluklarını ölçü sıklığına göre ayarlayın. Ayrı alım bölgelerini birbirine bağlamayın.</li>
+        <li><button type="button" class="video-seek" data-seconds="52.8" aria-label="6. adımı oynat">0:52</button> Hatalı bir bağlantı görürseniz Model Düzelt araçlarından uygun olanı seçin. Değişen üçgenleri yakından inceleyin.</li>
+        <li><button type="button" class="video-seek" data-seconds="62.8" aria-label="7. adımı oynat">1:02</button> Kırık hat çizmek için ölçü noktalarını sırayla seçin. Hattı tamamlamak için sağ tıklayın.</li>
+        <li><button type="button" class="video-seek" data-seconds="71.2" aria-label="8. adımı oynat">1:11</button> Eğri Geçir komutunda kot aralığını ve kaç eğride bir ana eğri çizileceğini belirleyin.</li>
+        <li><button type="button" class="video-seek" data-seconds="78.2" aria-label="9. adımı oynat">1:18</button> Bu örnekte eğriler yarım metre aralıkla çizildi. Ani kırılmaların olduğu yerleri ölçü noktalarıyla karşılaştırın.</li>
+        <li><button type="button" class="video-seek" data-seconds="88.2" aria-label="10. adımı oynat">1:28</button> Model Karnesi’ni açın. Üst üste binen üçgenleri ve kırık hat çelişkilerini inceleyin.</li>
+        <li><button type="button" class="video-seek" data-seconds="96.6" aria-label="11. adımı oynat">1:36</button> Son olarak üç boyutlu görünümde modeli döndürün. Renk geçişleri, beklenmeyen kot sıçramalarını fark etmenizi kolaylaştırır.</li>
       </ol>
     </details>
   </div>
 </article>
-<article class="card video-card" id="video-2">
-  <video controls preload="none" playsinline width="1600" height="1000" poster="videolar/02-altlik.jpg?v=2356508" aria-label="Video 2: Altlık: projeksiyon, harita ve görüntü">
-    <source src="videolar/02-altlik.mp4?v=2356508" type="video/mp4">
-    <track kind="captions" src="videolar/02-altlik.vtt?v=2356508" srclang="tr" label="Türkçe">
+<article class="video-card" id="video-2">
+  <video controls preload="none" playsinline width="1600" height="1000" poster="videolar/02-altlik.jpg?v=2119610" aria-label="Video 2: Altlık: projeksiyon, harita ve görüntü">
+    <source src="videolar/02-altlik.mp4?v=2119610" type="video/mp4">
+    <track kind="captions" src="videolar/02-altlik.vtt?v=2119610" srclang="tr" label="Türkçe">
     Tarayıcınız videoyu oynatamıyor: <a href="videolar/02-altlik.mp4">MP4 dosyasını indirin</a>.
   </video>
   <div>
-    <h2><span class="no">2</span>Altlık: projeksiyon, harita ve görüntü</h2>
-    <p class="meta">1:17 · 7 adım · 2,2 MB · Türkçe seslendirme · altyazı</p>
+    <h2>2. Altlık: projeksiyon, harita ve görüntü</h2>
+    <p class="meta">Süre 1:17, 7 adım, 2,0 MB. Türkçe ses ve altyazı.</p>
     <p>Projeksiyonu tanımlamak, çevrimiçi uydu / harita altlığını seçmek, koordinatlı ortofoto ya da görüntü eklemek ve koordinatsız görüntüyü yerine oturtmak.</p>
     <details>
       <summary>Adımları göster</summary>
@@ -137,15 +135,15 @@
     </details>
   </div>
 </article>
-<article class="card video-card" id="video-3">
-  <video controls preload="none" playsinline width="1600" height="1000" poster="videolar/03-guzergah.jpg?v=2186268" aria-label="Video 3: Güzergâh: eksen çizmek ya da okumak">
-    <source src="videolar/03-guzergah.mp4?v=2186268" type="video/mp4">
-    <track kind="captions" src="videolar/03-guzergah.vtt?v=2186268" srclang="tr" label="Türkçe">
+<article class="video-card" id="video-3">
+  <video controls preload="none" playsinline width="1600" height="1000" poster="videolar/03-guzergah.jpg?v=2288591" aria-label="Video 3: Güzergâh: eksen çizmek ya da okumak">
+    <source src="videolar/03-guzergah.mp4?v=2288591" type="video/mp4">
+    <track kind="captions" src="videolar/03-guzergah.vtt?v=2288591" srclang="tr" label="Türkçe">
     Tarayıcınız videoyu oynatamıyor: <a href="videolar/03-guzergah.mp4">MP4 dosyasını indirin</a>.
   </video>
   <div>
-    <h2><span class="no">3</span>Güzergâh: eksen çizmek ya da okumak</h2>
-    <p class="meta">1:18 · 8 adım · 2,1 MB · Türkçe seslendirme · altyazı</p>
+    <h2>3. Güzergâh: eksen çizmek ya da okumak</h2>
+    <p class="meta">Süre 1:18, 8 adım, 2,2 MB. Türkçe ses ve altyazı.</p>
     <p>Dere eksenini planda çizmek ya da Netcad KTB / LandXML'den okumak; şöme tablosu, güzergâh tablosu, güzergâh uzmanı ve denetim.</p>
     <details>
       <summary>Adımları göster</summary>
@@ -162,15 +160,15 @@
     </details>
   </div>
 </article>
-<article class="card video-card" id="video-4">
-  <video controls preload="none" playsinline width="1600" height="1000" poster="videolar/04-siyah-kesitler.jpg?v=2466913" aria-label="Video 4: Siyah enkesitler">
-    <source src="videolar/04-siyah-kesitler.mp4?v=2466913" type="video/mp4">
-    <track kind="captions" src="videolar/04-siyah-kesitler.vtt?v=2466913" srclang="tr" label="Türkçe">
+<article class="video-card" id="video-4">
+  <video controls preload="none" playsinline width="1600" height="1000" poster="videolar/04-siyah-kesitler.jpg?v=2870835" aria-label="Video 4: Siyah enkesitler">
+    <source src="videolar/04-siyah-kesitler.mp4?v=2870835" type="video/mp4">
+    <track kind="captions" src="videolar/04-siyah-kesitler.vtt?v=2870835" srclang="tr" label="Türkçe">
     Tarayıcınız videoyu oynatamıyor: <a href="videolar/04-siyah-kesitler.mp4">MP4 dosyasını indirin</a>.
   </video>
   <div>
-    <h2><span class="no">4</span>Siyah enkesitler</h2>
-    <p class="meta">1:41 · 10 adım · 2,4 MB · Türkçe seslendirme · altyazı</p>
+    <h2>4. Siyah enkesitler</h2>
+    <p class="meta">Süre 1:41, 10 adım, 2,7 MB. Türkçe ses ve altyazı.</p>
     <p>Güzergâh boyunca siyah arazi kesitlerini almak: kesit aralığı ve genişliği, Görsel Enkesit ekranı, kesitler arasında gezinme, km listesi.</p>
     <details>
       <summary>Adımları göster</summary>
@@ -189,15 +187,15 @@
     </details>
   </div>
 </article>
-<article class="card video-card" id="video-5">
-  <video controls preload="none" playsinline width="1600" height="1000" poster="videolar/05-boy-profil.jpg?v=2435721" aria-label="Video 5: Boy profil ve düşey">
-    <source src="videolar/05-boy-profil.mp4?v=2435721" type="video/mp4">
-    <track kind="captions" src="videolar/05-boy-profil.vtt?v=2435721" srclang="tr" label="Türkçe">
+<article class="video-card" id="video-5">
+  <video controls preload="none" playsinline width="1600" height="1000" poster="videolar/05-boy-profil.jpg?v=2318514" aria-label="Video 5: Boy profil ve düşey">
+    <source src="videolar/05-boy-profil.mp4?v=2318514" type="video/mp4">
+    <track kind="captions" src="videolar/05-boy-profil.vtt?v=2318514" srclang="tr" label="Türkçe">
     Tarayıcınız videoyu oynatamıyor: <a href="videolar/05-boy-profil.mp4">MP4 dosyasını indirin</a>.
   </video>
   <div>
-    <h2><span class="no">5</span>Boy profil ve düşey</h2>
-    <p class="meta">1:21 · 8 adım · 2,3 MB · Türkçe seslendirme · altyazı</p>
+    <h2>5. Boy profil ve düşey</h2>
+    <p class="meta">Süre 1:21, 8 adım, 2,2 MB. Türkçe ses ve altyazı.</p>
     <p>Kesitlerden boy profili çizmek, düşey noktaları (kırmızı kot) tanımlamak, düşey profil uzmanı ve boy profil paftası.</p>
     <details>
       <summary>Adımları göster</summary>
@@ -214,15 +212,15 @@
     </details>
   </div>
 </article>
-<article class="card video-card" id="video-6">
-  <video controls preload="none" playsinline width="1600" height="1000" poster="videolar/06-tip-kesit.jpg?v=2155175" aria-label="Video 6: Proje kazı kesiti (tip kesit)">
-    <source src="videolar/06-tip-kesit.mp4?v=2155175" type="video/mp4">
-    <track kind="captions" src="videolar/06-tip-kesit.vtt?v=2155175" srclang="tr" label="Türkçe">
+<article class="video-card" id="video-6">
+  <video controls preload="none" playsinline width="1600" height="1000" poster="videolar/06-tip-kesit.jpg?v=2061939" aria-label="Video 6: Proje kazı kesiti (tip kesit)">
+    <source src="videolar/06-tip-kesit.mp4?v=2061939" type="video/mp4">
+    <track kind="captions" src="videolar/06-tip-kesit.vtt?v=2061939" srclang="tr" label="Türkçe">
     Tarayıcınız videoyu oynatamıyor: <a href="videolar/06-tip-kesit.mp4">MP4 dosyasını indirin</a>.
   </video>
   <div>
-    <h2><span class="no">6</span>Proje kazı kesiti (tip kesit)</h2>
-    <p class="meta">1:12 · 7 adım · 2,1 MB · Türkçe seslendirme · altyazı</p>
+    <h2>6. Proje kazı kesiti (tip kesit)</h2>
+    <p class="meta">Süre 1:12, 7 adım, 2,0 MB. Türkçe ses ve altyazı.</p>
     <p>Tip kesiti editörde tanımlamak ya da Netcad PLX'ten okumak, km aralıklarına atamak, bütün dosyalarla tek seferde proje kurmak.</p>
     <details>
       <summary>Adımları göster</summary>
@@ -238,15 +236,15 @@
     </details>
   </div>
 </article>
-<article class="card video-card" id="video-7">
-  <video controls preload="none" playsinline width="1600" height="1000" poster="videolar/07-kesit-ust-uste.jpg?v=1982293" aria-label="Video 7: Siyah ve proje kesiti üst üste">
-    <source src="videolar/07-kesit-ust-uste.mp4?v=1982293" type="video/mp4">
-    <track kind="captions" src="videolar/07-kesit-ust-uste.vtt?v=1982293" srclang="tr" label="Türkçe">
+<article class="video-card" id="video-7">
+  <video controls preload="none" playsinline width="1600" height="1000" poster="videolar/07-kesit-ust-uste.jpg?v=2021249" aria-label="Video 7: Siyah ve proje kesiti üst üste">
+    <source src="videolar/07-kesit-ust-uste.mp4?v=2021249" type="video/mp4">
+    <track kind="captions" src="videolar/07-kesit-ust-uste.vtt?v=2021249" srclang="tr" label="Türkçe">
     Tarayıcınız videoyu oynatamıyor: <a href="videolar/07-kesit-ust-uste.mp4">MP4 dosyasını indirin</a>.
   </video>
   <div>
-    <h2><span class="no">7</span>Siyah ve proje kesiti üst üste</h2>
-    <p class="meta">1:11 · 7 adım · 1,9 MB · Türkçe seslendirme · altyazı</p>
+    <h2>7. Siyah ve proje kesiti üst üste</h2>
+    <p class="meta">Süre 1:11, 7 adım, 1,9 MB. Türkçe ses ve altyazı.</p>
     <p>Siyah arazi ile tip kesitin her kesitte birlikte görülmesi: alanlar, kotlar, siyaha uzatma, uyarılı kesitler, kazı sonrası ve 3B koridor.</p>
     <details>
       <summary>Adımları göster</summary>
@@ -262,15 +260,15 @@
     </details>
   </div>
 </article>
-<article class="card video-card" id="video-8">
-  <video controls preload="none" playsinline width="1600" height="1000" poster="videolar/08-kubaj-cikti.jpg?v=2607947" aria-label="Video 8: Kübaj ve çıktılar">
-    <source src="videolar/08-kubaj-cikti.mp4?v=2607947" type="video/mp4">
-    <track kind="captions" src="videolar/08-kubaj-cikti.vtt?v=2607947" srclang="tr" label="Türkçe">
+<article class="video-card" id="video-8">
+  <video controls preload="none" playsinline width="1600" height="1000" poster="videolar/08-kubaj-cikti.jpg?v=2751431" aria-label="Video 8: Kübaj ve çıktılar">
+    <source src="videolar/08-kubaj-cikti.mp4?v=2751431" type="video/mp4">
+    <track kind="captions" src="videolar/08-kubaj-cikti.vtt?v=2751431" srclang="tr" label="Türkçe">
     Tarayıcınız videoyu oynatamıyor: <a href="videolar/08-kubaj-cikti.mp4">MP4 dosyasını indirin</a>.
   </video>
   <div>
-    <h2><span class="no">8</span>Kübaj ve çıktılar</h2>
-    <p class="meta">1:31 · 9 adım · 2,5 MB · Türkçe seslendirme · altyazı</p>
+    <h2>8. Kübaj ve çıktılar</h2>
+    <p class="meta">Süre 1:31, 9 adım, 2,6 MB. Türkçe ses ve altyazı.</p>
     <p>Kübaj tablosu, kübaj cetveli, enkesit ve boy profil paftaları, çıktı şablonları, Netcad takımı, toplu çıktı ve Brükner diyagramı.</p>
     <details>
       <summary>Adımları göster</summary>
@@ -300,10 +298,10 @@
     <div class="footer-grid">
       <div>
         <a class="brand" href="index.html"><img src="assets/img/icon-192.png" width="32" height="32" alt=""><span>ProCAD</span></a>
-        <p class="muted" style="margin-top:10px">Dere ıslahı ve taşkın koruma projeleri için arazi modeli, güzergâh, enkesit, kübaj ve hakediş kesiti. Windows masaüstü programı.</p>
+        <p class="tanitim">Dere ıslahı ve taşkın koruma projeleri için arazi modeli, güzergâh, enkesit, kübaj ve hakediş kesiti. Windows masaüstü programı.</p>
       </div>
       <div>
-        <h2>Ürün</h2>
+        <h2>Program</h2>
         <ul>
           <li><a href="index.html#ozellikler">Özellikler</a></li>
           <li><a href="index.html#bicimler">Dosya biçimleri</a></li>
@@ -323,7 +321,7 @@
         </ul>
       </div>
       <div>
-        <h2>Kurumsal</h2>
+        <h2>Destek ve koşullar</h2>
         <ul>
           <li><a href="lisans.html">Lisans</a></li>
           <li><a href="soru-cevap.html">Soru-Cevap</a></li>

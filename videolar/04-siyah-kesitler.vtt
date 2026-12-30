@@ -3,10 +3,10 @@ WEBVTT
 00:00:00.000 --> 00:00:06.720
 Siyah enkesitleri alırken özel kilometreleri nasıl koruyacağımıza bakalım.
 
-00:00:06.800 --> 00:00:13.320
+00:00:06.800 --> 00:00:13.319
 Önce doğru eksenin ve siyah arazi modelinin etkin olduğunu kontrol edin.
 
-00:00:13.400 --> 00:00:23.920
+00:00:13.399 --> 00:00:23.920
 Düzenli kesitler için aralığı metre olarak girin. Özel bir listeyle çalışıyorsanız sonuçtaki kilometreleri listeyle karşılaştırın.
 
 00:00:24.000 --> 00:00:33.920
@@ -32,3 +32,4 @@ Düşü, menfez ve tip değişimlerinde özel kilometre listenizi kullanın. Yap
 
 00:01:31.800 --> 00:01:41.320
 Son kontrolü ofset ve kot listesinden yapın. Özellikle eksenin iki yanındaki son ölçü noktalarını inceleyin.
+
