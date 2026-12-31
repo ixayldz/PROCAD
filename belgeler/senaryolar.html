@@ -22,10 +22,10 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/icon-32.png">
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
-<link rel="stylesheet" href="../assets/css/site.css?v=0.99.45">
+<link rel="stylesheet" href="../assets/css/site.css?v=0.99.46">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.45" defer></script>
-<script src="../assets/js/site.js?v=0.99.45" defer></script>
+<script src="../assets/js/config.js?v=0.99.46" defer></script>
+<script src="../assets/js/site.js?v=0.99.46" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
 <body>
@@ -1364,7 +1364,7 @@ Soldaki ekler isteğe bağlıdır; boş bırakılırsa sonuç değişmez. Ayarla
 <tr>
 <td><strong>Sil</strong></td>
 <td><code>SIL</code>, <code>E</code></td>
-<td>Seçili nesneler silinir (Delete da)</td>
+<td>Seçili nesneler silinir (Delete da). Pencere içinde kalan model üçgenleri de seçilir: yalnız çizim, yalnız üçgenler ya da ikisi birden silinsin diye sorar</td>
 </tr>
 <tr>
 <td><strong>Kaydır</strong></td>
@@ -1399,7 +1399,7 @@ Soldaki ekler isteğe bağlıdır; boş bırakılırsa sonuç değişmez. Ayarla
 <tr>
 <td><strong>Paralel</strong></td>
 <td><code>PARALEL</code>, <code>O</code>, <code>OFSET</code></td>
-<td>Mesafe (hatırlanır) → nesneye tıklayın → kopyanın düşeceği yan; aynı mesafeyle sürer. <code>t</code>: seçilen noktadan geçsin, <code>s</code>: asıl çizgi silinsin</td>
+<td>Açılan pencereye <strong>mesafeyi yazıp Tamam</strong> deyin → çizgiye tıklayın → kopyanın düşeceği yana tıklayın; aynı mesafeyle sürer, sağ tık bitirir. Pencerede <strong>İki noktayla ölç</strong>, <strong>Noktadan geçsin</strong> ve <strong>Asıl çizgi silinsin</strong> de vardır. Kısa yol: <code>PARALEL 2.5</code></td>
 </tr>
 <tr>
 <td><strong>Kır</strong></td>
@@ -1452,12 +1452,29 @@ Soldaki ekler isteğe bağlıdır; boş bırakılırsa sonuç değişmez. Ayarla
 <td>Seçilen nesneleri var olan ya da yeni bir katmana alır</td>
 </tr>
 <tr>
-<td><strong>Çizim sil</strong></td>
+<td><strong>Çizim sil</strong> (Hızlı Sil)</td>
 <td><code>CIZIMSIL</code></td>
-<td>Tıklanan çizim nesnesini siler</td>
+<td>Tıklanan çizim nesnesini, nesne yoksa oradaki model üçgenini siler</td>
+</tr>
+<tr>
+<td><strong>Toplu değiştir</strong></td>
+<td><code>TOPLUDEGISTIR</code></td>
+<td>Nesneleri seçin → sağ tık → <strong>renk</strong>, tabaka, çizgi kalınlığı, yazı yüksekliği ve açısından istediğinizi verin. Rengi <strong>Tabakadan</strong> yaparsanız nesne yeniden tabakasının rengini alır</td>
 </tr>
 </tbody>
 </table></div>
+<p><strong>Başka sayfaya kopyalama.</strong> Ekrandaki her şey (çizgi, yazı, nokta, blok, ölçü, alan, model üçgenleri ve güzergâh) sayfalar arasında taşınır:</p>
+<ol>
+<li>Kaynak sayfada istediğinizi pencereyle seçin; hepsi için Ctrl+A. Pencerenin içinde kalan üçgenler de alınır. Ctrl+C.</li>
+<li>Öbür sayfanın sekmesine geçin, Ctrl+V. Üç yol çıkar:
+<ul>
+<li><strong>Kendi koordinatlarına:</strong> Y, X, Z aynı kalır.</li>
+<li><strong>Belli bir noktaya:</strong> kopya gösterilir; önce tutacağınız köşeye ya da noktaya, sonra bu sayfadaki yerine tıklayın (ya da <code>Y,X</code> yazın).</li>
+<li><strong>Herhangi bir yere:</strong> kopya imleci izler, tıkladığınız yere bırakılır.</li>
+</ul>
+</li>
+<li>Sayfada zaten arazi varsa üçgenlerin <strong>ek yüzey</strong> mi olacağı, <strong>siyah araziye eklenip eklenmeyeceği</strong> sorulur; siyah arazi ve kübaj siz seçmeden değişmez. Ctrl+Z geri alır.</li>
+</ol>
 <p><strong>Altlık Seçilebilir</strong> (Düzenle → Seçim): altlık çizgileri (DWG / DXF / NCZ'den gelenler) yalnız bu açıkken seçilir.</p>
 <h3 id="i3-grip-tutamak-ile-duzenleme">I3. Grip (tutamak) ile düzenleme<a class="anchor" href="#i3-grip-tutamak-ile-duzenleme" aria-label="Bu başlığa bağlantı">#</a></h3>
 <p><strong>Seç</strong> aracıyla bir nesne seçince köşelerinde mavi kare tutamaklar çıkar; tutamağa yaklaşınca kırmızı olur.</p>
@@ -1468,18 +1485,21 @@ Soldaki ekler isteğe bağlıdır; boş bırakılırsa sonuç değişmez. Ayarla
 <li>Çoklu doğruda her köşe, yayda uçlar (ucu taşır), orta (şişkinlik) ve merkez (taşır), dairede merkez (taşır) ve dört çeyrek noktası (yarıçapı değiştirir), yazı / nokta / blok / tabloda ekleme noktası (taşır), ölçüde iki tanım noktası ve ölçü çizgisinin yeri tutamaktır; yazının ikinci tutamağı onu döndürür.</li>
 </ul>
 <h3 id="i4-katman-yoneticisi">I4. Katman yöneticisi<a class="anchor" href="#i4-katman-yoneticisi" aria-label="Bu başlığa bağlantı">#</a></h3>
-<p>Sol panelde <strong>Katmanlar</strong> sekmesinden katmanları arayabilir ve çift tıklayarak geçerli yapabilirsiniz. Satırdaki düğmeler katmanı gösterir, kilitler veya dondurur. Ayrı pencereyi <strong>Görünüm → Görünüm Ayarları → Katman Yöneticisi</strong>, <code>TY</code> komutu veya durum çubuğundaki katman adıyla açabilirsiniz.</p>
+<p>Sol panelde <strong>Katmanlar</strong> sekmesinden katmanları arayabilir ve çift tıklayarak geçerli yapabilirsiniz. Satırdaki düğmeler katmanı gösterir, kilitler veya dondurur; sağ tık menüsünde <strong>Limit Bul</strong> (katmanı ekrana sığdırır), <strong>Tabaka kopyala</strong> ve <strong>Tabaka ve obje kopyala</strong> da vardır. Ayrı pencereyi <strong>Görünüm → Görünüm Ayarları → Katman Yöneticisi</strong>, <code>TY</code> komutu veya durum çubuğundaki katman adıyla açabilirsiniz.</p>
 <ul>
+<li><strong>0 tabakası</strong> her çizimde vardır ve en üsttedir; silinmez, adı değişmez, rengi değişir (olağan rengi mavi). 0'da <strong>Sil</strong> yalnız üstündeki nesneleri siler ya da başka tabakaya taşır. Eski projelerdeki <strong>CIZIM</strong> tabakası olduğu gibi kalır.</li>
+<li><strong>Her tabakanın kendi rengi vardır.</strong> Çizime ne gelirse gelsin (yeni tabaka, açılan dosya, yapıştırılan nesne, programın çizdiği katman) tabakası kullanılmayan hazır bir renkle listeye eklenir; adından tanınanlar (şev, yol, bina, duvar …) kendi rengindedir. <strong>+</strong> ile açılan <strong>Yeni tabaka</strong> penceresinde ad hazır numarayla, renk hazır gelir; ikisini de değiştirebilirsiniz.</li>
+<li><strong>Üçgen, eğri, güzergâh ve kesit de listededir:</strong> <code>UCGEN_MODEL</code>, <code>EGRI_ANA</code>, <code>EGRI_ARA</code>, <code>NOKTA</code>, <code>KIRIK_HAT</code>, <code>EKSEN</code>, <code>TEGET</code>, <code>SOME</code>, <code>KESIT</code>, <code>SANAT_YAPISI</code>, <code>TASKIN_SINIRI</code>, <code>KORIDOR</code>. Rengi ve gözü buradan değişir, renk NCZ / DXF / DWG'ye de yazılır. <code>UCGEN_MODEL</code> satırında <strong>Sil</strong> modelin üçgenlerini siler (sorar; Ctrl+Z geri alır). Bunlar proje verisidir: kilitlenmez, geçerli tabaka yapılmaz; gizlemek hesabı değiştirmez.</li>
 <li><strong>Sütunlar:</strong> geçerli katman işareti, Ad, <strong>Renk</strong> (kutuya tıklayınca palet ya da <code>#RRGGBB</code>), <strong>Açık</strong>, <strong>Kilitli</strong>, <strong>Donuk</strong>, Nesne sayısı.</li>
 <li><strong>Açık</strong> kapalıysa katman görünmez, seçilmez, yakalanmaz. <strong>Kilitli:</strong> görünür ve yakalanır ama seçilmez / düzenlenmez. <strong>Donuk:</strong> çizilmez, yakalanmaz, seçilmez.</li>
-<li>Düğmeler: <strong>Yeni katman</strong>, <strong>Yeniden adlandır</strong> (nesneler yeni ada taşınır; ad varsa birleşir), <strong>Sil</strong> (nesnesi varsa hangi katmana taşınacağı sorulur), <strong>Geçerli yap</strong> (çift tık da).</li>
+<li>Düğmeler: <strong>Yeni katman</strong> (geçerli olur), <strong>Yeniden adlandır</strong> (nesneler yeni ada taşınır; ad varsa birleşir), <strong>Sil</strong> (nesnesi varsa sorar: tabaka nesneleriyle birlikte mi silinsin, nesneler başka tabakaya mı taşınsın), <strong>Geçerli yap</strong> (çift tık da).</li>
 <li><strong>Geçerli katman:</strong> yeni çizilen nesneler buraya düşer. Giriş → Katman listesinden de değiştirilir.</li>
 <li>Katman tablosu projeyle kaydedilir; renkler plan DXF'ine yazılır.</li>
 </ul>
 <h3 id="i5-koordinat-hesabi-ve-olcme">I5. Koordinat hesabı ve ölçme<a class="anchor" href="#i5-koordinat-hesabi-ve-olcme" aria-label="Bu başlığa bağlantı">#</a></h3>
 <ul>
 <li><strong>Giriş → Sorgu Araçları → Koordinat Hesap</strong> (<code>KHM</code>): kipsiz küçük pencere. Üstte son nokta ve imlecin koordinatı görünür. <strong>Nokta ver</strong> bölümünde dört satır vardır: <strong>Koordinat</strong> (Y, X), <strong>Fark</strong> (ΔY, ΔX), <strong>Mesafe – semt</strong> (yatay mesafe, semt grad), <strong>Mesafe – eğim</strong> (eğik mesafe, semt, eğim %). <strong>Noktayı ver</strong> sonucu nokta bekleyen komuta yazılmış gibi verir (ör. Çizgi'nin ikinci noktası). Komut yokken &quot;1. noktayı göster / 2. noktayı göster&quot; ile iki nokta arası ΔY, ΔX, mesafe, semt ve (kot bulunabiliyorsa) eğim hesaplanır.</li>
-<li><strong>Cetvel</strong> (uzaklık ölç; Giriş → Sorgu Araçları, <code>MESAFE</code>): noktalara tıklayın; toplam uzaklık, son parçanın semti (grad), ΔY, ΔX ve arazi kot farkı ve eğim komut satırına yazılır. Sağ tık, çift tık ya da Enter bitirir.</li>
+<li><strong>Cetvel</strong> (uzaklık ölç; Giriş → Sorgu Araçları, <code>MESAFE</code>): noktalara tıklayın; toplam uzaklık, son parçanın semti (grad), ΔY, ΔX ve arazi kot farkı ve eğim komut satırına yazılır. Sağ tık, çift tık ya da Enter bitirir. <strong>İki sayfadaki noktayı karşılaştırmak:</strong> cetvelle noktayı yakalayın, bitirmeden öbür sayfanın sekmesine geçin; o sayfa aynı yeri gösterir ve ölçü aynı noktadan sürer. Oradaki noktaya tıklayınca Cetvel paneli dY, dX ve dZ farkını yazar.</li>
 <li><strong>Alan Sor</strong> (<code>ALAN</code>, <code>ALANSOR</code>; Netcad gibi): &quot;kapalı alanın içinde bir nokta gösterin&quot; — içine tıklanan en küçük kapalı nesne (kapalı çoklu doğru, koridor, daire; dış referanslar dahil) vurgulanır, <strong>Alan Sor / Kaydet</strong> penceresi açılır: projeksiyon, alan (m², ha, dönüm), çevre, köşe, katman. <strong>Adı</strong> ve <strong>Taralı</strong> buradan kaydedilir; <strong>Kopyala</strong> alanı panoya alır. Komut tekrarlar, Esc biter. <strong>S</strong>: nesneyi sınırından seçin (Netcad F3 Seç); <strong>Ç</strong>: köşelere tıklayarak çevirin (Netcad F2 Çevir; sonuç komut satırında). Çevreleyen alan yoksa söylenir.</li>
 <li><strong>Alan taraması</strong> (Netcad &quot;Taralı&quot;): kapalı çoklu doğru katman rengiyle, yarı saydam doldurulur. Çoklu doğru bitince açılan <strong>Çoklu Doğru / Alan Özellikleri</strong> penceresinde, kapalı bir çoklu doğrunun <strong>Obje özellikleri</strong>'nde (Ctrl+O) ya da Alan Sor'da <strong>Taralı</strong> işaretlenir. <strong>Görünüm → Tarama → Alan Taramaları</strong> bütün dolguları gösterir / gizler (ayar saklanır). DWG / DXF çizim ya da dış referans açılınca taramaları (HATCH) taralı kapalı alan olarak gelir; plan DXF / DWG çıktısında taralı alanlar katman renginde dolu (SOLID) tarama olarak yazılır. <strong>Pafta</strong> (<code>PAFTA</code>) çıktısında dolu alan açık tonda basılır; çizgi ve yazılar üstünde okunur. Adı olan kapalı alanın adı <strong>Alan Adları</strong> açıkken ortasında yazılır.</li>
 <li><strong>Obje özellikleri</strong> (Ctrl+O, <code>OZELLIK</code>): tür, katman, köşe sayısı, uzunluk, alan; yazı için <strong>Açı (grad)</strong> alanı. Blok, ölçü, tablo, nitelik tanımında kendi özellik penceresi açılır (çift tık da).</li>

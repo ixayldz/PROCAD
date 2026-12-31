@@ -1,19 +1,19 @@
 {
-  "surum": "0.99.45",
-  "tarih": "2026-12-30",
-  "ad": "ProCAD-0.99.45-kurulum.exe",
-  "boyut": 105024914,
-  "sha256": "5E2A461AFADC768A70502724E466C9AFCD1360A44CDD091C777A5668AD15B1C7",
-  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.45/ProCAD-0.99.45-kurulum.exe",
+  "surum": "0.99.46",
+  "tarih": "2026-12-31",
+  "ad": "ProCAD-0.99.46-kurulum.exe",
+  "boyut": 105141818,
+  "sha256": "26C6D75954158F1FC99465655B358C42B65F46257EF8C0625595B7B4FB204A68",
+  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.46/ProCAD-0.99.46-kurulum.exe",
   "notlar": [
-    "Lisans penceresinde İstek kodu kutusu artık boş gelmiyor: pencereyi açınca kod hazırdır, Kopyala ile alıp gönderirsiniz. Önce ürün anahtarı yazmak gerekmez.",
-    "Size ürün anahtarı verildiyse altındaki kutuya yazın, koda eklenir. Eski sürümden gönderilen istek kodları da geçerlidir.",
-    "Klasik sekme adları değişti: arazi modeli sekmesi artık ProSurf, güzergâh ve kesit sekmesi ProKesit. İçindeki komutlar ve yerleri aynı.",
-    "3B görünüm yenilendi: güneş ışığı ve gölge, eşyükselti çizgileri, gerçek görünümlü şev, beton, taş ve su. Arazi şevin arazide bittiği çizgiden tam kesilir. Düğmeler sadeleşti, ayarlar sağ panelde toplandı.",
-    "3B'de tıkladığınız yerin km'si, eksene uzaklığı ve kotu yazar. Ölç ile uzunluk, kot farkı ve eğim alınır; Kesit al ile iki nokta arasında siyah, proje ve kazı sonrası üst üste görülür.",
-    "Tarayıcı dosyası: 3B modeli tek dosya olarak müteahhide ya da idareye verin; ProCAD ve internet olmadan açılır, döndürülür, ölçülür.",
-    "Çevre zemini büyük arazide artık birkaç saniyede kurulur; arazinin kenarında boşluk ve basamak kalmaz.",
-    "Etkin lisanslarınız ve eski projelerinizin kübajı değişmedi."
+    "Kopyala ve yapıştır artık üçgenleri ve güzergâhı da alır: başka sayfaya kendi koordinatına, gösterdiğiniz noktaya ya da istediğiniz yere yapıştırırsınız. Sayfada arazi varsa üçgenlerin siyaha mı, ek yüzey olarak mı ekleneceği sorulur.",
+    "Cetvelle bir noktayı gösterip başka sayfaya geçince ölçü orada sürer; uzunluk, dY, dX ve kot farkı yazar.",
+    "Tabaka silinirken artık sorulur: nesneleriyle birlikte silinsin mi, nesneler başka tabakaya mı taşınsın.",
+    "Paralel komutu mesafeyi baştan sorar; komut satırına PARALEL 2.5 de yazabilirsiniz.",
+    "Sil, Hızlı Sil ve Delete tuşu üçgenleri de siler. Ctrl+Z geri alır.",
+    "Toplu Obje Değiştir penceresinde renk de var: seçtiğiniz çizgi, yazı ve noktaların rengini birlikte değiştirirsiniz. Nesne rengi NCZ, DXF ve DWG dosyasına da yazılır.",
+    "Tabaka listesi Netcad'deki gibi: silinmeyen 0 tabakası hep en üsttedir, yeni tabaka hazır adla ve kullanılmayan bir renkle gelir. Üçgenler, eğriler, güzergâh ve kesit çizgileri de listede kendi adı ve rengiyle durur.",
+    "Eski projelerinizdeki CIZIM tabakası adıyla kalır, yanına 0 tabakası gelir. Hesaplanan kübaj değişmedi."
   ],
-  "imza": "H3hyFUuTvxB1jIpImiY5xUXxMNsfj1/j7lvyCdcTSe90h3ZkxXFpbAPmdXHNGgBvCeDKW9wz4BFDwCwOVK0oxg=="
+  "imza": "4KrTg9aCvSAtta+HPHOfkR3kogHgpP0Eues0hKdKW3tjg49FSDNZECtVnVLZkCZV2b6dcn282rrn3fII9Acl1Q=="
 }
