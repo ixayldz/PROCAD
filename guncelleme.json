@@ -1,17 +1,18 @@
 {
-  "surum": "0.99.48",
+  "surum": "0.99.49",
   "tarih": "2027-01-01",
-  "ad": "ProCAD-0.99.48-kurulum.exe",
-  "boyut": 105170198,
-  "sha256": "A7F983E1E78403DF48AF8F5A5612CCD6118A9242AAC0D808D20CAE072EDB5A39",
-  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.48/ProCAD-0.99.48-kurulum.exe",
+  "ad": "ProCAD-0.99.49-kurulum.exe",
+  "boyut": 105174103,
+  "sha256": "BDAE21CE4F980033E427D7F5D055D9E60283C3399C990A80B348D2FFE91A2162",
+  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.49/ProCAD-0.99.49-kurulum.exe",
   "notlar": [
-    "Nokta yakalama Netcad ile aynı: imlecin her yanında 7 piksellik karenin içine giren nokta, çizgi ucu ya da kesişim yakalanır. Eskiden 10 piksellik daireydi, uzaktaki noktaya kayabiliyordu. Boyu Genel Ayarlar'ın Yakalama bölümünden değişir; kendiniz değiştirdiyseniz sizin değeriniz kalır.",
-    "Çok büyük arazi modellerinde kaydırma ve yakınlaşma hızlandı: 300 bin üçgenli bir modelde uzaktan çizim süresi yaklaşık yarıya indi. Görüntü aynıdır.",
-    "Çizim alanı büyüdü. Dosya açınca çıkan sarı notlar artık üç satır: DİKKAT notları en üstte durur, kaç not olduğu başlıkta yazar, Tümünü göster düğmesi hepsini açar. Sekme ve komut satırları da inceldi.",
-    "0.99.47 ile gelenler de bu sürümdedir: Netcad gibi çizim ekranı, Shift ile sürükleyince yakınlaşma, Ctrl ile sürükleyince kaydırma; pano başka programda açıkken Tablo komutu artık hata vermez. Pencereyle seçimden çıkarma Ctrl ve Shift birlikte basılıyken yapılır.",
-    "Düzeltildi: Tip Kesit Editörü'nde Başka projeden al dosyayı okurken pencere kapatılırsa hata çıkıyordu.",
+    "Düzeltildi: çizgi, yay ya da daire yakalama karesinin yalnız köşesinden geçtiğinde orta nokta, kesişim ve dik ayak bazen yakalanmıyordu.",
+    "Düzeltildi: karenin hemen dışındaki bir ölçü noktası, karenin içindeki noktanın yakalanmasını engelleyebiliyordu.",
+    "Düzeltildi: birbirine 2 cm'den yakın iki kesit varken asistana arada kalan bir km'yi sil deyince ikisi birden silinebiliyordu. Artık yalnız söylenen kesit silinir; hangisi olduğu belli değilse hiçbir şey değişmez ve sorulur.",
+    "Asistan kesit eklerken, silerken ve taşırken yalnız gerçekten değişeni söyler. Kesit zaten varsa ya da yeri değişmediyse bunu yazar.",
+    "Düzeltildi: yerel koordinatlı NCZ çiziminde 0,0'daki kotsuz ve adı yalnız rakam olan nokta, dosya yeniden açılınca kayboluyordu.",
+    "Düzeltildi: Hacim hesabı penceresinde fark haritası hazırlanırken Excel düğmesine basılabiliyordu; harita bitip pencere kapanınca hata çıkabilirdi.",
     "Hesaplanan kübaj değişmedi."
   ],
-  "imza": "cDkpfgOUgvPawY8E6cbO4RcO83fkcMoNPhK8Y3xpFM9onPEl3k8e68T/JsZMfvsefJOu2PdsltLDC68428W5+Q=="
+  "imza": "VHSXty+ewJyirqMSRoZiulS8LVhtgvlO5SFM1yoMY1+O2ByI5U5fsauXi7lKj7UgxeQzai2lj6xhxdufgKHeYA=="
 }
