@@ -22,10 +22,10 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/icon-32.png">
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
-<link rel="stylesheet" href="../assets/css/site.css?v=0.99.47">
+<link rel="stylesheet" href="../assets/css/site.css?v=0.99.48">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.47" defer></script>
-<script src="../assets/js/site.js?v=0.99.47" defer></script>
+<script src="../assets/js/config.js?v=0.99.48" defer></script>
+<script src="../assets/js/site.js?v=0.99.48" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
 <body>
@@ -292,7 +292,7 @@
 </table></div>
 <p><strong>Tıklama kuralı (Netcad gibi).</strong> YAKALA açık ve en az bir mod seçiliyken nokta isteyen her adımda (çizim, düzenleme komutlarının nokta adımları, tutamak, ölçme, ölçü, Eksen çiz, Yazı, Nokta) imlecin yakalama kutusunda aday <strong>yoksa tık reddedilir</strong>: nokta eklenmez, komut aynı adımda kalır, komut satırında &quot;Yakalanacak nesne yok — yakalama: Nokta, Uç … açık. F3 ile kapatın ya da uygun noktayı gösterin.&quot; yazar ve kısa bir ses çıkar. Aday yokken imleçte soluk bir kare (yakalama kutusu) görünür. Boş yere çizmek için F3 ile <strong>Serbest</strong>'e geçin (ya da bütün modları kapatın). Yazılan nokta (<code>Y,X</code>, mesafe, <code>@semt,mesafe</code>, Koordinat hesap makinesinin &quot;Noktayı ver&quot;i) hiçbir zaman reddedilmez. Nesne seçme adımları (Uzat-Kes'te çizgi seçmek, Paralel, seçim tıkları) yakalamadan etkilenmez; Nokta dışla, Kırık hat çiz gibi model araçları kendi ölçü noktası kuralıyla çalışır. Tutamak aday olmayan yere bırakılırsa imleci izlemeyi sürdürür; geçerli bir yere tıklayınca bırakılır.</p>
 <p>Birden çok aday imlecin yakınındaysa öncelik şöyledir: <strong>Nokta &gt; Son nokta &gt; Orta &gt; Kesişim &gt; Merkez &gt; Çeyrek &gt; Dik &gt; En yakın</strong> (ilk üçü Netcad belgesindeki sıra; gerisinin Netcad sırası belgede yok); aynı türde yakın olan kazanır. Modlar <strong>Genel Ayarlar → Yakalama</strong>'dan da seçilir. F3 – F11 komut satırındayken de çalışır.</p>
-<p><strong>Genel Ayarlar → Yakalama</strong>'daki ek ayarlar: <strong>Yakalama kutusu (piksel)</strong> (varsayılan 10, 4–30: imlecin çevresinde aday aranan kare), <strong>Yakalanamayınca uyar (ses)</strong> (varsayılan açık), <strong>Kotu modelden oku</strong> (varsayılan açık: yakalanan noktanın kotu yoksa ya da Serbest / yazılan noktada kot arazi üçgen modelinden), <strong>Çokludoğru penceresi gösterilsin</strong> (varsayılan açık).</p>
+<p><strong>Genel Ayarlar → Yakalama</strong>'daki ek ayarlar: <strong>Yakalama kutusu (piksel)</strong> (varsayılan 7, 4–30: imlecin her yanında bu kadar açılan karede aday aranır, Netcad'deki gibi), <strong>Yakalanamayınca uyar (ses)</strong> (varsayılan açık), <strong>Kotu modelden oku</strong> (varsayılan açık: yakalanan noktanın kotu yoksa ya da Serbest / yazılan noktada kot arazi üçgen modelinden), <strong>Çokludoğru penceresi gösterilsin</strong> (varsayılan açık).</p>
 <p><strong>Kot.</strong> Yakalanan ölçü noktasının, kotlu çizim noktasının ya da kotlu çizginin kotu alınır; çizgi üstünde yakalanan noktada iki uç kotlu ise enterpolasyon yapılır. Çizgi ve çoklu doğruda her köşe kendi kotunu taşır: bütün köşeler aynı kottaysa çizginin tek kotu olur (eş yükselti eğrisi), kotsuz yerden geçen köşe kotsuz kalır. Köşe kotlarını görmek ve değiştirmek için <code>KOSEKOT</code> ya da Obje Özellikleri → <strong>Köşe kotları…</strong> Daire ve yay köşe köşe kot taşımaz.</p>
 <p><strong>Yazarak nokta girişi.</strong> Bir nokta beklenirken (çizim, düzenleme, ölçme) komut satırına yazılır, Enter verir:</p>
 <div class="table-wrap"><table>
@@ -1250,7 +1250,7 @@
 </table></div>
 <ul>
 <li>Ölçerken çizgi ve parça boyları planda yeşil kesik çizgiyle görünür; çizim sürerken sonuç komut satırında canlı okunur. Bitince sonuç komut satırına ve <strong>komut geçmişine (F2)</strong> yazılır; ölçme çizgisi başka araca geçene kadar planda kalır.</li>
-<li><strong>Yakalama türleri</strong> (imleç yakalama kutusu içindeki adaya oturur — varsayılan 10 piksel —, yanında adı yazar; öncelik Nokta &gt; Son nokta &gt; Orta &gt; Kesişim &gt; Merkez &gt; Çeyrek &gt; Dik &gt; En yakın; aday yoksa tık reddedilir, Serbest'te imlecin olduğu yer alınır):</li>
+<li><strong>Yakalama türleri</strong> (imleç yakalama kutusu içindeki adaya oturur — varsayılan 7 piksel —, yanında adı yazar; öncelik Nokta &gt; Son nokta &gt; Orta &gt; Kesişim &gt; Merkez &gt; Çeyrek &gt; Dik &gt; En yakın; aday yoksa tık reddedilir, Serbest'te imlecin olduğu yer alınır):</li>
 </ul>
 <div class="table-wrap"><table>
 <thead>
