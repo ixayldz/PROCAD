@@ -1,18 +1,18 @@
 {
-  "surum": "0.99.49",
+  "surum": "0.99.50",
   "tarih": "2027-01-01",
-  "ad": "ProCAD-0.99.49-kurulum.exe",
-  "boyut": 105174103,
-  "sha256": "BDAE21CE4F980033E427D7F5D055D9E60283C3399C990A80B348D2FFE91A2162",
-  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.49/ProCAD-0.99.49-kurulum.exe",
+  "ad": "ProCAD-0.99.50-kurulum.exe",
+  "boyut": 105185676,
+  "sha256": "5C0823C42CFD033C42FA11ED757B169825B24BA5288F1074FAFCFEE81C96893A",
+  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.50/ProCAD-0.99.50-kurulum.exe",
   "notlar": [
-    "Düzeltildi: çizgi, yay ya da daire yakalama karesinin yalnız köşesinden geçtiğinde orta nokta, kesişim ve dik ayak bazen yakalanmıyordu.",
-    "Düzeltildi: karenin hemen dışındaki bir ölçü noktası, karenin içindeki noktanın yakalanmasını engelleyebiliyordu.",
-    "Düzeltildi: birbirine 2 cm'den yakın iki kesit varken asistana arada kalan bir km'yi sil deyince ikisi birden silinebiliyordu. Artık yalnız söylenen kesit silinir; hangisi olduğu belli değilse hiçbir şey değişmez ve sorulur.",
-    "Asistan kesit eklerken, silerken ve taşırken yalnız gerçekten değişeni söyler. Kesit zaten varsa ya da yeri değişmediyse bunu yazar.",
-    "Düzeltildi: yerel koordinatlı NCZ çiziminde 0,0'daki kotsuz ve adı yalnız rakam olan nokta, dosya yeniden açılınca kayboluyordu.",
-    "Düzeltildi: Hacim hesabı penceresinde fark haritası hazırlanırken Excel düğmesine basılabiliyordu; harita bitip pencere kapanınca hata çıkabilirdi.",
-    "Hesaplanan kübaj değişmedi."
+    "Düzeltildi: yerel koordinatlı bir NCZ'de tam 0,0 noktasında duran ölçünün adı yalnız rakamsa (ör. 1) nokta arazi modeline alınmıyor, hacim eksik çıkıyordu; adı PB gibi harfliyse alınıyordu. Artık nokta adı ne olursa olsun modele girer ve okuma notlarında adıyla, kotuyla söylenir.",
+    "Düzeltildi: Hacim hesabı penceresinde düzlemin kotu, kot aralığı ya da başlangıç kotu değişince eski sonuç ekranda kalıyor, Excel'e ve haritaya eski rakam geçebiliyordu. Artık değer değişince sonuç kapanır ve yeniden hesaplamanız istenir. Aynı korunma Eğim haritası, Aplikasyon listesi, Parsel koridoru, Kamulaştırma, İfraz, Kanal projecisi, Güzergâh uzmanı, Düşey profil uzmanı ve Dere taşkını pencerelerine de eklendi.",
+    "Düzeltildi: birbirine 2 cm'den yakın iki kesit varken asistan istenen km'yi uzaktaki kesitle karıştırabiliyordu. Artık hangisi olduğunu milimetreli km'lerle sorar, cevap gelmeden kesite dokunmaz.",
+    "Düzeltildi: yakalama karesinin tam kenarındaki ölçü noktası bazı ölçeklerde yakalanmıyordu.",
+    "Düzeltildi: kenarları saydam bir resim (ör. boş yerleri olan PNG ortofoto) altlık olarak eklenip yakınlaşınca resmin boş yerleri siyaha boyanıyor, üstündeki koyu yazılar okunmuyordu. Artık çizim zemini olduğu gibi görünür.",
+    "Kullanım dersleri ve sitedeki ekran görüntüleri yeni çizim ekranıyla yeniden çekildi.",
+    "Kesit kübajının hesabı değişmedi. Hacim yalnız yukarıda anlatılan 0,0 noktası bulunan dosyalarda değişir."
   ],
-  "imza": "VHSXty+ewJyirqMSRoZiulS8LVhtgvlO5SFM1yoMY1+O2ByI5U5fsauXi7lKj7UgxeQzai2lj6xhxdufgKHeYA=="
+  "imza": "cTpFC+JUDPK0KMH/jHy4fhxqK0UCzP6v7TS2jUdZ9SffQvWc7WSIpEqX29pupZk4XvfYJG/9G6C5YKzTIIn8VQ=="
 }
