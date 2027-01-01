@@ -22,10 +22,10 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/icon-32.png">
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
-<link rel="stylesheet" href="../assets/css/site.css?v=0.99.46">
+<link rel="stylesheet" href="../assets/css/site.css?v=0.99.47">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.46" defer></script>
-<script src="../assets/js/site.js?v=0.99.46" defer></script>
+<script src="../assets/js/config.js?v=0.99.47" defer></script>
+<script src="../assets/js/site.js?v=0.99.47" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
 <body>
@@ -112,15 +112,27 @@
 <tbody>
 <tr>
 <td>Sol tık</td>
-<td>Seç aracında çizim nesnesini seçime ekler; seçili nesneye yeniden tıklamak onu seçimden çıkarır. Shift ile tıklamak yalnızca seçimden çıkarır. Boş yere tıklamak seçimi bırakır (Shift ya da Ctrl basılıysa korur). Komut sürerken nokta ya da nesne gösterir</td>
+<td>Seç aracında çizim nesnesini seçime ekler; seçili nesneye yeniden tıklamak onu seçimden çıkarır. Seçili nesneye Shift ile tıklamak da onu seçimden çıkarır. Boş yere tıklamak seçimi bırakır (Shift ya da Ctrl basılıysa korur). Komut sürerken nokta ya da nesne gösterir</td>
 </tr>
 <tr>
 <td>Sol sürükleme (boş yerden)</td>
-<td><strong>Soldan sağa:</strong> pencere, yalnız tamamen içinde kalanlar seçilir. <strong>Sağdan sola:</strong> kesişen, içinde olan ya da kenarı kesenler seçilir. Pencere seçime ekler; Shift basılıysa bulunanlar seçimden çıkar</td>
+<td><strong>Soldan sağa:</strong> pencere, yalnız tamamen içinde kalanlar seçilir. <strong>Sağdan sola:</strong> kesişen, içinde olan ya da kenarı kesenler seçilir. Pencere seçime ekler; Ctrl+Shift basılıysa bulunanlar seçimden çıkar</td>
 </tr>
 <tr>
 <td>Sağ tık</td>
 <td>Komut sürerken işlemi bitirir (çoklu doğru, nesne seçimi, tekrarlı komut). <strong>Genel Ayarlar → Fare → Sağ tuş</strong> &quot;İşlemi bitirsin&quot; ya da &quot;Popup menü açsın&quot; olur. Seç aracında sağ tık her zaman menü açar</td>
+</tr>
+<tr>
+<td>Shift + sol sürükleme</td>
+<td>Çizdiğiniz pencereye yakınlaşır. Shift ile boş yere tıklamak o noktada yakınlaştırır (Netcad gibi)</td>
+</tr>
+<tr>
+<td>Shift + sağ sürükleme</td>
+<td>Uzaklaşır: pencere küçükse çok, büyükse az. Shift + sağ tık o noktada uzaklaştırır</td>
+</tr>
+<tr>
+<td>Ctrl + sol sürükleme</td>
+<td>Ekranı kaydırır</td>
 </tr>
 <tr>
 <td>Sağ ya da orta tuşla sürükleme</td>
@@ -128,7 +140,7 @@
 </tr>
 <tr>
 <td>Tekerlek</td>
-<td>Yakınlaştırır / uzaklaştırır. Adım <strong>Genel Ayarlar → Fare → Yaklaş / Uzaklaş faktörü</strong> (varsayılan %25: her adım 1.25 kat)</td>
+<td>Yakınlaştırır / uzaklaştırır. Adım <strong>Genel Ayarlar → Fare → Yaklaş / Uzaklaş faktörü</strong> (varsayılan %20: her adım 1.2 kat)</td>
 </tr>
 <tr>
 <td>Çift tık (boşta)</td>
@@ -160,6 +172,10 @@
 <tr>
 <td>Esc</td>
 <td>Bir adım geri: istek → taslak → araç → seçim</td>
+</tr>
+<tr>
+<td>Ctrl+← → ↑ ↓</td>
+<td>Ekranı görünen yerin %30'u kadar kaydırır. Ctrl+Home, PageUp, End, PageDown çapraz kaydırır (sol üst, sağ üst, sol alt, sağ alt)</td>
 </tr>
 <tr>
 <td>Delete</td>
@@ -580,7 +596,7 @@
 <li><strong>HIZLIKAYDIR (HK):</strong> seçili nesneler (seçim yoksa tıkladığınız nesne) baz noktası sorulmadan imleci izler; yeni yere tıklayın (yakalama geçerli), Esc vazgeçirir. Üst üste binen yazı ve ölçü yazılarını açmak için.</li>
 <li><strong>Diğer sayfaya kopyalama</strong> için <code>KK</code> veya <code>KOPYALA</code> komutunda objeleri seçin. <code>Ctrl+Tab</code> ile hedef sayfaya geçin. <strong>Boşluk → YXZ</strong> veya <code>YXZ</code> yazıp Enter ile yer koordinatlarını ve kotları aynen koruyun. Koordinat sistemi dönüşümü uygulanmaz. Belirli bir köşeye oturtmak için kaynakta seçimi sağ tıkla onaylayıp referans noktasını seçin, ardından sayfa değiştirip hedefi tıklayın. Referans seçilmediyse ilk seçilen objenin ilk noktası kullanılır. Hedefte Esc iptal eder, yapıştırmadan sonra Ctrl+Z yalnız hedefteki eklemeyi geri alır.</li>
 <li><strong>KOPYALAKAYDIR (KK):</strong> seçin → referans noktası → her tık bir kopya bırakır ve referans son kopyanın yeri olur; <code>@semt,mesafe</code> ya da mesafe son kopyadan ölçülür (eşit aralıklı çoklu kopya). Asıl nesneler yerinde kalır; sağ tık ya da Esc bitirir. Kaydır'ın hedef adımında <code>k</code> yazarak da bu moda geçilir.</li>
-<li><strong>Ortak plan seçimi</strong> sırasında boş bir yerden sağa sürüklemek tamamen içeride kalanları, sola sürüklemek ayrıca sınırı kesenleri seçer. Yeniden tıklama seçimi tersine çevirir. Shift ile tıklamak veya sürüklemek seçimden çıkarır. <code>W</code> ile alan seçin, <code>Shift+W</code> ile alandakileri seçimden çıkarın. Esc alan adımını bırakıp önceki seçime döner. Üst üste objelerde Tab veya Boşluk ile listeyi açın. İç içe alanlar küçükten büyüğe sıralanır. Seçimi sağ tık veya Enter ile onaylayın.</li>
+<li><strong>Ortak plan seçimi</strong> sırasında boş bir yerden sağa sürüklemek tamamen içeride kalanları, sola sürüklemek ayrıca sınırı kesenleri seçer. Yeniden tıklama seçimi tersine çevirir. Seçili nesneye Shift ile tıklamak ya da Ctrl+Shift ile sürüklemek seçimden çıkarır. <code>W</code> ile alan seçin, <code>Shift+W</code> ile alandakileri seçimden çıkarın. Esc alan adımını bırakıp önceki seçime döner. Üst üste objelerde Tab veya Boşluk ile listeyi açın. İç içe alanlar küçükten büyüğe sıralanır. Seçimi sağ tık veya Enter ile onaylayın.</li>
 <li><strong>HIZALA (AL)</strong> ile objeleri seçip sağ tıklayın. <code>W</code> ile iki köşeden dikdörtgen veya en az üç köşeden çokgen çizin. Sağ tık, tamamen içeride kalan seçilebilir objeleri seçime ekler ve referans adımına geçirir. Önce iki referansı, ardından aynı sırada iki hedefi gösterin. Çizim otomatik döner ve ölçeklenir. Aynı sayfada objeler taşınır. İkinci referanstan sonra, ilk hedefe tıklamadan başka bir açık sekmeye geçerseniz o sayfaya kopyalanır. Hedefte başka bir komut açıksa önce bitirin. Ctrl+Z ile hedefteki işlemi geri alın.</li>
 </ul>
 <p><strong>Koordinat hesap makinesi</strong> (komut KHM; Giriş → Sorgu → Koordinat hesap). Kipsiz küçük pencere; çizim sürerken açık kalır. Üstte son nokta ve imlecin koordinatı görünür.</p>
@@ -2377,7 +2393,7 @@
 </tr>
 <tr>
 <td><strong>Görünüm</strong></td>
-<td><strong>Pencere Araçları</strong> (Tek Ekran, Plan + Enkesit, Bölünmüş, Boy Profil / Enkesit Ayrı Pencerede, Referanslar) · <strong>Çizim Yöntemi</strong> (Arka Plan Rengini Seç: Siyah, Beyaz, Koyu gri, Özel…) · <strong>Görünüm Ayarları</strong> (Sol Panel, Katman Yöneticisi, Okuma Notları) · <strong>Tarama</strong> (Alan Taramaları: taralı kapalı alanların dolgusunu gösterir / gizler) · <strong>Etiket Ayarları</strong> (Nokta Adları, Nokta Kotları, Nokta Kodları, Alan Adları, Çizgi Kotları) · <strong>Altlık</strong> (Uydu Altlığı, Ortofoto, HBB Canlı Altlık, Görüntü Ekle, ProCADMap, Uydu Üstünde 3B, Ücretsiz / Google Uyduyu Aç, Sağlayıcı, Altlık Ayarları…, Yerine Oturt…, Projeksiyon…, Görüntüleri Kaldır)</td>
+<td><strong>Pencere Araçları</strong> (Tek Ekran, Plan + Enkesit, Bölünmüş, Boy Profil / Enkesit Ayrı Pencerede, Referanslar) · <strong>Çizim Yöntemi</strong> (Arka Plan Rengini Seç: Siyah, Beyaz, Koyu gri, Özel…) · <strong>Görünüm Ayarları</strong> (Sol Panel, Katman Yöneticisi, Okuma Notları) · <strong>Tarama ve eğri</strong> (Alan Taramaları: taralı kapalı alanların dolgusunu gösterir / gizler; Hızlı Eğri Çiz: üçgen modelin içinde 5 m aralıklı, kota göre renkli eğriler) · <strong>Etiket Ayarları</strong> (Nokta Adları, Nokta Kotları, Nokta Kodları, Alan Adları, Çizgi Kotları, Yazıları Ayır) · <strong>Altlık</strong> (Uydu Altlığı, Ortofoto, HBB Canlı Altlık, Görüntü Ekle, ProCADMap, Uydu Üstünde 3B, Ücretsiz / Google Uyduyu Aç, Sağlayıcı, Altlık Ayarları…, Yerine Oturt…, Projeksiyon…, Görüntüleri Kaldır)</td>
 </tr>
 <tr>
 <td><strong>Arazi Modeli</strong></td>

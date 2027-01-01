@@ -22,10 +22,10 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/icon-32.png">
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
-<link rel="stylesheet" href="../assets/css/site.css?v=0.99.46">
+<link rel="stylesheet" href="../assets/css/site.css?v=0.99.47">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.46" defer></script>
-<script src="../assets/js/site.js?v=0.99.46" defer></script>
+<script src="../assets/js/config.js?v=0.99.47" defer></script>
+<script src="../assets/js/site.js?v=0.99.47" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
 <body>
@@ -183,7 +183,8 @@
 <p>Uzatılan parçalar enkesitte <strong>kesik çizgiyle</strong> çizilir; kesitte bilgi satırı yazar (ör. &quot;siyah sağa 2.35 m uzatıldı (son eğimle)&quot;, &quot;proje sol şevi siyaha uzatıldı&quot;) — kübaj tablosunun uyarı sütununda da görünür. Seçenek uygulanınca durum çubuğu kaç kesitin değiştiğini ve kazı / dolgu / hakediş kazısı farkını (m³) yazar. Varsayılanlar eski projelerin kübajını değiştirmez.</p>
 <p><strong>Sınırla ▾</strong> (araç çubuğunda; kesit ekranına sağ tık → <strong>Kesiti sınırla</strong>; komut <code>KESITSINIRLA 2</code>): siyah çizgi proje kazısının iki ucundan yalnız yazdığınız kadar (1, 2, 3, 5 m ya da başka ölçü) dışarı çizilir; gereksiz geniş kesitler küçülür. Kazı sonrası, ek ölçüler ve hakediş çizgisi de aynı yerde kesilir. Ekranda ve bütün enkesit paftalarında geçerlidir, projeyle saklanır. <strong>Yalnız çizimi etkiler; alan ve hacim kesitin tamamından hesaplanır.</strong> Kaldırmak için <strong>Sınırla ▾ → Sınırlama yok</strong> ya da <code>KESITSINIRLA 0</code>. Aynı ölçü <strong>Enkesit paftaları</strong> penceresinde <strong>Siyahı sınırla (m)</strong> kutusundan da verilir.</p>
 <p>Sol paneli açıp kapatmak için <strong>Görünüm → Görünüm Ayarları → Sol Panel</strong> (komut <code>KATMANLAR</code>). Çizim alanlarının zemini (Siyah, Beyaz — Netcad gibi —, Koyu gri ya da Özel…) <strong>Görünüm → Çizim Yöntemi → Arka Plan Rengini Seç</strong> ile seçilir. NCZ dosyası Netcad'de kaydedildiği zemin rengiyle açılır, <code>.procad</code> olarak kaydedilince de o renk projede kalır; aynı anda açık projelerin her biri kendi zemininde kalır. Menüden renk seçerseniz hepsi o renge geçer.</p>
-<p><strong>Görünüm → Etiket Ayarları</strong> altında nokta adı, kotu ve kodu ayrı ayrı açılır. Kot ve kod etiketleri, bu bilgiler nokta verisinde varsa görünür. Aynı gruptan alan adlarını ve çizgi kotlarını da yönetebilirsiniz.</p>
+<p><strong>Görünüm → Etiket Ayarları</strong> altında nokta adı, kotu ve kodu ayrı ayrı açılır. Kot ve kod etiketleri, bu bilgiler nokta verisinde varsa görünür. Aynı gruptan alan adlarını ve çizgi kotlarını da yönetebilirsiniz. <strong>Nokta Kotları</strong> açıkken üçgen modelin köşe kotları da yazılır. Yakın noktaların yazıları Netcad'deki gibi yerinde, üst üste durur; <strong>Yazıları Ayır</strong> onları birbirinden uzaklaştırır.</p>
+<p><strong>Görünüm → Hızlı Eğri Çiz</strong> üçgen modelin içine 5 metrede bir, kota göre renkli eş yükselti eğrisi çizer; açıkken nokta kotları da kota göre renkli yazılır. NCZ açınca etiketler, taramalar ve hızlı eğri dosyada nasıl kaydedildiyse öyle gelir.</p>
 <p>Çizgi veya başka bir komut nokta istediğinde imleç artı olur ve şeritte <strong>Nokta Seçim Araçları</strong> açılır. Yakalamayı değiştirebilir, koordinatı komut satırına yazabilir veya koordinat hesap makinesini kullanabilirsiniz. Nokta isteği bitince önceki sekmeye dönülür.</p>
 <h2 id="fare">Fare<a class="anchor" href="#fare" aria-label="Bu başlığa bağlantı">#</a></h2>
 <div class="table-wrap"><table>
@@ -200,11 +201,23 @@
 </tr>
 <tr>
 <td>Sol sürükleme (boş yerden)</td>
-<td><strong>Soldan sağa:</strong> pencere, yalnız tamamen içinde kalanlar seçilir. <strong>Sağdan sola:</strong> kesişen, yani içinde olan ya da kenarı kesenler seçilir. Shift basılıysa bulunanlar seçimden çıkar</td>
+<td><strong>Soldan sağa:</strong> pencere, yalnız tamamen içinde kalanlar seçilir. <strong>Sağdan sola:</strong> kesişen, yani içinde olan ya da kenarı kesenler seçilir. Ctrl+Shift basılıysa bulunanlar seçimden çıkar</td>
 </tr>
 <tr>
 <td>Sağ tık</td>
 <td>Komut sürerken işlemi bitirir (çoklu doğru, nesne seçimi, tekrarlı komut). <strong>Seç</strong> aracında menü açar. <strong>Yardım → Genel Ayarlar → Fare</strong> bölümünden &quot;popup menü açsın&quot; yapılabilir</td>
+</tr>
+<tr>
+<td>Shift + sol sürükleme</td>
+<td>Çizdiğiniz pencereye yakınlaşır. Shift ile boş yere tıklamak o noktada yakınlaştırır (Netcad gibi)</td>
+</tr>
+<tr>
+<td>Shift + sağ sürükleme</td>
+<td>Uzaklaşır: pencere küçükse çok, büyükse az. Shift + sağ tık o noktada uzaklaştırır</td>
+</tr>
+<tr>
+<td>Ctrl + sol sürükleme</td>
+<td>Ekranı kaydırır</td>
 </tr>
 <tr>
 <td>Sağ ya da orta tuşla sürükleme</td>
@@ -274,6 +287,10 @@
 <tr>
 <td>Ctrl+1 / Ctrl+2 / Ctrl+3 / Ctrl+4</td>
 <td>Plan / Boy profil / Enkesit / Kübaj tablosu öne gelir (her yerde çalışır)</td>
+</tr>
+<tr>
+<td>Ctrl+← → ↑ ↓</td>
+<td>Ekranı görünen yerin %30'u kadar kaydırır. Ctrl+Home, PageUp, End, PageDown çapraz kaydırır (sol üst, sağ üst, sol alt, sağ alt)</td>
 </tr>
 <tr>
 <td>F3</td>
