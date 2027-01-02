@@ -22,10 +22,10 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/icon-32.png">
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
-<link rel="stylesheet" href="../assets/css/site.css?v=0.99.50">
+<link rel="stylesheet" href="../assets/css/site.css?v=0.99.51">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.50" defer></script>
-<script src="../assets/js/site.js?v=0.99.50" defer></script>
+<script src="../assets/js/config.js?v=0.99.51" defer></script>
+<script src="../assets/js/site.js?v=0.99.51" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
 <body>
@@ -710,6 +710,14 @@
 <ul>
 <li><strong>Netcad üçgen modeli (NCZ)…:</strong> Netcad'in modeli olduğu gibi gelir (düzenleme araçları çalışmaz).</li>
 <li><strong>NCZ noktalarından ProCAD modeli…:</strong> NCZ'nin noktaları ve çizgileriyle model ProCAD'de yeniden kurulur; eksik üçgenler dolar, <strong>Nokta sil (dışla)</strong> ve kırık hat araçları çalışır. 3B çoklu çizgiler (yol, kaldırım, bina) kırık hat adayı olur.</li>
+</ul>
+<h4 id="arazi-modeli-on-izleme-penceresi">Arazi modeli ön izleme penceresi<a class="anchor" href="#arazi-modeli-on-izleme-penceresi" aria-label="Bu başlığa bağlantı">#</a></h4>
+<p>Noktalardan model kurulurken dışarıda kalacak ya da karar bekleyen nokta varsa önce bu pencere açılır; böyle bir nokta yoksa model sormadan kurulur. Solda her grup nedeni ve nokta adlarıyla yazar: kotu 0 olan noktalar, 0,0 koordinatındaki nokta, zemin olmayan kodlar (bina köşesi, direk …), adında tanınmayan ek bulunanlar. Her satırda <strong>Modele girsin</strong> ya da <strong>Dışarıda kalsın</strong> seçilir; sağda kurulacak modelin haritası, nokta sayısı, üçgen sayısı, alanı ve önerilen modelden hacim farkı hemen yenilenir. <strong>Önerilene dön</strong> seçimleri geri alır, <strong>Modeli kur</strong> ekranda gördüğünüz modeli alır, <strong>Vazgeç</strong> projeyi değiştirmez.</p>
+<ul>
+<li><strong>Kotu 0 olan noktalar:</strong> arazi 0 kotunun çok uzağındaysa (ör. 812–815 m) kotu yazılmamış çizim noktası sayılır, dışarıda kalır. Arazi 0'a yakınsa ya da noktaların yarısı 0 kotluysa dosyadan belli olmaz; program iki seçeneğin nokta, üçgen ve alanını yazıp size sorar.</li>
+<li>Nokta dosyasında üçgenleme alan çevrilince yapıldığı için soru o anda gelir ve yalnız çevirdiğiniz alandaki noktaları sorar.</li>
+<li>Kararınız projeyle kaydedilir. Dışarıda bırakılan nokta silinmez; <strong>Nokta sil (dışla)</strong> ile geri alınır.</li>
+<li>Yapay zekâ asistanı da modeli aynı hesapla kurar; kotu 0 olan noktalar belli değilse size sorar. Tek fark yol noktalarıdır: asistan siz söylemedikçe yol noktalarını modele almaz, menü alır.</li>
 </ul>
 <p>NCZ'deki çizgi, kot yazısı ve sembolleri çizim olarak almak için <strong>Araçlar → Yardımcı İşlemler → Altlık çizgileri al</strong> kullanılır: NCZ'nin katman adları <code>ALTLIK_…</code> önekiyle gelir, kotlu 3B çoklu çizgiler (eş yükselti eğrileri dahil) kotlarıyla gelir. Bunlar kübajı etkilemez, projeyle kaydedilir ve plan DXF'ine yazılır.</p>
 <h3 id="b6-arazi-modelini-netcad-autocad-e-vermek">B6. Arazi modelini Netcad / AutoCAD'e vermek<a class="anchor" href="#b6-arazi-modelini-netcad-autocad-e-vermek" aria-label="Bu başlığa bağlantı">#</a></h3>

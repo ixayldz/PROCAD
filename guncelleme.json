@@ -1,18 +1,17 @@
 {
-  "surum": "0.99.50",
-  "tarih": "2027-01-01",
-  "ad": "ProCAD-0.99.50-kurulum.exe",
-  "boyut": 105185676,
-  "sha256": "5C0823C42CFD033C42FA11ED757B169825B24BA5288F1074FAFCFEE81C96893A",
-  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.50/ProCAD-0.99.50-kurulum.exe",
+  "surum": "0.99.51",
+  "tarih": "2027-01-02",
+  "ad": "ProCAD-0.99.51-kurulum.exe",
+  "boyut": 105257497,
+  "sha256": "8BC4D988F34CA3B0B0AEB5BE74788044CB91C5D544FBBDD2A4C8F4B192087A29",
+  "adres": "https://github.com/ixayldz/PROCAD/releases/download/v0.99.51/ProCAD-0.99.51-kurulum.exe",
   "notlar": [
-    "Düzeltildi: yerel koordinatlı bir NCZ'de tam 0,0 noktasında duran ölçünün adı yalnız rakamsa (ör. 1) nokta arazi modeline alınmıyor, hacim eksik çıkıyordu; adı PB gibi harfliyse alınıyordu. Artık nokta adı ne olursa olsun modele girer ve okuma notlarında adıyla, kotuyla söylenir.",
-    "Düzeltildi: Hacim hesabı penceresinde düzlemin kotu, kot aralığı ya da başlangıç kotu değişince eski sonuç ekranda kalıyor, Excel'e ve haritaya eski rakam geçebiliyordu. Artık değer değişince sonuç kapanır ve yeniden hesaplamanız istenir. Aynı korunma Eğim haritası, Aplikasyon listesi, Parsel koridoru, Kamulaştırma, İfraz, Kanal projecisi, Güzergâh uzmanı, Düşey profil uzmanı ve Dere taşkını pencerelerine de eklendi.",
-    "Düzeltildi: birbirine 2 cm'den yakın iki kesit varken asistan istenen km'yi uzaktaki kesitle karıştırabiliyordu. Artık hangisi olduğunu milimetreli km'lerle sorar, cevap gelmeden kesite dokunmaz.",
-    "Düzeltildi: yakalama karesinin tam kenarındaki ölçü noktası bazı ölçeklerde yakalanmıyordu.",
-    "Düzeltildi: kenarları saydam bir resim (ör. boş yerleri olan PNG ortofoto) altlık olarak eklenip yakınlaşınca resmin boş yerleri siyaha boyanıyor, üstündeki koyu yazılar okunmuyordu. Artık çizim zemini olduğu gibi görünür.",
-    "Kullanım dersleri ve sitedeki ekran görüntüleri yeni çizim ekranıyla yeniden çekildi.",
-    "Kesit kübajının hesabı değişmedi. Hacim yalnız yukarıda anlatılan 0,0 noktası bulunan dosyalarda değişir."
+    "Düzeltildi: içinde kotu 0 olan nokta bulunan bir dosya menüden açılınca başka, yapay zekâ asistanından açılınca başka arazi modeli çıkabiliyordu. Artık ikisi aynı hesabı kullanır ve aynı modeli kurar. Tek fark yol noktalarıdır: asistan siz söylemedikçe onları modele almaz, menü alır.",
+    "Yeni: arazi modeli ön izleme penceresi. Noktalardan model kurulurken dışarıda kalacak nokta varsa önce hangileri olduğu nedeniyle ve haritada görünür. Her grubu modele alabilir ya da dışarıda bırakabilirsiniz; nokta ve üçgen sayısı, alan ve önerilen modelden hacim farkı hemen yenilenir.",
+    "Yeni: kotu 0 olan noktaların ölçü mü, kotu yazılmamış çizim mi olduğu dosyadan belli değilse program sorar ve iki seçeneğin sonucunu yazar. Kararınız projeyle kaydedilir.",
+    "Düzeltildi: kotları 0'a yakın yerel koordinatlı NCZ'de 0,0 noktasının adı 1 gibi bir sayıysa nokta modele girmiyordu. Örneğimizde 154,92 m³ olması gereken hacim 73,33 m³ çıkıyordu.",
+    "Değişti: NCZ noktalarından model kurulurken bina köşesi ve direk gibi zemin olmayan kodlar artık nokta dosyasındaki gibi dışarıda kalır; ön izlemede görünür ve istenirse modele alınır.",
+    "Kayıtlı projelerin arazi modeli ve kübajı değişmez. Kesit kübajının hesabı değişmedi."
   ],
-  "imza": "cTpFC+JUDPK0KMH/jHy4fhxqK0UCzP6v7TS2jUdZ9SffQvWc7WSIpEqX29pupZk4XvfYJG/9G6C5YKzTIIn8VQ=="
+  "imza": "dUpqFhlxxORpuF4N7krId0lkm7OtOsSOYqR84jEuFwXTBC45nyMJrQgfnTFUpIhNtLmgzOcinADCov7tyWcPoA=="
 }

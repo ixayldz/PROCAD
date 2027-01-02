@@ -22,10 +22,10 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/icon-32.png">
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
-<link rel="stylesheet" href="../assets/css/site.css?v=0.99.50">
+<link rel="stylesheet" href="../assets/css/site.css?v=0.99.51">
 <script>try{var t=localStorage.getItem("procad-tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
-<script src="../assets/js/config.js?v=0.99.50" defer></script>
-<script src="../assets/js/site.js?v=0.99.50" defer></script>
+<script src="../assets/js/config.js?v=0.99.51" defer></script>
+<script src="../assets/js/site.js?v=0.99.51" defer></script>
 <!-- ORTAK:BITIR -->
 </head>
 <body>
@@ -714,7 +714,7 @@
 <li>NCZ'de blok ve ölçü, çizgi ve yazı olarak ayrılır; çizgi kalınlığı yazılmaz; katman adı en çok 20 harftir.</li>
 <li>Netcad'de nokta adı en çok <strong>10 harftir</strong>. Daha uzun adlar kısalır ama birbirine karışmaz: <code>0+120.00-SOL1</code> → <code>0+120-SOL1</code>, <code>1+022.66-SOL1</code> → <code>102266SOL1</code> (km santimetreyle), <code>0+120.50-SAGREF</code> → <code>0120.5SAGR</code>. Hiç sığmayan ad baş harfleri ve <code>~</code> ile başlayan bir takıyla biter (<code>POLI~JJY4J</code>; km'li adda <code>-</code> sol, <code>+</code> sağ: <code>0120-~…</code>). Kısa ad yalnız noktanın kendi adından gelir: nokta ekleyip çıkarınca ya da dosyayı yeniden kaydedince değişmez. Tek istisna: o kısa ad çizimde başka bir noktanın kendi adıysa uzun ad başka türlü kısalır, program bunu kaydederken söyler. Program kaç adın kısaldığını kaydedince söyler. Araziye giden NCN ve CSV'de adlar tamdır.</li>
 <li>Nokta bulutu projeye de kaydedilmez; gerekirse LAS / LAZ dosyasını yeniden açın.</li>
-<li>Yerel koordinatlı çizimde 0,0'daki nokta; kotu, kodu ya da <code>PB</code> gibi bir adı varsa NCZ'den geri okunur. Kotsuz, kodsuz ve adı boş ya da yalnız rakam olanı Netcad'in boş kaydı sayılır; program kaydederken uyarır.</li>
+<li>Yerel koordinatlı çizimde 0,0'daki nokta; kotu, kodu ya da <code>PB</code> gibi bir adı varsa NCZ'den geri okunur. Kotsuz, kodsuz ve adı boş ya da yalnız rakam olanı, öbür noktaların kotu 0'dan çok uzaksa Netcad'in boş kaydı sayılır; program kaydederken uyarır. Gerçek noktaysa model kurulurken ön izleme penceresinde seçerek alınır.</li>
 <li>NCZ, ekranınızdaki zemin rengiyle açılır (beyaz çalışıyorsanız beyaz). Zemini <strong>Görünüm → Çizim Yöntemi → Arka Plan Rengini Seç</strong> ile kaydetmeden önce değiştirebilirsiniz. DWG ve DXF zemin rengi taşımaz. Netcad ayrıca çizimi, kaydederken ProCAD planında gördüğünüz yerden açar; tamamı için Netcad'de <strong>Limit Bul</strong>.</li>
 <li>Zemine göre okunmayacak renkler NCZ'de uyarlanır: siyah zeminde siyaha yakın renkler biraz açılır; beyaz zeminde güzergâh, nokta ve eğri gibi ProCAD'in kendi soluk renkleri koyulaşır. Sizin katman renkleriniz beyaz zeminde değişmez.</li>
 </ul>
